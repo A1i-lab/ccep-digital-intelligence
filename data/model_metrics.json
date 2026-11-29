@@ -1,0 +1,86 @@
+{
+  "France": {
+    "wape": 12.48,
+    "baseline_wape": 14.68,
+    "mae": 1175.25,
+    "coverage": 96.4,
+    "radius": 2460.01,
+    "test_start": "2026-11-01",
+    "test_end": "2026-11-28",
+    "training_end": "2026-10-31",
+    "calibration_start": "2026-10-04",
+    "calibration_end": "2026-10-31"
+  },
+  "Île-de-France": {
+    "wape": 27.66,
+    "baseline_wape": 42.28,
+    "mae": 447.13,
+    "coverage": 92.9,
+    "radius": 1214.15,
+    "test_start": "2026-11-01",
+    "test_end": "2026-11-28",
+    "training_end": "2026-10-31",
+    "calibration_start": "2026-10-04",
+    "calibration_end": "2026-10-31"
+  },
+  "Nord": {
+    "wape": 35.09,
+    "baseline_wape": 37.67,
+    "mae": 621.27,
+    "coverage": 67.9,
+    "radius": 780.03,
+    "test_start": "2026-11-01",
+    "test_end": "2026-11-28",
+    "training_end": "2026-10-31",
+    "calibration_start": "2026-10-04",
+    "calibration_end": "2026-10-31"
+  },
+  "Ouest": {
+    "wape": 37.01,
+    "baseline_wape": 55.09,
+    "mae": 556.35,
+    "coverage": 92.9,
+    "radius": 1137.67,
+    "test_start": "2026-11-01",
+    "test_end": "2026-11-28",
+    "training_end": "2026-10-31",
+    "calibration_start": "2026-10-04",
+    "calibration_end": "2026-10-31"
+  },
+  "Est": {
+    "wape": 35.87,
+    "baseline_wape": 39.55,
+    "mae": 622.26,
+    "coverage": 71.4,
+    "radius": 957.36,
+    "test_start": "2026-11-01",
+    "test_end": "2026-11-28",
+    "training_end": "2026-10-31",
+    "calibration_start": "2026-10-04",
+    "calibration_end": "2026-10-31"
+  },
+  "Sud-Ouest": {
+    "wape": 28.28,
+    "baseline_wape": 39.82,
+    "mae": 396.95,
+    "coverage": 92.9,
+    "radius": 974.17,
+    "test_start": "2026-11-01",
+    "test_end": "2026-11-28",
+    "training_end": "2026-10-31",
+    "calibration_start": "2026-10-04",
+    "calibration_end": "2026-10-31"
+  },
+  "Sud-Est": {
+    "wape": 43.17,
+    "baseline_wape": 52.3,
+    "mae": 599.99,
+    "coverage": 96.4,
+    "radius": 1410.45,
+    "test_start": "2026-11-01",
+    "test_end": "2026-11-28",
+    "training_end": "2026-10-31",
+    "calibration_start": "2026-10-04",
+    "calibration_end": "2026-10-31"
+  }
+}
