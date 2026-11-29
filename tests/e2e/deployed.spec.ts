@@ -8,6 +8,7 @@ test("deployed portfolio loads at its public subpath and supports decisions", as
     !process.env.TEST_BASE_URL,
     "Run with TEST_BASE_URL after publication.",
   );
+  test.setTimeout(90000);
   const errors: string[] = [];
   page.on("pageerror", (e) => errors.push(e.message));
   page.on("response", (r) => {
@@ -15,7 +16,7 @@ test("deployed portfolio loads at its public subpath and supports decisions", as
   });
   await page.goto(process.env.TEST_BASE_URL!);
   await expect(
-    page.getByRole("heading", { name: "Chaque donnée, une décision." }),
+    page.getByRole("heading", { name: "Performance commerciale" }),
   ).toBeVisible();
   const r = await page.request.get(
     new URL("data/platform.json", process.env.TEST_BASE_URL!).href,
@@ -48,6 +49,29 @@ test("deployed portfolio loads at its public subpath and supports decisions", as
     .click();
   await expect(
     page.getByText("Une architecture proportionnée au démonstrateur"),
+  ).toBeVisible();
+  const supply = await page.request.get(
+    new URL("data/supply.json", process.env.TEST_BASE_URL!).href,
+  );
+  expect(supply.ok()).toBeTruthy();
+  expect(hash(await supply.body())).toBe(
+    hash(readFileSync("public/data/supply.json")),
+  );
+  await nav("Supply Chain Twin").click();
+  await expect(page.getByTestId("twin-canvas").locator("canvas")).toBeVisible();
+  await page
+    .getByRole("button", { name: "Socx Production", exact: true })
+    .click();
+  await expect(page.locator(".twin-context")).toContainText(
+    "Site de production",
+  );
+  await nav("Qualité des produits").click();
+  await expect(
+    page.getByTestId("product-scene").locator("canvas"),
+  ).toBeVisible();
+  await page.getByRole("button", { name: "Vue éclatée", exact: true }).click();
+  await expect(
+    page.getByRole("button", { name: "Assembler", exact: true }),
   ).toBeVisible();
   expect(errors).toEqual([]);
 });

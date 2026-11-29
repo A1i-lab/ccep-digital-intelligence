@@ -1,0 +1,224 @@
+[
+  {
+    "id": "socx",
+    "name": "Socx",
+    "kind": "production",
+    "lon": 2.4215,
+    "lat": 50.9372,
+    "position": [
+      -1.16427,
+      -14.10321
+    ],
+    "region": "Hauts-de-France",
+    "address": "Route de Bierne, 59380 Socx",
+    "public": true,
+    "source": "https://www.cocacolaep.com/fr/qui-sommes-nous/nos-implantations/",
+    "capacity": 30,
+    "architecture": "Maquette conceptuelle, pas une reproduction architecturale",
+    "coordinate_precision": "Position indicative de commune, pas une adresse géocodée",
+    "capacity_unit": "palettes/jour, hypothèse"
+  },
+  {
+    "id": "grigny",
+    "name": "Grigny",
+    "kind": "production",
+    "lon": 2.3861,
+    "lat": 48.6584,
+    "position": [
+      -1.29186,
+      -6.85655
+    ],
+    "region": "Île-de-France",
+    "address": "1 rue Jean Jacques Rousseau, 91350 Grigny",
+    "public": true,
+    "source": "https://www.cocacolaep.com/fr/qui-sommes-nous/nos-implantations/",
+    "capacity": 34,
+    "architecture": "Maquette conceptuelle, pas une reproduction architecturale",
+    "coordinate_precision": "Position indicative de commune, pas une adresse géocodée",
+    "capacity_unit": "palettes/jour, hypothèse"
+  },
+  {
+    "id": "castanet",
+    "name": "Castanet-Tolosan",
+    "kind": "production",
+    "lon": 1.5069,
+    "lat": 43.5083,
+    "position": [
+      -3.45091,
+      9.46192
+    ],
+    "region": "Occitanie",
+    "address": "10 rue de la Production, 31320 Castanet-Tolosan",
+    "public": true,
+    "source": "https://www.cocacolaep.com/fr/qui-sommes-nous/nos-implantations/",
+    "capacity": 22,
+    "architecture": "Maquette conceptuelle, pas une reproduction architecturale",
+    "coordinate_precision": "Position indicative de commune, pas une adresse géocodée",
+    "capacity_unit": "palettes/jour, hypothèse"
+  },
+  {
+    "id": "pennes",
+    "name": "Les Pennes-Mirabeau",
+    "kind": "production",
+    "lon": 5.3222,
+    "lat": 43.4005,
+    "position": [
+      5.37677,
+      9.75782
+    ],
+    "region": "Provence-Alpes-Côte d’Azur",
+    "address": "Route nationale 368, 13170 Les Pennes-Mirabeau",
+    "public": true,
+    "source": "https://www.cocacolaep.com/fr/qui-sommes-nous/nos-implantations/",
+    "capacity": 26,
+    "architecture": "Maquette conceptuelle, pas une reproduction architecturale",
+    "coordinate_precision": "Position indicative de commune, pas une adresse géocodée",
+    "capacity_unit": "palettes/jour, hypothèse"
+  },
+  {
+    "id": "issy",
+    "name": "Issy-les-Moulineaux",
+    "kind": "headquarters",
+    "lon": 2.2628,
+    "lat": 48.824,
+    "position": [
+      -1.54641,
+      -7.3848
+    ],
+    "region": "Île-de-France",
+    "address": "9 chemin de Bretagne, Issy-les-Moulineaux",
+    "public": true,
+    "source": "https://www.cocacolaep.com/fr/qui-sommes-nous/nos-implantations/",
+    "capacity": 0,
+    "architecture": "Maquette conceptuelle, pas une reproduction architecturale",
+    "coordinate_precision": "Position indicative de commune, pas une adresse géocodée",
+    "capacity_unit": "palettes/jour, hypothèse"
+  },
+  {
+    "id": "infineo",
+    "name": "Infineo",
+    "kind": "recycling",
+    "lon": 4.8935,
+    "lat": 46.9728,
+    "position": [
+      4.11255,
+      -1.54959
+    ],
+    "region": "Bourgogne-Franche-Comté",
+    "address": "Rue Laborde, Sainte-Marie-la-Blanche",
+    "public": true,
+    "source": "https://www.cocacolaep.com/fr/qui-sommes-nous/nos-implantations/",
+    "capacity": 0,
+    "architecture": "Maquette conceptuelle, pas une reproduction architecturale",
+    "coordinate_precision": "Position indicative de commune, pas une adresse géocodée",
+    "capacity_unit": "palettes/jour, hypothèse"
+  },
+  {
+    "id": "paris",
+    "name": "Zone Paris · démo",
+    "kind": "distribution",
+    "region": "Île-de-France",
+    "lon": 2.0,
+    "lat": 48.3,
+    "position": [
+      -2.11873,
+      -5.72666
+    ],
+    "public": false,
+    "source": null,
+    "address": "Zone agrégée fictive, aucun dépôt CCEP revendiqué",
+    "capacity": 0,
+    "architecture": "Zone de distribution fictive",
+    "coordinate_precision": "Localisation de ville indicative"
+  },
+  {
+    "id": "lille",
+    "name": "Zone Lille · démo",
+    "kind": "distribution",
+    "region": "Nord",
+    "lon": 3.06,
+    "lat": 50.63,
+    "position": [
+      0.1215,
+      -13.12074
+    ],
+    "public": false,
+    "source": null,
+    "address": "Zone agrégée fictive, aucun dépôt CCEP revendiqué",
+    "capacity": 0,
+    "architecture": "Zone de distribution fictive",
+    "coordinate_precision": "Localisation de ville indicative"
+  },
+  {
+    "id": "rennes",
+    "name": "Zone Rennes · démo",
+    "kind": "distribution",
+    "region": "Ouest",
+    "lon": -1.68,
+    "lat": 48.11,
+    "position": [
+      -9.94583,
+      -5.40475
+    ],
+    "public": false,
+    "source": null,
+    "address": "Zone agrégée fictive, aucun dépôt CCEP revendiqué",
+    "capacity": 0,
+    "architecture": "Zone de distribution fictive",
+    "coordinate_precision": "Localisation de ville indicative"
+  },
+  {
+    "id": "strasbourg",
+    "name": "Zone Strasbourg · démo",
+    "kind": "distribution",
+    "region": "Est",
+    "lon": 7.75,
+    "lat": 48.58,
+    "position": [
+      10.00468,
+      -6.90351
+    ],
+    "public": false,
+    "source": null,
+    "address": "Zone agrégée fictive, aucun dépôt CCEP revendiqué",
+    "capacity": 0,
+    "architecture": "Zone de distribution fictive",
+    "coordinate_precision": "Localisation de ville indicative"
+  },
+  {
+    "id": "bordeaux",
+    "name": "Zone Bordeaux · démo",
+    "kind": "distribution",
+    "region": "Sud-Ouest",
+    "lon": -0.58,
+    "lat": 44.84,
+    "position": [
+      -8.0803,
+      5.08399
+    ],
+    "public": false,
+    "source": null,
+    "address": "Zone agrégée fictive, aucun dépôt CCEP revendiqué",
+    "capacity": 0,
+    "architecture": "Zone de distribution fictive",
+    "coordinate_precision": "Localisation de ville indicative"
+  },
+  {
+    "id": "lyon",
+    "name": "Zone Lyon · démo",
+    "kind": "distribution",
+    "region": "Sud-Est",
+    "lon": 4.83,
+    "lat": 45.76,
+    "position": [
+      4.06383,
+      2.30086
+    ],
+    "public": false,
+    "source": null,
+    "address": "Zone agrégée fictive, aucun dépôt CCEP revendiqué",
+    "capacity": 0,
+    "architecture": "Zone de distribution fictive",
+    "coordinate_precision": "Localisation de ville indicative"
+  }
+]

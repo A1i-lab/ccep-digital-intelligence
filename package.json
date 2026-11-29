@@ -1,6 +1,6 @@
 {
   "name": "ccep-digital-intelligence",
-  "version": "1.0.0",
+  "version": "2.0.0",
   "private": true,
   "type": "module",
   "scripts": {
@@ -9,7 +9,9 @@
     "preview": "vite preview --host 127.0.0.1",
     "test": "node --test tests/*.test.mjs",
     "check": "tsc -b",
-    "test:e2e": "playwright test"
+    "test:e2e": "playwright test",
+    "lint": "eslint src",
+    "data:supply": "python3 scripts/build_supply.py"
   },
   "dependencies": {
     "@fontsource-variable/dm-sans": "5.3.0",
@@ -17,16 +19,20 @@
     "lucide-react": "0.468.0",
     "react": "19.1.0",
     "react-dom": "19.1.0",
-    "recharts": "2.15.4"
+    "recharts": "2.15.4",
+    "three": "0.180.0"
   },
   "devDependencies": {
     "@axe-core/playwright": "^4.10.2",
     "@playwright/test": "1.56.1",
     "@types/react": "19.1.0",
     "@types/react-dom": "19.1.0",
+    "@types/three": "^0.180.0",
     "@vitejs/plugin-react": "4.7.0",
+    "eslint": "^9.39.1",
     "prettier": "^3.9.6",
     "typescript": "5.8.3",
+    "typescript-eslint": "^8.46.4",
     "vite": "^6.4.6"
   }
 }

@@ -5,7 +5,7 @@ const nav = (page: any, name: string) =>
 test.beforeEach(async ({ page }) => {
   await page.goto("/");
   await expect(
-    page.getByRole("heading", { name: "Chaque donnée, une décision." }),
+    page.getByRole("heading", { name: "Performance commerciale" }),
   ).toBeVisible();
 });
 test("dashboard responds to region, channel and period; CSV export works", async ({
@@ -189,12 +189,12 @@ test("local demo reset restores state", async ({ page }) => {
 });
 test("guided tour visits every module", async ({ page }) => {
   await page.getByRole("button", { name: "Visite guidée · 3 min" }).click();
-  for (let i = 0; i < 5; i++)
+  for (let i = 0; i < 7; i++)
     await page
       .locator(".tour")
       .getByRole("button", { name: "Continuer" })
       .click();
-  await expect(page.locator(".tour")).toContainText("6 / 6");
+  await expect(page.locator(".tour")).toContainText("8 / 8");
   await page
     .locator(".tour")
     .getByRole("button", { name: "Terminer", exact: true })
@@ -257,7 +257,7 @@ test("mobile navigation, no page overflow and full screenshot", async ({
   await expect(page.getByLabel("Ouvrir le menu")).toBeVisible();
   await page.getByLabel("Ouvrir le menu").click();
   await nav(page, "Qualité des produits").click();
-  await expect(page.locator("main h1")).toContainText("La confiance");
+  await expect(page.locator("main h1")).toContainText("Référentiel produits");
   expect(
     await page.evaluate(
       () => document.documentElement.scrollWidth <= window.innerWidth,

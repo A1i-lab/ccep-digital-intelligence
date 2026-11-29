@@ -1,18 +1,18 @@
 import {
-  Check,
-  ClipboardList,
-  Download,
-  Info,
-  Plus,
-  Search,
-  Target,
-  Users,
+Check,
+ClipboardList,
+Download,
+Info,
+Plus,
+Search,
+Target,
+Users,
 } from "lucide-react";
-import { useEffect, useState } from "react";
+import { useEffect,useState } from "react";
 import { Stat } from "../components/ui";
-import { csv, money, number, type Customer } from "../domain";
+import { csv,money,number,type Customer } from "../domain";
 
-import { Button, Card, Empty, Pill } from "../components/ui";
+import { Button,Card,Empty,Pill } from "../components/ui";
 import { download } from "../lib/utils";
 
 export default function Customers({

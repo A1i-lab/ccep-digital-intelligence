@@ -1,0 +1,1234 @@
+[
+  {
+    "id": "socx-paris",
+    "origin": "socx",
+    "destination": "paris",
+    "points": [
+      [
+        -1.16427,
+        -14.10321
+      ],
+      [
+        -2.11873,
+        -5.72666
+      ]
+    ],
+    "lonlat": [
+      [
+        2.4215,
+        50.9372
+      ],
+      [
+        2.0,
+        48.3
+      ]
+    ],
+    "distance": 333.4,
+    "road_factor": 1.13,
+    "kind": "outbound"
+  },
+  {
+    "id": "socx-lille",
+    "origin": "socx",
+    "destination": "lille",
+    "points": [
+      [
+        -1.16427,
+        -14.10321
+      ],
+      [
+        -3.93816,
+        -9.38252
+      ],
+      [
+        0.1215,
+        -13.12074
+      ]
+    ],
+    "lonlat": [
+      [
+        2.4215,
+        50.9372
+      ],
+      [
+        1.1,
+        49.44
+      ],
+      [
+        3.06,
+        50.63
+      ]
+    ],
+    "distance": 434.8,
+    "road_factor": 1.13,
+    "kind": "outbound"
+  },
+  {
+    "id": "socx-rennes",
+    "origin": "socx",
+    "destination": "rennes",
+    "points": [
+      [
+        -1.16427,
+        -14.10321
+      ],
+      [
+        -3.93816,
+        -9.38252
+      ],
+      [
+        -9.94583,
+        -5.40475
+      ]
+    ],
+    "lonlat": [
+      [
+        2.4215,
+        50.9372
+      ],
+      [
+        1.1,
+        49.44
+      ],
+      [
+        -1.68,
+        48.11
+      ]
+    ],
+    "distance": 501.5,
+    "road_factor": 1.13,
+    "kind": "outbound"
+  },
+  {
+    "id": "socx-strasbourg",
+    "origin": "socx",
+    "destination": "strasbourg",
+    "points": [
+      [
+        -1.16427,
+        -14.10321
+      ],
+      [
+        6.68604,
+        -7.08655
+      ],
+      [
+        10.00468,
+        -6.90351
+      ]
+    ],
+    "lonlat": [
+      [
+        2.4215,
+        50.9372
+      ],
+      [
+        6.18,
+        48.69
+      ],
+      [
+        7.75,
+        48.58
+      ]
+    ],
+    "distance": 547.9,
+    "road_factor": 1.13,
+    "kind": "outbound"
+  },
+  {
+    "id": "socx-bordeaux",
+    "origin": "socx",
+    "destination": "bordeaux",
+    "points": [
+      [
+        -1.16427,
+        -14.10321
+      ],
+      [
+        -3.93816,
+        -9.38252
+      ],
+      [
+        -5.81877,
+        -0.35186
+      ],
+      [
+        -8.0803,
+        5.08399
+      ]
+    ],
+    "lonlat": [
+      [
+        2.4215,
+        50.9372
+      ],
+      [
+        1.1,
+        49.44
+      ],
+      [
+        0.34,
+        46.58
+      ],
+      [
+        -0.58,
+        44.84
+      ]
+    ],
+    "distance": 814.2,
+    "road_factor": 1.13,
+    "kind": "outbound"
+  },
+  {
+    "id": "socx-lyon",
+    "origin": "socx",
+    "destination": "lyon",
+    "points": [
+      [
+        -1.16427,
+        -14.10321
+      ],
+      [
+        2.1425,
+        -8.77697
+      ],
+      [
+        4.06383,
+        2.30086
+      ]
+    ],
+    "lonlat": [
+      [
+        2.4215,
+        50.9372
+      ],
+      [
+        4.03,
+        49.26
+      ],
+      [
+        4.83,
+        45.76
+      ]
+    ],
+    "distance": 692.6,
+    "road_factor": 1.13,
+    "kind": "outbound"
+  },
+  {
+    "id": "grigny-paris",
+    "origin": "grigny",
+    "destination": "paris",
+    "points": [
+      [
+        -1.29186,
+        -6.85655
+      ],
+      [
+        -2.11873,
+        -5.72666
+      ]
+    ],
+    "lonlat": [
+      [
+        2.3861,
+        48.6584
+      ],
+      [
+        2.0,
+        48.3
+      ]
+    ],
+    "distance": 55.4,
+    "road_factor": 1.13,
+    "kind": "outbound"
+  },
+  {
+    "id": "grigny-lille",
+    "origin": "grigny",
+    "destination": "lille",
+    "points": [
+      [
+        -1.29186,
+        -6.85655
+      ],
+      [
+        0.1215,
+        -13.12074
+      ]
+    ],
+    "lonlat": [
+      [
+        2.3861,
+        48.6584
+      ],
+      [
+        3.06,
+        50.63
+      ]
+    ],
+    "distance": 254.0,
+    "road_factor": 1.13,
+    "kind": "outbound"
+  },
+  {
+    "id": "grigny-rennes",
+    "origin": "grigny",
+    "destination": "rennes",
+    "points": [
+      [
+        -1.29186,
+        -6.85655
+      ],
+      [
+        -9.94583,
+        -5.40475
+      ]
+    ],
+    "lonlat": [
+      [
+        2.3861,
+        48.6584
+      ],
+      [
+        -1.68,
+        48.11
+      ]
+    ],
+    "distance": 347.0,
+    "road_factor": 1.13,
+    "kind": "outbound"
+  },
+  {
+    "id": "grigny-strasbourg",
+    "origin": "grigny",
+    "destination": "strasbourg",
+    "points": [
+      [
+        -1.29186,
+        -6.85655
+      ],
+      [
+        10.00468,
+        -6.90351
+      ]
+    ],
+    "lonlat": [
+      [
+        2.3861,
+        48.6584
+      ],
+      [
+        7.75,
+        48.58
+      ]
+    ],
+    "distance": 446.8,
+    "road_factor": 1.13,
+    "kind": "outbound"
+  },
+  {
+    "id": "grigny-bordeaux",
+    "origin": "grigny",
+    "destination": "bordeaux",
+    "points": [
+      [
+        -1.29186,
+        -6.85655
+      ],
+      [
+        -5.81877,
+        -0.35186
+      ],
+      [
+        -8.0803,
+        5.08399
+      ]
+    ],
+    "lonlat": [
+      [
+        2.3861,
+        48.6584
+      ],
+      [
+        0.34,
+        46.58
+      ],
+      [
+        -0.58,
+        44.84
+      ]
+    ],
+    "distance": 546.3,
+    "road_factor": 1.13,
+    "kind": "outbound"
+  },
+  {
+    "id": "grigny-lyon",
+    "origin": "grigny",
+    "destination": "lyon",
+    "points": [
+      [
+        -1.29186,
+        -6.85655
+      ],
+      [
+        4.06383,
+        2.30086
+      ]
+    ],
+    "lonlat": [
+      [
+        2.3861,
+        48.6584
+      ],
+      [
+        4.83,
+        45.76
+      ]
+    ],
+    "distance": 419.6,
+    "road_factor": 1.13,
+    "kind": "outbound"
+  },
+  {
+    "id": "castanet-paris",
+    "origin": "castanet",
+    "destination": "paris",
+    "points": [
+      [
+        -3.45091,
+        9.46192
+      ],
+      [
+        -3.85841,
+        2.05161
+      ],
+      [
+        -2.11873,
+        -5.72666
+      ]
+    ],
+    "lonlat": [
+      [
+        1.5069,
+        43.5083
+      ],
+      [
+        1.26,
+        45.84
+      ],
+      [
+        2.0,
+        48.3
+      ]
+    ],
+    "distance": 608.8,
+    "road_factor": 1.13,
+    "kind": "outbound"
+  },
+  {
+    "id": "castanet-lille",
+    "origin": "castanet",
+    "destination": "lille",
+    "points": [
+      [
+        -3.45091,
+        9.46192
+      ],
+      [
+        -1.30261,
+        -1.59155
+      ],
+      [
+        -1.29186,
+        -6.85655
+      ],
+      [
+        0.1215,
+        -13.12074
+      ]
+    ],
+    "lonlat": [
+      [
+        1.5069,
+        43.5083
+      ],
+      [
+        2.4,
+        47.0
+      ],
+      [
+        2.3861,
+        48.6584
+      ],
+      [
+        3.06,
+        50.63
+      ]
+    ],
+    "distance": 907.6,
+    "road_factor": 1.13,
+    "kind": "outbound"
+  },
+  {
+    "id": "castanet-rennes",
+    "origin": "castanet",
+    "destination": "rennes",
+    "points": [
+      [
+        -3.45091,
+        9.46192
+      ],
+      [
+        -5.81877,
+        -0.35186
+      ],
+      [
+        -9.94583,
+        -5.40475
+      ]
+    ],
+    "lonlat": [
+      [
+        1.5069,
+        43.5083
+      ],
+      [
+        0.34,
+        46.58
+      ],
+      [
+        -1.68,
+        48.11
+      ]
+    ],
+    "distance": 657.3,
+    "road_factor": 1.13,
+    "kind": "outbound"
+  },
+  {
+    "id": "castanet-strasbourg",
+    "origin": "castanet",
+    "destination": "strasbourg",
+    "points": [
+      [
+        -3.45091,
+        9.46192
+      ],
+      [
+        4.06383,
+        2.30086
+      ],
+      [
+        10.00468,
+        -6.90351
+      ]
+    ],
+    "lonlat": [
+      [
+        1.5069,
+        43.5083
+      ],
+      [
+        4.83,
+        45.76
+      ],
+      [
+        7.75,
+        48.58
+      ]
+    ],
+    "distance": 843.8,
+    "road_factor": 1.13,
+    "kind": "outbound"
+  },
+  {
+    "id": "castanet-bordeaux",
+    "origin": "castanet",
+    "destination": "bordeaux",
+    "points": [
+      [
+        -3.45091,
+        9.46192
+      ],
+      [
+        -8.0803,
+        5.08399
+      ]
+    ],
+    "lonlat": [
+      [
+        1.5069,
+        43.5083
+      ],
+      [
+        -0.58,
+        44.84
+      ]
+    ],
+    "distance": 252.0,
+    "road_factor": 1.13,
+    "kind": "outbound"
+  },
+  {
+    "id": "castanet-lyon",
+    "origin": "castanet",
+    "destination": "lyon",
+    "points": [
+      [
+        -3.45091,
+        9.46192
+      ],
+      [
+        4.06383,
+        2.30086
+      ]
+    ],
+    "lonlat": [
+      [
+        1.5069,
+        43.5083
+      ],
+      [
+        4.83,
+        45.76
+      ]
+    ],
+    "distance": 410.5,
+    "road_factor": 1.13,
+    "kind": "outbound"
+  },
+  {
+    "id": "pennes-paris",
+    "origin": "pennes",
+    "destination": "paris",
+    "points": [
+      [
+        5.37677,
+        9.75782
+      ],
+      [
+        0.17761,
+        2.2844
+      ],
+      [
+        -2.11873,
+        -5.72666
+      ]
+    ],
+    "lonlat": [
+      [
+        5.3222,
+        43.4005
+      ],
+      [
+        3.08,
+        45.78
+      ],
+      [
+        2.0,
+        48.3
+      ]
+    ],
+    "distance": 689.7,
+    "road_factor": 1.13,
+    "kind": "outbound"
+  },
+  {
+    "id": "pennes-lille",
+    "origin": "pennes",
+    "destination": "lille",
+    "points": [
+      [
+        5.37677,
+        9.75782
+      ],
+      [
+        4.08603,
+        2.30034
+      ],
+      [
+        2.1425,
+        -8.77697
+      ],
+      [
+        0.1215,
+        -13.12074
+      ]
+    ],
+    "lonlat": [
+      [
+        5.3222,
+        43.4005
+      ],
+      [
+        4.84,
+        45.76
+      ],
+      [
+        4.03,
+        49.26
+      ],
+      [
+        3.06,
+        50.63
+      ]
+    ],
+    "distance": 933.6,
+    "road_factor": 1.13,
+    "kind": "outbound"
+  },
+  {
+    "id": "pennes-rennes",
+    "origin": "pennes",
+    "destination": "rennes",
+    "points": [
+      [
+        5.37677,
+        9.75782
+      ],
+      [
+        0.17761,
+        2.2844
+      ],
+      [
+        -7.63757,
+        -3.24994
+      ],
+      [
+        -9.94583,
+        -5.40475
+      ]
+    ],
+    "lonlat": [
+      [
+        5.3222,
+        43.4005
+      ],
+      [
+        3.08,
+        45.78
+      ],
+      [
+        -0.55,
+        47.47
+      ],
+      [
+        -1.68,
+        48.11
+      ]
+    ],
+    "distance": 863.7,
+    "road_factor": 1.13,
+    "kind": "outbound"
+  },
+  {
+    "id": "pennes-strasbourg",
+    "origin": "pennes",
+    "destination": "strasbourg",
+    "points": [
+      [
+        5.37677,
+        9.75782
+      ],
+      [
+        4.08603,
+        2.30034
+      ],
+      [
+        10.00468,
+        -6.90351
+      ]
+    ],
+    "lonlat": [
+      [
+        5.3222,
+        43.4005
+      ],
+      [
+        4.84,
+        45.76
+      ],
+      [
+        7.75,
+        48.58
+      ]
+    ],
+    "distance": 732.1,
+    "road_factor": 1.13,
+    "kind": "outbound"
+  },
+  {
+    "id": "pennes-bordeaux",
+    "origin": "pennes",
+    "destination": "bordeaux",
+    "points": [
+      [
+        5.37677,
+        9.75782
+      ],
+      [
+        0.17761,
+        2.2844
+      ],
+      [
+        -8.0803,
+        5.08399
+      ]
+    ],
+    "lonlat": [
+      [
+        5.3222,
+        43.4005
+      ],
+      [
+        3.08,
+        45.78
+      ],
+      [
+        -0.58,
+        44.84
+      ]
+    ],
+    "distance": 704.9,
+    "road_factor": 1.13,
+    "kind": "outbound"
+  },
+  {
+    "id": "pennes-lyon",
+    "origin": "pennes",
+    "destination": "lyon",
+    "points": [
+      [
+        5.37677,
+        9.75782
+      ],
+      [
+        4.06383,
+        2.30086
+      ]
+    ],
+    "lonlat": [
+      [
+        5.3222,
+        43.4005
+      ],
+      [
+        4.83,
+        45.76
+      ]
+    ],
+    "distance": 299.5,
+    "road_factor": 1.13,
+    "kind": "outbound"
+  },
+  {
+    "id": "paris-socx",
+    "origin": "paris",
+    "destination": "socx",
+    "points": [
+      [
+        -2.11873,
+        -5.72666
+      ],
+      [
+        -1.16427,
+        -14.10321
+      ]
+    ],
+    "lonlat": [
+      [
+        2.0,
+        48.3
+      ],
+      [
+        2.4215,
+        50.9372
+      ]
+    ],
+    "distance": 333.4,
+    "road_factor": 1.13,
+    "kind": "return"
+  },
+  {
+    "id": "paris-infineo",
+    "origin": "paris",
+    "destination": "infineo",
+    "points": [
+      [
+        -2.11873,
+        -5.72666
+      ],
+      [
+        4.11255,
+        -1.54959
+      ]
+    ],
+    "lonlat": [
+      [
+        2.0,
+        48.3
+      ],
+      [
+        4.8935,
+        46.9728
+      ]
+    ],
+    "distance": 296.7,
+    "road_factor": 1.13,
+    "kind": "recycling"
+  },
+  {
+    "id": "lille-socx",
+    "origin": "lille",
+    "destination": "socx",
+    "points": [
+      [
+        0.1215,
+        -13.12074
+      ],
+      [
+        -3.93816,
+        -9.38252
+      ],
+      [
+        -1.16427,
+        -14.10321
+      ]
+    ],
+    "lonlat": [
+      [
+        3.06,
+        50.63
+      ],
+      [
+        1.1,
+        49.44
+      ],
+      [
+        2.4215,
+        50.9372
+      ]
+    ],
+    "distance": 434.8,
+    "road_factor": 1.13,
+    "kind": "return"
+  },
+  {
+    "id": "lille-infineo",
+    "origin": "lille",
+    "destination": "infineo",
+    "points": [
+      [
+        0.1215,
+        -13.12074
+      ],
+      [
+        2.1425,
+        -8.77697
+      ],
+      [
+        4.11255,
+        -1.54959
+      ]
+    ],
+    "lonlat": [
+      [
+        3.06,
+        50.63
+      ],
+      [
+        4.03,
+        49.26
+      ],
+      [
+        4.8935,
+        46.9728
+      ]
+    ],
+    "distance": 485.8,
+    "road_factor": 1.13,
+    "kind": "recycling"
+  },
+  {
+    "id": "rennes-socx",
+    "origin": "rennes",
+    "destination": "socx",
+    "points": [
+      [
+        -9.94583,
+        -5.40475
+      ],
+      [
+        -3.93816,
+        -9.38252
+      ],
+      [
+        -1.16427,
+        -14.10321
+      ]
+    ],
+    "lonlat": [
+      [
+        -1.68,
+        48.11
+      ],
+      [
+        1.1,
+        49.44
+      ],
+      [
+        2.4215,
+        50.9372
+      ]
+    ],
+    "distance": 501.5,
+    "road_factor": 1.13,
+    "kind": "return"
+  },
+  {
+    "id": "rennes-infineo",
+    "origin": "rennes",
+    "destination": "infineo",
+    "points": [
+      [
+        -9.94583,
+        -5.40475
+      ],
+      [
+        -4.99973,
+        -2.89777
+      ],
+      [
+        4.11255,
+        -1.54959
+      ]
+    ],
+    "lonlat": [
+      [
+        -1.68,
+        48.11
+      ],
+      [
+        0.68,
+        47.39
+      ],
+      [
+        4.8935,
+        46.9728
+      ]
+    ],
+    "distance": 583.6,
+    "road_factor": 1.13,
+    "kind": "recycling"
+  },
+  {
+    "id": "strasbourg-socx",
+    "origin": "strasbourg",
+    "destination": "socx",
+    "points": [
+      [
+        10.00468,
+        -6.90351
+      ],
+      [
+        6.68604,
+        -7.08655
+      ],
+      [
+        -1.16427,
+        -14.10321
+      ]
+    ],
+    "lonlat": [
+      [
+        7.75,
+        48.58
+      ],
+      [
+        6.18,
+        48.69
+      ],
+      [
+        2.4215,
+        50.9372
+      ]
+    ],
+    "distance": 547.9,
+    "road_factor": 1.13,
+    "kind": "return"
+  },
+  {
+    "id": "strasbourg-infineo",
+    "origin": "strasbourg",
+    "destination": "infineo",
+    "points": [
+      [
+        10.00468,
+        -6.90351
+      ],
+      [
+        4.11255,
+        -1.54959
+      ]
+    ],
+    "lonlat": [
+      [
+        7.75,
+        48.58
+      ],
+      [
+        4.8935,
+        46.9728
+      ]
+    ],
+    "distance": 314.9,
+    "road_factor": 1.13,
+    "kind": "recycling"
+  },
+  {
+    "id": "bordeaux-socx",
+    "origin": "bordeaux",
+    "destination": "socx",
+    "points": [
+      [
+        -8.0803,
+        5.08399
+      ],
+      [
+        -5.81877,
+        -0.35186
+      ],
+      [
+        -3.93816,
+        -9.38252
+      ],
+      [
+        -1.16427,
+        -14.10321
+      ]
+    ],
+    "lonlat": [
+      [
+        -0.58,
+        44.84
+      ],
+      [
+        0.34,
+        46.58
+      ],
+      [
+        1.1,
+        49.44
+      ],
+      [
+        2.4215,
+        50.9372
+      ]
+    ],
+    "distance": 814.2,
+    "road_factor": 1.13,
+    "kind": "return"
+  },
+  {
+    "id": "bordeaux-infineo",
+    "origin": "bordeaux",
+    "destination": "infineo",
+    "points": [
+      [
+        -8.0803,
+        5.08399
+      ],
+      [
+        -3.85841,
+        2.05161
+      ],
+      [
+        4.11255,
+        -1.54959
+      ]
+    ],
+    "lonlat": [
+      [
+        -0.58,
+        44.84
+      ],
+      [
+        1.26,
+        45.84
+      ],
+      [
+        4.8935,
+        46.9728
+      ]
+    ],
+    "distance": 551.5,
+    "road_factor": 1.13,
+    "kind": "recycling"
+  },
+  {
+    "id": "lyon-socx",
+    "origin": "lyon",
+    "destination": "socx",
+    "points": [
+      [
+        4.06383,
+        2.30086
+      ],
+      [
+        2.1425,
+        -8.77697
+      ],
+      [
+        -1.16427,
+        -14.10321
+      ]
+    ],
+    "lonlat": [
+      [
+        4.83,
+        45.76
+      ],
+      [
+        4.03,
+        49.26
+      ],
+      [
+        2.4215,
+        50.9372
+      ]
+    ],
+    "distance": 692.6,
+    "road_factor": 1.13,
+    "kind": "return"
+  },
+  {
+    "id": "lyon-infineo",
+    "origin": "lyon",
+    "destination": "infineo",
+    "points": [
+      [
+        4.06383,
+        2.30086
+      ],
+      [
+        4.11255,
+        -1.54959
+      ]
+    ],
+    "lonlat": [
+      [
+        4.83,
+        45.76
+      ],
+      [
+        4.8935,
+        46.9728
+      ]
+    ],
+    "distance": 152.3,
+    "road_factor": 1.13,
+    "kind": "recycling"
+  }
+]

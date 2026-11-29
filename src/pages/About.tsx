@@ -23,6 +23,26 @@ export default function About({
   const [confirm, setConfirm] = useState(false);
   const sources = [
     {
+      title: "CCEP France · implantations industrielles",
+      url: "https://www.cocacolaep.com/fr/qui-sommes-nous/nos-implantations/",
+      text: "Quatre usines : Socx, Grigny, Castanet-Tolosan et Les Pennes-Mirabeau. Siège à Issy et boucle PET Infineo représentés avec des bâtiments conceptuels. Positions indicatives de communes.",
+    },
+    {
+      title: "Infineo · recyclage du PET",
+      url: "https://www.infineo-economiecirculaire.com/presentation/",
+      text: "Le centre concerne le PET et le rPET. Le flux inverse simulé est indépendant des canettes aluminium et des stocks de boissons.",
+    },
+    {
+      title: "CCEP France · caractéristiques des emballages",
+      url: "https://www.cocacolaep.com/assets/France/Nos-engagements/Nos-publications/Fiches-produits-relatives-aux-qualites-et-caracteristiques-environnementales-1-1.pdf",
+      text: "Fiche du 15 janvier 2025 : canettes 33 cl et bouteilles PET 50 cl. Habillages 3D originaux ; cartons, palettes, dimensions et capacités de démonstration sont hypothétiques.",
+    },
+    {
+      title: "IGN / INSEE · géométrie simplifiée",
+      url: "https://github.com/gregoiredavid/france-geojson",
+      text: "Contours 2018 simplifiés par Grégoire David sous Licence Ouverte. France continentale projetée en Lambert 93 ; régions extrudées. Corridors conceptuels, aucun itinéraire opérationnel CCEP.",
+    },
+    {
       title: "Great execution · Rapport annuel 2025",
       url: "https://www.cocacolaep.com/investors/financial-reports-and-results/latest-annual-report/great-execution/",
       text: "MyCCEP : environ 280 000 clients inscrits et 2,38 Md€ de revenus en 2025. Contexte groupe ; aucune extrapolation aux données de la démo.",
@@ -129,10 +149,16 @@ export default function About({
       >
         <div className="architecture">
           {[
-            ["Python + NumPy", "Génération, contrôles et entraînement Ridge"],
-            ["SQLite + CSV", "Transactions et agrégations vérifiables"],
+            [
+              "Python + SciPy",
+              "Génération, Ridge et optimisation linéaire HiGHS",
+            ],
+            ["SQLite + CSV", "Transactions, stocks et flux réconciliables"],
             ["JSON versionné", "Instantané, prévisions et métriques"],
-            ["React + TypeScript", "Décision, simulation et workflows locaux"],
+            [
+              "React + Three.js",
+              "Simulation à pas fixe, scènes 3D et workflows locaux",
+            ],
           ].map((s, i) => (
             <div key={s[0]}>
               <span>

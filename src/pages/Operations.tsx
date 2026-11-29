@@ -1,19 +1,19 @@
 import {
-  CheckCircle2,
-  ChevronDown,
-  ChevronRight,
-  Download,
-  FileCheck2,
-  GitBranch,
-  Info,
-  ShoppingCart,
-  Workflow,
+CheckCircle2,
+ChevronDown,
+ChevronRight,
+Download,
+FileCheck2,
+GitBranch,
+Info,
+ShoppingCart,
+Workflow,
 } from "lucide-react";
 import { useState } from "react";
 import { Stat } from "../components/ui";
-import { csv, type Ticket } from "../domain";
+import { csv,type Ticket } from "../domain";
 
-import { Button, Card, Empty, Modal, Pill } from "../components/ui";
+import { Button,Card,Empty,Modal,Pill } from "../components/ui";
 import { download } from "../lib/utils";
 
 export default function Operations({

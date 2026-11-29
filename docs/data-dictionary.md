@@ -14,3 +14,7 @@ Tous les montants sont en euros, hors taxes fictives. Aucun GTIN réel, identifi
 | `meta` | Version, graine, dates, comptes, commandes et drapeau `synthetic=true`. |
 
 Le CA et les commandes des comptes sur 28 jours se réconcilient avec les agrégats de la vue d’ensemble. Ne pas moyenner les taux régionaux : sommer les numérateurs et dénominateurs puis diviser. L’adoption par compte est arrondie à l’entier pour l’affichage et la règle de priorité ; le taux global est calculé sur les comptes de commandes exacts.
+
+## Extension logistique 2.0
+
+Le [dictionnaire supply](supply-chain.md#dictionnaire-complémentaire) décrit facilities, products, warehouse_inventory, routes, demand, scenarios, capacity, optimization_results, planned_flows et les états événementiels du navigateur. Les données SQL et JSON sont générées ensemble ; le catalogue commercial conserve ses identifiants SKU.

@@ -1,31 +1,24 @@
-# Démonstration du 30 novembre 2026
+# Présentation recruteur · environ 3 minutes
 
-## Ouverture · 20 secondes
+Ouvrir [la démo](https://a1i-lab.github.io/ccep-digital-intelligence/). Réinitialiser les corrections via Méthode & sources si nécessaire, puis lancer « Visite guidée · 3 min ». Les huit étapes naviguent dans les modules réels ; fermer le guide permet d'explorer librement.
 
-« J’ai construit CCEP Digital Intelligence pour montrer comment je relie une problématique commerciale à une solution data utilisable. Je suis parti de vos enjeux publics autour de MyCCEP : adoption digitale, qualité produit, demandes clients et coordination opérationnelle. Tout le jeu de données est fictif ; le projet est indépendant. »
+| Temps | Action et message |
+|---|---|
+| 0:00–0:20 | Adoption digitale : « Je pars des enjeux publics MyCCEP et relie commerce B2B, qualité des données et exécution. Les données opérationnelles sont fictives. » Montrer un compte prioritaire. |
+| 0:20–0:45 | Ouvrir le réseau 3D. Identifier les quatre usines publiques, Issy siège et Infineo PET. Bâtiments conceptuels, positions indicatives. Orbiter ou sélectionner Socx. |
+| 0:45–1:05 | Choisir une mission en mouvement. Montrer la charge, l'arrivée estimée et le retour à vide. « Simulation événementielle ; ce n'est pas du suivi GPS. » Pause et reprise. |
+| 1:05–1:25 | Scenario Lab, canicule +50 %. Observer la demande et la capacité ; ne pas annoncer une rupture si le modèle sert la demande. Choisir 30 jours pour solliciter les capacités. |
+| 1:25–1:45 | Indisponibilité Grigny. Comparer usine la plus proche et réaffectation optimisée. Expliquer ce qui reste non servi s'il y en a ; retard de 12 h permet d'illustrer une fenêtre de service impossible. |
+| 1:45–2:10 | Product Studio : canette, dessus, vue éclatée, palette. Habillage original, représentation pédagogique. Lier quantité, litres et chargement. |
+| 2:10–2:35 | Fanta Orange : incohérence 24/12 unités. Proposer et valider une correction locale, constater le score et le journal dans Opérations. Aucune écriture dans un SI CCEP. |
+| 2:35–3:00 | Optimisation et sources : objectif palettes-km sous contraintes, scénarios préparés avec SciPy/HiGHS. « J'applique mes compétences data à un apprentissage des enjeux logistiques ; il faudrait vos règles et données autorisées pour valider l'usage métier. » |
 
-## Parcours · 3 minutes
+## Réponses précises
 
-1. **Vue d’ensemble, 30 s.** Choisir Ouest puis Distribution ; montrer que CA, commandes et taux sont recalculés. Expliquer qu’un taux global est un rapport de sommes, pas une moyenne de pourcentages. Revenir à France.
-2. **Adoption digitale, 35 s.** Ouvrir un compte en haut de la liste, lire le motif et la règle du score, l’ajouter au plan. « Je transforme un signal en une action préparée. Aucun message n’est envoyé. »
-3. **Prévisions & revenus, 40 s.** Montrer le WAPE du modèle et de la référence, les bornes d’incertitude, puis faire varier le prix de 2 à 8 %. « Le scénario n’est pas une recommandation ; l’élasticité est une hypothèse choisie. »
-4. **Qualité des produits, 30 s.** Filtrer les fiches incomplètes, ouvrir une référence, compléter un champ et enregistrer. Montrer le nouveau score. « La correction se conserve dans ce navigateur ; il n’y a pas de connexion Salesforce. »
-5. **Opérations digitales, 30 s.** Ouvrir une demande en retard, expliquer l’équipe de routage, la résoudre puis ouvrir le journal. « Le workflow est volontairement déterministe et explicable. »
-6. **Méthode & sources, 15 s.** Montrer les sources officielles, le pipeline Python/SQL/React et les limites. Lancer la visite guidée si une personne souhaite explorer seule.
+- **IA et prévision :** Ridge saisonnière évaluée temporellement sur ventes synthétiques, WAPE 12,48 %, référence 14,68 %. Une seule fenêtre ; aucune preuve de performance réelle CCEP.
+- **Optimisation :** programme linéaire continu préparé hors ligne, pas de solveur serveur ni de tournées de véhicules. Arrondi en missions et retours à vide explicites. Aucun gain économique garanti.
+- **Intégration SI :** Salesforce, SAP, MyCCEP et Power Automate sont des prolongements documentés, sans connexion active. Authentification, API, données autorisées et validation métier manquent pour un usage opérationnel.
+- **Écologie :** facteur diesel historique et consommation hypothétique ; pas de bilan carbone de CCEP. Infineo reçoit un flux PET indépendant, jamais des canettes transformées en PET.
+- **Qualité :** les tests contrôlent stocks, capacités, délais, conservation et géométrie simplifiée de chargement. Les corrections persistent uniquement dans ce navigateur.
 
-## Lien avec mon parcours
-
-« Chez Air France Industries KLM Engineering & Maintenance, j’ai travaillé sur la fiabilisation des données, Power BI et l’automatisation. Ici, j’applique cette même démarche à un contexte commercial B2B : comprendre le besoin, structurer la donnée, rendre les indicateurs fiables, puis aider l’utilisateur à agir. Ma formation en économétrie m’aide à distinguer une prévision, une hypothèse et un effet réellement démontré. »
-
-## Questions probables
-
-- **S’agit-il de données CCEP ?** Non, toutes les ventes, comptes, stocks et demandes sont générés. Seul le contexte métier repose sur des sources publiques.
-- **Pourquoi pas uniquement Power BI ?** Le besoin combine analyse, simulation et actions sur un workflow. Les exports et mesures DAX documentés permettent de prolonger le pilotage dans Power BI ; l’application React porte les interactions opérationnelles.
-- **Quelle IA est utilisée ?** Une régression Ridge temporelle pour prévoir les ventes fictives. Le routage et la priorisation des comptes sont des règles explicites, pas un LLM. Aucune performance sur des données CCEP n’est revendiquée.
-- **Comment l’intégrer au SI ?** Par des API sécurisées : comptes/cases/catalogue Salesforce, commandes et stocks SAP, pipeline analytique et orchestration Power Automate. Ce sont les prochaines interfaces à construire, pas des connexions existantes.
-- **Est-ce prêt pour un usage interne réel ?** Prêt comme démonstrateur de portfolio. Un usage opérationnel requiert données réelles autorisées, validation métier, authentification, rôles, backend et journal serveur.
-- **Comment le modèle est-il testé ?** Une fenêtre chronologique indépendante du 1 au 28 novembre, comparée à une référence hebdomadaire ; paramètres et intervalle fixés avant le test. Un seul split synthétique demeure une preuve limitée.
-
-## Préparation pratique
-
-Ouvrir l’application avant la visite. La page Méthode permet de remettre à zéro les modifications locales. Le mode visite guidée fonctionne sans compte. Garder la documentation et les captures du dépôt disponibles en secours. Ne présenter ni l’objectif de croissance, ni les scores, ni les délais fictifs comme des chiffres internes de CCEP.
+Si WebGL est indisponible, utiliser la vue 2D ; les fonctions de stocks/scénarios restent disponibles. Une copie compilée locale est livrée avec le ZIP, à servir avec Python. Le lien du CV reste inchangé.

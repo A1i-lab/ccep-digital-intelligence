@@ -1,0 +1,7202 @@
+[
+  {
+    "day": 0,
+    "facility": "paris",
+    "region": "Île-de-France",
+    "product": "SKU-001",
+    "forecast": 1.105,
+    "lower": 0.0,
+    "upper": 3.117,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 0,
+    "facility": "paris",
+    "region": "Île-de-France",
+    "product": "SKU-002",
+    "forecast": 1.13,
+    "lower": 0.0,
+    "upper": 3.188,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 0,
+    "facility": "paris",
+    "region": "Île-de-France",
+    "product": "SKU-003",
+    "forecast": 1.889,
+    "lower": 0.0,
+    "upper": 5.33,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 0,
+    "facility": "paris",
+    "region": "Île-de-France",
+    "product": "SKU-004",
+    "forecast": 1.597,
+    "lower": 0.0,
+    "upper": 4.505,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 1,
+    "facility": "paris",
+    "region": "Île-de-France",
+    "product": "SKU-001",
+    "forecast": 3.135,
+    "lower": 1.123,
+    "upper": 5.147,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 1,
+    "facility": "paris",
+    "region": "Île-de-France",
+    "product": "SKU-002",
+    "forecast": 3.207,
+    "lower": 1.149,
+    "upper": 5.265,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 1,
+    "facility": "paris",
+    "region": "Île-de-France",
+    "product": "SKU-003",
+    "forecast": 5.361,
+    "lower": 1.921,
+    "upper": 8.802,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 1,
+    "facility": "paris",
+    "region": "Île-de-France",
+    "product": "SKU-004",
+    "forecast": 4.532,
+    "lower": 1.623,
+    "upper": 7.44,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 2,
+    "facility": "paris",
+    "region": "Île-de-France",
+    "product": "SKU-001",
+    "forecast": 3.276,
+    "lower": 1.264,
+    "upper": 5.288,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 2,
+    "facility": "paris",
+    "region": "Île-de-France",
+    "product": "SKU-002",
+    "forecast": 3.351,
+    "lower": 1.293,
+    "upper": 5.409,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 2,
+    "facility": "paris",
+    "region": "Île-de-France",
+    "product": "SKU-003",
+    "forecast": 5.602,
+    "lower": 2.162,
+    "upper": 9.043,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 2,
+    "facility": "paris",
+    "region": "Île-de-France",
+    "product": "SKU-004",
+    "forecast": 4.735,
+    "lower": 1.827,
+    "upper": 7.643,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 3,
+    "facility": "paris",
+    "region": "Île-de-France",
+    "product": "SKU-001",
+    "forecast": 3.103,
+    "lower": 1.091,
+    "upper": 5.115,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 3,
+    "facility": "paris",
+    "region": "Île-de-France",
+    "product": "SKU-002",
+    "forecast": 3.175,
+    "lower": 1.116,
+    "upper": 5.233,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 3,
+    "facility": "paris",
+    "region": "Île-de-France",
+    "product": "SKU-003",
+    "forecast": 5.307,
+    "lower": 1.866,
+    "upper": 8.748,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 3,
+    "facility": "paris",
+    "region": "Île-de-France",
+    "product": "SKU-004",
+    "forecast": 4.485,
+    "lower": 1.577,
+    "upper": 7.394,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 4,
+    "facility": "paris",
+    "region": "Île-de-France",
+    "product": "SKU-001",
+    "forecast": 3.412,
+    "lower": 1.4,
+    "upper": 5.424,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 4,
+    "facility": "paris",
+    "region": "Île-de-France",
+    "product": "SKU-002",
+    "forecast": 3.49,
+    "lower": 1.432,
+    "upper": 5.548,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 4,
+    "facility": "paris",
+    "region": "Île-de-France",
+    "product": "SKU-003",
+    "forecast": 5.835,
+    "lower": 2.394,
+    "upper": 9.275,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 4,
+    "facility": "paris",
+    "region": "Île-de-France",
+    "product": "SKU-004",
+    "forecast": 4.932,
+    "lower": 2.024,
+    "upper": 7.84,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 5,
+    "facility": "paris",
+    "region": "Île-de-France",
+    "product": "SKU-001",
+    "forecast": 3.089,
+    "lower": 1.077,
+    "upper": 5.101,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 5,
+    "facility": "paris",
+    "region": "Île-de-France",
+    "product": "SKU-002",
+    "forecast": 3.16,
+    "lower": 1.101,
+    "upper": 5.218,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 5,
+    "facility": "paris",
+    "region": "Île-de-France",
+    "product": "SKU-003",
+    "forecast": 5.282,
+    "lower": 1.841,
+    "upper": 8.722,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 5,
+    "facility": "paris",
+    "region": "Île-de-France",
+    "product": "SKU-004",
+    "forecast": 4.464,
+    "lower": 1.556,
+    "upper": 7.372,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 6,
+    "facility": "paris",
+    "region": "Île-de-France",
+    "product": "SKU-001",
+    "forecast": 1.169,
+    "lower": 0.0,
+    "upper": 3.181,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 6,
+    "facility": "paris",
+    "region": "Île-de-France",
+    "product": "SKU-002",
+    "forecast": 1.196,
+    "lower": 0.0,
+    "upper": 3.254,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 6,
+    "facility": "paris",
+    "region": "Île-de-France",
+    "product": "SKU-003",
+    "forecast": 1.999,
+    "lower": 0.0,
+    "upper": 5.439,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 6,
+    "facility": "paris",
+    "region": "Île-de-France",
+    "product": "SKU-004",
+    "forecast": 1.689,
+    "lower": 0.0,
+    "upper": 4.597,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 7,
+    "facility": "paris",
+    "region": "Île-de-France",
+    "product": "SKU-001",
+    "forecast": 1.119,
+    "lower": 0.0,
+    "upper": 3.131,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 7,
+    "facility": "paris",
+    "region": "Île-de-France",
+    "product": "SKU-002",
+    "forecast": 1.144,
+    "lower": 0.0,
+    "upper": 3.202,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 7,
+    "facility": "paris",
+    "region": "Île-de-France",
+    "product": "SKU-003",
+    "forecast": 1.913,
+    "lower": 0.0,
+    "upper": 5.353,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 7,
+    "facility": "paris",
+    "region": "Île-de-France",
+    "product": "SKU-004",
+    "forecast": 1.617,
+    "lower": 0.0,
+    "upper": 4.525,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 8,
+    "facility": "paris",
+    "region": "Île-de-France",
+    "product": "SKU-001",
+    "forecast": 3.15,
+    "lower": 1.138,
+    "upper": 5.162,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 8,
+    "facility": "paris",
+    "region": "Île-de-France",
+    "product": "SKU-002",
+    "forecast": 3.222,
+    "lower": 1.164,
+    "upper": 5.28,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 8,
+    "facility": "paris",
+    "region": "Île-de-France",
+    "product": "SKU-003",
+    "forecast": 5.386,
+    "lower": 1.946,
+    "upper": 8.827,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 8,
+    "facility": "paris",
+    "region": "Île-de-France",
+    "product": "SKU-004",
+    "forecast": 4.553,
+    "lower": 1.645,
+    "upper": 7.461,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 9,
+    "facility": "paris",
+    "region": "Île-de-France",
+    "product": "SKU-001",
+    "forecast": 3.292,
+    "lower": 1.28,
+    "upper": 5.304,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 9,
+    "facility": "paris",
+    "region": "Île-de-France",
+    "product": "SKU-002",
+    "forecast": 3.367,
+    "lower": 1.309,
+    "upper": 5.425,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 9,
+    "facility": "paris",
+    "region": "Île-de-France",
+    "product": "SKU-003",
+    "forecast": 5.629,
+    "lower": 2.188,
+    "upper": 9.069,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 9,
+    "facility": "paris",
+    "region": "Île-de-France",
+    "product": "SKU-004",
+    "forecast": 4.758,
+    "lower": 1.849,
+    "upper": 7.666,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 10,
+    "facility": "paris",
+    "region": "Île-de-France",
+    "product": "SKU-001",
+    "forecast": 3.12,
+    "lower": 1.108,
+    "upper": 5.132,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 10,
+    "facility": "paris",
+    "region": "Île-de-France",
+    "product": "SKU-002",
+    "forecast": 3.191,
+    "lower": 1.133,
+    "upper": 5.249,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 10,
+    "facility": "paris",
+    "region": "Île-de-France",
+    "product": "SKU-003",
+    "forecast": 5.335,
+    "lower": 1.894,
+    "upper": 8.776,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 10,
+    "facility": "paris",
+    "region": "Île-de-France",
+    "product": "SKU-004",
+    "forecast": 4.509,
+    "lower": 1.601,
+    "upper": 7.417,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 11,
+    "facility": "paris",
+    "region": "Île-de-France",
+    "product": "SKU-001",
+    "forecast": 3.429,
+    "lower": 1.417,
+    "upper": 5.441,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 11,
+    "facility": "paris",
+    "region": "Île-de-France",
+    "product": "SKU-002",
+    "forecast": 3.508,
+    "lower": 1.45,
+    "upper": 5.566,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 11,
+    "facility": "paris",
+    "region": "Île-de-France",
+    "product": "SKU-003",
+    "forecast": 5.864,
+    "lower": 2.424,
+    "upper": 9.305,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 11,
+    "facility": "paris",
+    "region": "Île-de-France",
+    "product": "SKU-004",
+    "forecast": 4.957,
+    "lower": 2.049,
+    "upper": 7.865,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 12,
+    "facility": "paris",
+    "region": "Île-de-France",
+    "product": "SKU-001",
+    "forecast": 3.107,
+    "lower": 1.095,
+    "upper": 5.119,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 12,
+    "facility": "paris",
+    "region": "Île-de-France",
+    "product": "SKU-002",
+    "forecast": 3.178,
+    "lower": 1.12,
+    "upper": 5.236,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 12,
+    "facility": "paris",
+    "region": "Île-de-France",
+    "product": "SKU-003",
+    "forecast": 5.313,
+    "lower": 1.872,
+    "upper": 8.753,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 12,
+    "facility": "paris",
+    "region": "Île-de-France",
+    "product": "SKU-004",
+    "forecast": 4.491,
+    "lower": 1.582,
+    "upper": 7.399,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 13,
+    "facility": "paris",
+    "region": "Île-de-France",
+    "product": "SKU-001",
+    "forecast": 1.188,
+    "lower": 0.0,
+    "upper": 3.2,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 13,
+    "facility": "paris",
+    "region": "Île-de-France",
+    "product": "SKU-002",
+    "forecast": 1.215,
+    "lower": 0.0,
+    "upper": 3.273,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 13,
+    "facility": "paris",
+    "region": "Île-de-France",
+    "product": "SKU-003",
+    "forecast": 2.031,
+    "lower": 0.0,
+    "upper": 5.472,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 13,
+    "facility": "paris",
+    "region": "Île-de-France",
+    "product": "SKU-004",
+    "forecast": 1.717,
+    "lower": 0.0,
+    "upper": 4.625,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 14,
+    "facility": "paris",
+    "region": "Île-de-France",
+    "product": "SKU-001",
+    "forecast": 1.138,
+    "lower": 0.0,
+    "upper": 3.15,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 14,
+    "facility": "paris",
+    "region": "Île-de-France",
+    "product": "SKU-002",
+    "forecast": 1.164,
+    "lower": 0.0,
+    "upper": 3.223,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 14,
+    "facility": "paris",
+    "region": "Île-de-France",
+    "product": "SKU-003",
+    "forecast": 1.947,
+    "lower": 0.0,
+    "upper": 5.387,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 14,
+    "facility": "paris",
+    "region": "Île-de-France",
+    "product": "SKU-004",
+    "forecast": 1.645,
+    "lower": 0.0,
+    "upper": 4.553,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 15,
+    "facility": "paris",
+    "region": "Île-de-France",
+    "product": "SKU-001",
+    "forecast": 3.171,
+    "lower": 1.159,
+    "upper": 5.183,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 15,
+    "facility": "paris",
+    "region": "Île-de-France",
+    "product": "SKU-002",
+    "forecast": 3.243,
+    "lower": 1.185,
+    "upper": 5.301,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 15,
+    "facility": "paris",
+    "region": "Île-de-France",
+    "product": "SKU-003",
+    "forecast": 5.422,
+    "lower": 1.981,
+    "upper": 8.862,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 15,
+    "facility": "paris",
+    "region": "Île-de-France",
+    "product": "SKU-004",
+    "forecast": 4.583,
+    "lower": 1.675,
+    "upper": 7.491,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 16,
+    "facility": "paris",
+    "region": "Île-de-France",
+    "product": "SKU-001",
+    "forecast": 3.313,
+    "lower": 1.301,
+    "upper": 5.325,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 16,
+    "facility": "paris",
+    "region": "Île-de-France",
+    "product": "SKU-002",
+    "forecast": 3.389,
+    "lower": 1.331,
+    "upper": 5.447,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 16,
+    "facility": "paris",
+    "region": "Île-de-France",
+    "product": "SKU-003",
+    "forecast": 5.666,
+    "lower": 2.225,
+    "upper": 9.106,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 16,
+    "facility": "paris",
+    "region": "Île-de-France",
+    "product": "SKU-004",
+    "forecast": 4.789,
+    "lower": 1.881,
+    "upper": 7.697,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 17,
+    "facility": "paris",
+    "region": "Île-de-France",
+    "product": "SKU-001",
+    "forecast": 3.142,
+    "lower": 1.13,
+    "upper": 5.154,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 17,
+    "facility": "paris",
+    "region": "Île-de-France",
+    "product": "SKU-002",
+    "forecast": 3.214,
+    "lower": 1.156,
+    "upper": 5.272,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 17,
+    "facility": "paris",
+    "region": "Île-de-France",
+    "product": "SKU-003",
+    "forecast": 5.373,
+    "lower": 1.933,
+    "upper": 8.814,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 17,
+    "facility": "paris",
+    "region": "Île-de-France",
+    "product": "SKU-004",
+    "forecast": 4.541,
+    "lower": 1.633,
+    "upper": 7.45,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 18,
+    "facility": "paris",
+    "region": "Île-de-France",
+    "product": "SKU-001",
+    "forecast": 3.453,
+    "lower": 1.441,
+    "upper": 5.465,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 18,
+    "facility": "paris",
+    "region": "Île-de-France",
+    "product": "SKU-002",
+    "forecast": 3.532,
+    "lower": 1.474,
+    "upper": 5.59,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 18,
+    "facility": "paris",
+    "region": "Île-de-France",
+    "product": "SKU-003",
+    "forecast": 5.904,
+    "lower": 2.463,
+    "upper": 9.345,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 18,
+    "facility": "paris",
+    "region": "Île-de-France",
+    "product": "SKU-004",
+    "forecast": 4.99,
+    "lower": 2.082,
+    "upper": 7.898,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 19,
+    "facility": "paris",
+    "region": "Île-de-France",
+    "product": "SKU-001",
+    "forecast": 3.131,
+    "lower": 1.119,
+    "upper": 5.143,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 19,
+    "facility": "paris",
+    "region": "Île-de-France",
+    "product": "SKU-002",
+    "forecast": 3.203,
+    "lower": 1.145,
+    "upper": 5.261,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 19,
+    "facility": "paris",
+    "region": "Île-de-France",
+    "product": "SKU-003",
+    "forecast": 5.354,
+    "lower": 1.913,
+    "upper": 8.795,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 19,
+    "facility": "paris",
+    "region": "Île-de-France",
+    "product": "SKU-004",
+    "forecast": 4.525,
+    "lower": 1.617,
+    "upper": 7.433,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 20,
+    "facility": "paris",
+    "region": "Île-de-France",
+    "product": "SKU-001",
+    "forecast": 1.213,
+    "lower": 0.0,
+    "upper": 3.225,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 20,
+    "facility": "paris",
+    "region": "Île-de-France",
+    "product": "SKU-002",
+    "forecast": 1.24,
+    "lower": 0.0,
+    "upper": 3.299,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 20,
+    "facility": "paris",
+    "region": "Île-de-France",
+    "product": "SKU-003",
+    "forecast": 2.074,
+    "lower": 0.0,
+    "upper": 5.514,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 20,
+    "facility": "paris",
+    "region": "Île-de-France",
+    "product": "SKU-004",
+    "forecast": 1.753,
+    "lower": 0.0,
+    "upper": 4.661,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 21,
+    "facility": "paris",
+    "region": "Île-de-France",
+    "product": "SKU-001",
+    "forecast": 1.164,
+    "lower": 0.0,
+    "upper": 3.176,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 21,
+    "facility": "paris",
+    "region": "Île-de-France",
+    "product": "SKU-002",
+    "forecast": 1.191,
+    "lower": 0.0,
+    "upper": 3.249,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 21,
+    "facility": "paris",
+    "region": "Île-de-France",
+    "product": "SKU-003",
+    "forecast": 1.99,
+    "lower": 0.0,
+    "upper": 5.431,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 21,
+    "facility": "paris",
+    "region": "Île-de-France",
+    "product": "SKU-004",
+    "forecast": 1.682,
+    "lower": 0.0,
+    "upper": 4.59,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 22,
+    "facility": "paris",
+    "region": "Île-de-France",
+    "product": "SKU-001",
+    "forecast": 3.197,
+    "lower": 1.185,
+    "upper": 5.209,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 22,
+    "facility": "paris",
+    "region": "Île-de-France",
+    "product": "SKU-002",
+    "forecast": 3.27,
+    "lower": 1.212,
+    "upper": 5.328,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 22,
+    "facility": "paris",
+    "region": "Île-de-France",
+    "product": "SKU-003",
+    "forecast": 5.467,
+    "lower": 2.026,
+    "upper": 8.908,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 22,
+    "facility": "paris",
+    "region": "Île-de-France",
+    "product": "SKU-004",
+    "forecast": 4.621,
+    "lower": 1.713,
+    "upper": 7.529,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 23,
+    "facility": "paris",
+    "region": "Île-de-France",
+    "product": "SKU-001",
+    "forecast": 3.34,
+    "lower": 1.328,
+    "upper": 5.352,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 23,
+    "facility": "paris",
+    "region": "Île-de-France",
+    "product": "SKU-002",
+    "forecast": 3.417,
+    "lower": 1.359,
+    "upper": 5.475,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 23,
+    "facility": "paris",
+    "region": "Île-de-France",
+    "product": "SKU-003",
+    "forecast": 5.712,
+    "lower": 2.272,
+    "upper": 9.153,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 23,
+    "facility": "paris",
+    "region": "Île-de-France",
+    "product": "SKU-004",
+    "forecast": 4.828,
+    "lower": 1.92,
+    "upper": 7.736,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 24,
+    "facility": "paris",
+    "region": "Île-de-France",
+    "product": "SKU-001",
+    "forecast": 3.17,
+    "lower": 1.158,
+    "upper": 5.182,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 24,
+    "facility": "paris",
+    "region": "Île-de-France",
+    "product": "SKU-002",
+    "forecast": 3.243,
+    "lower": 1.185,
+    "upper": 5.301,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 24,
+    "facility": "paris",
+    "region": "Île-de-France",
+    "product": "SKU-003",
+    "forecast": 5.421,
+    "lower": 1.981,
+    "upper": 8.862,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 24,
+    "facility": "paris",
+    "region": "Île-de-France",
+    "product": "SKU-004",
+    "forecast": 4.582,
+    "lower": 1.674,
+    "upper": 7.49,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 25,
+    "facility": "paris",
+    "region": "Île-de-France",
+    "product": "SKU-001",
+    "forecast": 3.481,
+    "lower": 1.469,
+    "upper": 5.493,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 25,
+    "facility": "paris",
+    "region": "Île-de-France",
+    "product": "SKU-002",
+    "forecast": 3.561,
+    "lower": 1.503,
+    "upper": 5.619,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 25,
+    "facility": "paris",
+    "region": "Île-de-France",
+    "product": "SKU-003",
+    "forecast": 5.953,
+    "lower": 2.513,
+    "upper": 9.394,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 25,
+    "facility": "paris",
+    "region": "Île-de-France",
+    "product": "SKU-004",
+    "forecast": 5.032,
+    "lower": 2.124,
+    "upper": 7.94,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 26,
+    "facility": "paris",
+    "region": "Île-de-France",
+    "product": "SKU-001",
+    "forecast": 3.161,
+    "lower": 1.148,
+    "upper": 5.173,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 26,
+    "facility": "paris",
+    "region": "Île-de-France",
+    "product": "SKU-002",
+    "forecast": 3.233,
+    "lower": 1.175,
+    "upper": 5.291,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 26,
+    "facility": "paris",
+    "region": "Île-de-France",
+    "product": "SKU-003",
+    "forecast": 5.405,
+    "lower": 1.964,
+    "upper": 8.845,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 26,
+    "facility": "paris",
+    "region": "Île-de-France",
+    "product": "SKU-004",
+    "forecast": 4.568,
+    "lower": 1.66,
+    "upper": 7.476,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 27,
+    "facility": "paris",
+    "region": "Île-de-France",
+    "product": "SKU-001",
+    "forecast": 1.243,
+    "lower": 0.0,
+    "upper": 3.255,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 27,
+    "facility": "paris",
+    "region": "Île-de-France",
+    "product": "SKU-002",
+    "forecast": 1.271,
+    "lower": 0.0,
+    "upper": 3.33,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 27,
+    "facility": "paris",
+    "region": "Île-de-France",
+    "product": "SKU-003",
+    "forecast": 2.126,
+    "lower": 0.0,
+    "upper": 5.566,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 27,
+    "facility": "paris",
+    "region": "Île-de-France",
+    "product": "SKU-004",
+    "forecast": 1.797,
+    "lower": 0.0,
+    "upper": 4.705,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 28,
+    "facility": "paris",
+    "region": "Île-de-France",
+    "product": "SKU-001",
+    "forecast": 1.164,
+    "lower": 0.0,
+    "upper": 3.176,
+    "method": "Extension hebdomadaire hypothétique J29-J30"
+  },
+  {
+    "day": 28,
+    "facility": "paris",
+    "region": "Île-de-France",
+    "product": "SKU-002",
+    "forecast": 1.191,
+    "lower": 0.0,
+    "upper": 3.249,
+    "method": "Extension hebdomadaire hypothétique J29-J30"
+  },
+  {
+    "day": 28,
+    "facility": "paris",
+    "region": "Île-de-France",
+    "product": "SKU-003",
+    "forecast": 1.99,
+    "lower": 0.0,
+    "upper": 5.431,
+    "method": "Extension hebdomadaire hypothétique J29-J30"
+  },
+  {
+    "day": 28,
+    "facility": "paris",
+    "region": "Île-de-France",
+    "product": "SKU-004",
+    "forecast": 1.682,
+    "lower": 0.0,
+    "upper": 4.59,
+    "method": "Extension hebdomadaire hypothétique J29-J30"
+  },
+  {
+    "day": 29,
+    "facility": "paris",
+    "region": "Île-de-France",
+    "product": "SKU-001",
+    "forecast": 3.197,
+    "lower": 1.185,
+    "upper": 5.209,
+    "method": "Extension hebdomadaire hypothétique J29-J30"
+  },
+  {
+    "day": 29,
+    "facility": "paris",
+    "region": "Île-de-France",
+    "product": "SKU-002",
+    "forecast": 3.27,
+    "lower": 1.212,
+    "upper": 5.328,
+    "method": "Extension hebdomadaire hypothétique J29-J30"
+  },
+  {
+    "day": 29,
+    "facility": "paris",
+    "region": "Île-de-France",
+    "product": "SKU-003",
+    "forecast": 5.467,
+    "lower": 2.026,
+    "upper": 8.908,
+    "method": "Extension hebdomadaire hypothétique J29-J30"
+  },
+  {
+    "day": 29,
+    "facility": "paris",
+    "region": "Île-de-France",
+    "product": "SKU-004",
+    "forecast": 4.621,
+    "lower": 1.713,
+    "upper": 7.529,
+    "method": "Extension hebdomadaire hypothétique J29-J30"
+  },
+  {
+    "day": 0,
+    "facility": "lille",
+    "region": "Nord",
+    "product": "SKU-001",
+    "forecast": 2.232,
+    "lower": 0.374,
+    "upper": 4.09,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 0,
+    "facility": "lille",
+    "region": "Nord",
+    "product": "SKU-002",
+    "forecast": 2.003,
+    "lower": 0.336,
+    "upper": 3.671,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 0,
+    "facility": "lille",
+    "region": "Nord",
+    "product": "SKU-003",
+    "forecast": 2.736,
+    "lower": 0.458,
+    "upper": 5.013,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 0,
+    "facility": "lille",
+    "region": "Nord",
+    "product": "SKU-004",
+    "forecast": 2.232,
+    "lower": 0.374,
+    "upper": 4.09,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 1,
+    "facility": "lille",
+    "region": "Nord",
+    "product": "SKU-001",
+    "forecast": 5.06,
+    "lower": 3.202,
+    "upper": 6.918,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 1,
+    "facility": "lille",
+    "region": "Nord",
+    "product": "SKU-002",
+    "forecast": 4.542,
+    "lower": 2.874,
+    "upper": 6.21,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 1,
+    "facility": "lille",
+    "region": "Nord",
+    "product": "SKU-003",
+    "forecast": 6.202,
+    "lower": 3.925,
+    "upper": 8.479,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 1,
+    "facility": "lille",
+    "region": "Nord",
+    "product": "SKU-004",
+    "forecast": 5.061,
+    "lower": 3.203,
+    "upper": 6.919,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 2,
+    "facility": "lille",
+    "region": "Nord",
+    "product": "SKU-001",
+    "forecast": 5.062,
+    "lower": 3.204,
+    "upper": 6.92,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 2,
+    "facility": "lille",
+    "region": "Nord",
+    "product": "SKU-002",
+    "forecast": 4.544,
+    "lower": 2.876,
+    "upper": 6.212,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 2,
+    "facility": "lille",
+    "region": "Nord",
+    "product": "SKU-003",
+    "forecast": 6.205,
+    "lower": 3.928,
+    "upper": 8.482,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 2,
+    "facility": "lille",
+    "region": "Nord",
+    "product": "SKU-004",
+    "forecast": 5.063,
+    "lower": 3.205,
+    "upper": 6.921,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 3,
+    "facility": "lille",
+    "region": "Nord",
+    "product": "SKU-001",
+    "forecast": 5.49,
+    "lower": 3.632,
+    "upper": 7.348,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 3,
+    "facility": "lille",
+    "region": "Nord",
+    "product": "SKU-002",
+    "forecast": 4.928,
+    "lower": 3.261,
+    "upper": 6.596,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 3,
+    "facility": "lille",
+    "region": "Nord",
+    "product": "SKU-003",
+    "forecast": 6.73,
+    "lower": 4.452,
+    "upper": 9.007,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 3,
+    "facility": "lille",
+    "region": "Nord",
+    "product": "SKU-004",
+    "forecast": 5.491,
+    "lower": 3.633,
+    "upper": 7.349,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 4,
+    "facility": "lille",
+    "region": "Nord",
+    "product": "SKU-001",
+    "forecast": 5.289,
+    "lower": 3.431,
+    "upper": 7.147,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 4,
+    "facility": "lille",
+    "region": "Nord",
+    "product": "SKU-002",
+    "forecast": 4.748,
+    "lower": 3.08,
+    "upper": 6.415,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 4,
+    "facility": "lille",
+    "region": "Nord",
+    "product": "SKU-003",
+    "forecast": 6.483,
+    "lower": 4.206,
+    "upper": 8.76,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 4,
+    "facility": "lille",
+    "region": "Nord",
+    "product": "SKU-004",
+    "forecast": 5.29,
+    "lower": 3.432,
+    "upper": 7.148,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 5,
+    "facility": "lille",
+    "region": "Nord",
+    "product": "SKU-001",
+    "forecast": 4.725,
+    "lower": 2.867,
+    "upper": 6.582,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 5,
+    "facility": "lille",
+    "region": "Nord",
+    "product": "SKU-002",
+    "forecast": 4.241,
+    "lower": 2.573,
+    "upper": 5.909,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 5,
+    "facility": "lille",
+    "region": "Nord",
+    "product": "SKU-003",
+    "forecast": 5.791,
+    "lower": 3.514,
+    "upper": 8.068,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 5,
+    "facility": "lille",
+    "region": "Nord",
+    "product": "SKU-004",
+    "forecast": 4.725,
+    "lower": 2.867,
+    "upper": 6.584,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 6,
+    "facility": "lille",
+    "region": "Nord",
+    "product": "SKU-001",
+    "forecast": 1.442,
+    "lower": 0.0,
+    "upper": 3.3,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 6,
+    "facility": "lille",
+    "region": "Nord",
+    "product": "SKU-002",
+    "forecast": 1.295,
+    "lower": 0.0,
+    "upper": 2.962,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 6,
+    "facility": "lille",
+    "region": "Nord",
+    "product": "SKU-003",
+    "forecast": 1.768,
+    "lower": 0.0,
+    "upper": 4.045,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 6,
+    "facility": "lille",
+    "region": "Nord",
+    "product": "SKU-004",
+    "forecast": 1.443,
+    "lower": 0.0,
+    "upper": 3.301,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 7,
+    "facility": "lille",
+    "region": "Nord",
+    "product": "SKU-001",
+    "forecast": 2.231,
+    "lower": 0.373,
+    "upper": 4.089,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 7,
+    "facility": "lille",
+    "region": "Nord",
+    "product": "SKU-002",
+    "forecast": 2.003,
+    "lower": 0.335,
+    "upper": 3.67,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 7,
+    "facility": "lille",
+    "region": "Nord",
+    "product": "SKU-003",
+    "forecast": 2.734,
+    "lower": 0.457,
+    "upper": 5.012,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 7,
+    "facility": "lille",
+    "region": "Nord",
+    "product": "SKU-004",
+    "forecast": 2.231,
+    "lower": 0.373,
+    "upper": 4.089,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 8,
+    "facility": "lille",
+    "region": "Nord",
+    "product": "SKU-001",
+    "forecast": 5.061,
+    "lower": 3.203,
+    "upper": 6.918,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 8,
+    "facility": "lille",
+    "region": "Nord",
+    "product": "SKU-002",
+    "forecast": 4.542,
+    "lower": 2.875,
+    "upper": 6.21,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 8,
+    "facility": "lille",
+    "region": "Nord",
+    "product": "SKU-003",
+    "forecast": 6.203,
+    "lower": 3.926,
+    "upper": 8.48,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 8,
+    "facility": "lille",
+    "region": "Nord",
+    "product": "SKU-004",
+    "forecast": 5.061,
+    "lower": 3.203,
+    "upper": 6.919,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 9,
+    "facility": "lille",
+    "region": "Nord",
+    "product": "SKU-001",
+    "forecast": 5.064,
+    "lower": 3.206,
+    "upper": 6.922,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 9,
+    "facility": "lille",
+    "region": "Nord",
+    "product": "SKU-002",
+    "forecast": 4.546,
+    "lower": 2.878,
+    "upper": 6.213,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 9,
+    "facility": "lille",
+    "region": "Nord",
+    "product": "SKU-003",
+    "forecast": 6.207,
+    "lower": 3.93,
+    "upper": 8.484,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 9,
+    "facility": "lille",
+    "region": "Nord",
+    "product": "SKU-004",
+    "forecast": 5.065,
+    "lower": 3.207,
+    "upper": 6.923,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 10,
+    "facility": "lille",
+    "region": "Nord",
+    "product": "SKU-001",
+    "forecast": 5.493,
+    "lower": 3.636,
+    "upper": 7.351,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 10,
+    "facility": "lille",
+    "region": "Nord",
+    "product": "SKU-002",
+    "forecast": 4.931,
+    "lower": 3.263,
+    "upper": 6.599,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 10,
+    "facility": "lille",
+    "region": "Nord",
+    "product": "SKU-003",
+    "forecast": 6.733,
+    "lower": 4.456,
+    "upper": 9.011,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 10,
+    "facility": "lille",
+    "region": "Nord",
+    "product": "SKU-004",
+    "forecast": 5.494,
+    "lower": 3.636,
+    "upper": 7.352,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 11,
+    "facility": "lille",
+    "region": "Nord",
+    "product": "SKU-001",
+    "forecast": 5.294,
+    "lower": 3.436,
+    "upper": 7.152,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 11,
+    "facility": "lille",
+    "region": "Nord",
+    "product": "SKU-002",
+    "forecast": 4.752,
+    "lower": 3.084,
+    "upper": 6.419,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 11,
+    "facility": "lille",
+    "region": "Nord",
+    "product": "SKU-003",
+    "forecast": 6.489,
+    "lower": 4.212,
+    "upper": 8.766,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 11,
+    "facility": "lille",
+    "region": "Nord",
+    "product": "SKU-004",
+    "forecast": 5.295,
+    "lower": 3.436,
+    "upper": 7.153,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 12,
+    "facility": "lille",
+    "region": "Nord",
+    "product": "SKU-001",
+    "forecast": 4.731,
+    "lower": 2.873,
+    "upper": 6.588,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 12,
+    "facility": "lille",
+    "region": "Nord",
+    "product": "SKU-002",
+    "forecast": 4.246,
+    "lower": 2.579,
+    "upper": 5.914,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 12,
+    "facility": "lille",
+    "region": "Nord",
+    "product": "SKU-003",
+    "forecast": 5.798,
+    "lower": 3.521,
+    "upper": 8.076,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 12,
+    "facility": "lille",
+    "region": "Nord",
+    "product": "SKU-004",
+    "forecast": 4.731,
+    "lower": 2.873,
+    "upper": 6.589,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 13,
+    "facility": "lille",
+    "region": "Nord",
+    "product": "SKU-001",
+    "forecast": 1.45,
+    "lower": 0.0,
+    "upper": 3.307,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 13,
+    "facility": "lille",
+    "region": "Nord",
+    "product": "SKU-002",
+    "forecast": 1.301,
+    "lower": 0.0,
+    "upper": 2.969,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 13,
+    "facility": "lille",
+    "region": "Nord",
+    "product": "SKU-003",
+    "forecast": 1.777,
+    "lower": 0.0,
+    "upper": 4.054,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 13,
+    "facility": "lille",
+    "region": "Nord",
+    "product": "SKU-004",
+    "forecast": 1.45,
+    "lower": 0.0,
+    "upper": 3.308,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 14,
+    "facility": "lille",
+    "region": "Nord",
+    "product": "SKU-001",
+    "forecast": 2.239,
+    "lower": 0.382,
+    "upper": 4.097,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 14,
+    "facility": "lille",
+    "region": "Nord",
+    "product": "SKU-002",
+    "forecast": 2.01,
+    "lower": 0.343,
+    "upper": 3.678,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 14,
+    "facility": "lille",
+    "region": "Nord",
+    "product": "SKU-003",
+    "forecast": 2.745,
+    "lower": 0.468,
+    "upper": 5.022,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 14,
+    "facility": "lille",
+    "region": "Nord",
+    "product": "SKU-004",
+    "forecast": 2.24,
+    "lower": 0.382,
+    "upper": 4.098,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 15,
+    "facility": "lille",
+    "region": "Nord",
+    "product": "SKU-001",
+    "forecast": 5.07,
+    "lower": 3.213,
+    "upper": 6.928,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 15,
+    "facility": "lille",
+    "region": "Nord",
+    "product": "SKU-002",
+    "forecast": 4.551,
+    "lower": 2.884,
+    "upper": 6.219,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 15,
+    "facility": "lille",
+    "region": "Nord",
+    "product": "SKU-003",
+    "forecast": 6.215,
+    "lower": 3.938,
+    "upper": 8.492,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 15,
+    "facility": "lille",
+    "region": "Nord",
+    "product": "SKU-004",
+    "forecast": 5.071,
+    "lower": 3.213,
+    "upper": 6.929,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 16,
+    "facility": "lille",
+    "region": "Nord",
+    "product": "SKU-001",
+    "forecast": 5.075,
+    "lower": 3.217,
+    "upper": 6.933,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 16,
+    "facility": "lille",
+    "region": "Nord",
+    "product": "SKU-002",
+    "forecast": 4.556,
+    "lower": 2.888,
+    "upper": 6.223,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 16,
+    "facility": "lille",
+    "region": "Nord",
+    "product": "SKU-003",
+    "forecast": 6.221,
+    "lower": 3.944,
+    "upper": 8.498,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 16,
+    "facility": "lille",
+    "region": "Nord",
+    "product": "SKU-004",
+    "forecast": 5.076,
+    "lower": 3.218,
+    "upper": 6.934,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 17,
+    "facility": "lille",
+    "region": "Nord",
+    "product": "SKU-001",
+    "forecast": 5.506,
+    "lower": 3.648,
+    "upper": 7.364,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 17,
+    "facility": "lille",
+    "region": "Nord",
+    "product": "SKU-002",
+    "forecast": 4.942,
+    "lower": 3.275,
+    "upper": 6.61,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 17,
+    "facility": "lille",
+    "region": "Nord",
+    "product": "SKU-003",
+    "forecast": 6.749,
+    "lower": 4.472,
+    "upper": 9.026,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 17,
+    "facility": "lille",
+    "region": "Nord",
+    "product": "SKU-004",
+    "forecast": 5.507,
+    "lower": 3.649,
+    "upper": 7.365,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 18,
+    "facility": "lille",
+    "region": "Nord",
+    "product": "SKU-001",
+    "forecast": 5.308,
+    "lower": 3.45,
+    "upper": 7.165,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 18,
+    "facility": "lille",
+    "region": "Nord",
+    "product": "SKU-002",
+    "forecast": 4.764,
+    "lower": 3.097,
+    "upper": 6.432,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 18,
+    "facility": "lille",
+    "region": "Nord",
+    "product": "SKU-003",
+    "forecast": 6.506,
+    "lower": 4.229,
+    "upper": 8.783,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 18,
+    "facility": "lille",
+    "region": "Nord",
+    "product": "SKU-004",
+    "forecast": 5.309,
+    "lower": 3.45,
+    "upper": 7.167,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 19,
+    "facility": "lille",
+    "region": "Nord",
+    "product": "SKU-001",
+    "forecast": 4.746,
+    "lower": 2.888,
+    "upper": 6.604,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 19,
+    "facility": "lille",
+    "region": "Nord",
+    "product": "SKU-002",
+    "forecast": 4.26,
+    "lower": 2.592,
+    "upper": 5.928,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 19,
+    "facility": "lille",
+    "region": "Nord",
+    "product": "SKU-003",
+    "forecast": 5.817,
+    "lower": 3.54,
+    "upper": 8.094,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 19,
+    "facility": "lille",
+    "region": "Nord",
+    "product": "SKU-004",
+    "forecast": 4.747,
+    "lower": 2.889,
+    "upper": 6.605,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 20,
+    "facility": "lille",
+    "region": "Nord",
+    "product": "SKU-001",
+    "forecast": 1.466,
+    "lower": 0.0,
+    "upper": 3.324,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 20,
+    "facility": "lille",
+    "region": "Nord",
+    "product": "SKU-002",
+    "forecast": 1.316,
+    "lower": 0.0,
+    "upper": 2.984,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 20,
+    "facility": "lille",
+    "region": "Nord",
+    "product": "SKU-003",
+    "forecast": 1.797,
+    "lower": 0.0,
+    "upper": 4.074,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 20,
+    "facility": "lille",
+    "region": "Nord",
+    "product": "SKU-004",
+    "forecast": 1.467,
+    "lower": 0.0,
+    "upper": 3.325,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 21,
+    "facility": "lille",
+    "region": "Nord",
+    "product": "SKU-001",
+    "forecast": 2.257,
+    "lower": 0.4,
+    "upper": 4.115,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 21,
+    "facility": "lille",
+    "region": "Nord",
+    "product": "SKU-002",
+    "forecast": 2.026,
+    "lower": 0.359,
+    "upper": 3.694,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 21,
+    "facility": "lille",
+    "region": "Nord",
+    "product": "SKU-003",
+    "forecast": 2.767,
+    "lower": 0.49,
+    "upper": 5.044,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 21,
+    "facility": "lille",
+    "region": "Nord",
+    "product": "SKU-004",
+    "forecast": 2.258,
+    "lower": 0.4,
+    "upper": 4.116,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 22,
+    "facility": "lille",
+    "region": "Nord",
+    "product": "SKU-001",
+    "forecast": 5.09,
+    "lower": 3.232,
+    "upper": 6.948,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 22,
+    "facility": "lille",
+    "region": "Nord",
+    "product": "SKU-002",
+    "forecast": 4.569,
+    "lower": 2.901,
+    "upper": 6.236,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 22,
+    "facility": "lille",
+    "region": "Nord",
+    "product": "SKU-003",
+    "forecast": 6.239,
+    "lower": 3.962,
+    "upper": 8.516,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 22,
+    "facility": "lille",
+    "region": "Nord",
+    "product": "SKU-004",
+    "forecast": 5.091,
+    "lower": 3.233,
+    "upper": 6.949,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 23,
+    "facility": "lille",
+    "region": "Nord",
+    "product": "SKU-001",
+    "forecast": 5.096,
+    "lower": 3.238,
+    "upper": 6.954,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 23,
+    "facility": "lille",
+    "region": "Nord",
+    "product": "SKU-002",
+    "forecast": 4.574,
+    "lower": 2.907,
+    "upper": 6.242,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 23,
+    "facility": "lille",
+    "region": "Nord",
+    "product": "SKU-003",
+    "forecast": 6.246,
+    "lower": 3.969,
+    "upper": 8.523,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 23,
+    "facility": "lille",
+    "region": "Nord",
+    "product": "SKU-004",
+    "forecast": 5.097,
+    "lower": 3.239,
+    "upper": 6.955,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 24,
+    "facility": "lille",
+    "region": "Nord",
+    "product": "SKU-001",
+    "forecast": 5.528,
+    "lower": 3.67,
+    "upper": 7.386,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 24,
+    "facility": "lille",
+    "region": "Nord",
+    "product": "SKU-002",
+    "forecast": 4.962,
+    "lower": 3.294,
+    "upper": 6.63,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 24,
+    "facility": "lille",
+    "region": "Nord",
+    "product": "SKU-003",
+    "forecast": 6.776,
+    "lower": 4.499,
+    "upper": 9.053,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 24,
+    "facility": "lille",
+    "region": "Nord",
+    "product": "SKU-004",
+    "forecast": 5.529,
+    "lower": 3.671,
+    "upper": 7.387,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 25,
+    "facility": "lille",
+    "region": "Nord",
+    "product": "SKU-001",
+    "forecast": 5.331,
+    "lower": 3.473,
+    "upper": 7.189,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 25,
+    "facility": "lille",
+    "region": "Nord",
+    "product": "SKU-002",
+    "forecast": 4.785,
+    "lower": 3.118,
+    "upper": 6.453,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 25,
+    "facility": "lille",
+    "region": "Nord",
+    "product": "SKU-003",
+    "forecast": 6.534,
+    "lower": 4.257,
+    "upper": 8.812,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 25,
+    "facility": "lille",
+    "region": "Nord",
+    "product": "SKU-004",
+    "forecast": 5.332,
+    "lower": 3.474,
+    "upper": 7.19,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 26,
+    "facility": "lille",
+    "region": "Nord",
+    "product": "SKU-001",
+    "forecast": 4.771,
+    "lower": 2.913,
+    "upper": 6.628,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 26,
+    "facility": "lille",
+    "region": "Nord",
+    "product": "SKU-002",
+    "forecast": 4.282,
+    "lower": 2.615,
+    "upper": 5.95,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 26,
+    "facility": "lille",
+    "region": "Nord",
+    "product": "SKU-003",
+    "forecast": 5.847,
+    "lower": 3.57,
+    "upper": 8.125,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 26,
+    "facility": "lille",
+    "region": "Nord",
+    "product": "SKU-004",
+    "forecast": 4.771,
+    "lower": 2.913,
+    "upper": 6.629,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 27,
+    "facility": "lille",
+    "region": "Nord",
+    "product": "SKU-001",
+    "forecast": 1.492,
+    "lower": 0.0,
+    "upper": 3.35,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 27,
+    "facility": "lille",
+    "region": "Nord",
+    "product": "SKU-002",
+    "forecast": 1.339,
+    "lower": 0.0,
+    "upper": 3.007,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 27,
+    "facility": "lille",
+    "region": "Nord",
+    "product": "SKU-003",
+    "forecast": 1.829,
+    "lower": 0.0,
+    "upper": 4.106,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 27,
+    "facility": "lille",
+    "region": "Nord",
+    "product": "SKU-004",
+    "forecast": 1.492,
+    "lower": 0.0,
+    "upper": 3.351,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 28,
+    "facility": "lille",
+    "region": "Nord",
+    "product": "SKU-001",
+    "forecast": 2.257,
+    "lower": 0.4,
+    "upper": 4.115,
+    "method": "Extension hebdomadaire hypothétique J29-J30"
+  },
+  {
+    "day": 28,
+    "facility": "lille",
+    "region": "Nord",
+    "product": "SKU-002",
+    "forecast": 2.026,
+    "lower": 0.359,
+    "upper": 3.694,
+    "method": "Extension hebdomadaire hypothétique J29-J30"
+  },
+  {
+    "day": 28,
+    "facility": "lille",
+    "region": "Nord",
+    "product": "SKU-003",
+    "forecast": 2.767,
+    "lower": 0.49,
+    "upper": 5.044,
+    "method": "Extension hebdomadaire hypothétique J29-J30"
+  },
+  {
+    "day": 28,
+    "facility": "lille",
+    "region": "Nord",
+    "product": "SKU-004",
+    "forecast": 2.258,
+    "lower": 0.4,
+    "upper": 4.116,
+    "method": "Extension hebdomadaire hypothétique J29-J30"
+  },
+  {
+    "day": 29,
+    "facility": "lille",
+    "region": "Nord",
+    "product": "SKU-001",
+    "forecast": 5.09,
+    "lower": 3.232,
+    "upper": 6.948,
+    "method": "Extension hebdomadaire hypothétique J29-J30"
+  },
+  {
+    "day": 29,
+    "facility": "lille",
+    "region": "Nord",
+    "product": "SKU-002",
+    "forecast": 4.569,
+    "lower": 2.901,
+    "upper": 6.236,
+    "method": "Extension hebdomadaire hypothétique J29-J30"
+  },
+  {
+    "day": 29,
+    "facility": "lille",
+    "region": "Nord",
+    "product": "SKU-003",
+    "forecast": 6.239,
+    "lower": 3.962,
+    "upper": 8.516,
+    "method": "Extension hebdomadaire hypothétique J29-J30"
+  },
+  {
+    "day": 29,
+    "facility": "lille",
+    "region": "Nord",
+    "product": "SKU-004",
+    "forecast": 5.091,
+    "lower": 3.233,
+    "upper": 6.949,
+    "method": "Extension hebdomadaire hypothétique J29-J30"
+  },
+  {
+    "day": 0,
+    "facility": "rennes",
+    "region": "Ouest",
+    "product": "SKU-001",
+    "forecast": 1.336,
+    "lower": 0.0,
+    "upper": 3.601,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 0,
+    "facility": "rennes",
+    "region": "Ouest",
+    "product": "SKU-002",
+    "forecast": 1.734,
+    "lower": 0.0,
+    "upper": 4.673,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 0,
+    "facility": "rennes",
+    "region": "Ouest",
+    "product": "SKU-003",
+    "forecast": 0.853,
+    "lower": 0.0,
+    "upper": 2.299,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 0,
+    "facility": "rennes",
+    "region": "Ouest",
+    "product": "SKU-004",
+    "forecast": 1.76,
+    "lower": 0.0,
+    "upper": 4.743,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 1,
+    "facility": "rennes",
+    "region": "Ouest",
+    "product": "SKU-001",
+    "forecast": 3.602,
+    "lower": 1.338,
+    "upper": 5.867,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 1,
+    "facility": "rennes",
+    "region": "Ouest",
+    "product": "SKU-002",
+    "forecast": 4.675,
+    "lower": 1.736,
+    "upper": 7.613,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 1,
+    "facility": "rennes",
+    "region": "Ouest",
+    "product": "SKU-003",
+    "forecast": 2.3,
+    "lower": 0.854,
+    "upper": 3.746,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 1,
+    "facility": "rennes",
+    "region": "Ouest",
+    "product": "SKU-004",
+    "forecast": 4.745,
+    "lower": 1.762,
+    "upper": 7.727,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 2,
+    "facility": "rennes",
+    "region": "Ouest",
+    "product": "SKU-001",
+    "forecast": 3.956,
+    "lower": 1.691,
+    "upper": 6.22,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 2,
+    "facility": "rennes",
+    "region": "Ouest",
+    "product": "SKU-002",
+    "forecast": 5.133,
+    "lower": 2.195,
+    "upper": 8.072,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 2,
+    "facility": "rennes",
+    "region": "Ouest",
+    "product": "SKU-003",
+    "forecast": 2.526,
+    "lower": 1.08,
+    "upper": 3.972,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 2,
+    "facility": "rennes",
+    "region": "Ouest",
+    "product": "SKU-004",
+    "forecast": 5.21,
+    "lower": 2.228,
+    "upper": 8.193,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 3,
+    "facility": "rennes",
+    "region": "Ouest",
+    "product": "SKU-001",
+    "forecast": 3.736,
+    "lower": 1.472,
+    "upper": 6.001,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 3,
+    "facility": "rennes",
+    "region": "Ouest",
+    "product": "SKU-002",
+    "forecast": 4.848,
+    "lower": 1.91,
+    "upper": 7.787,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 3,
+    "facility": "rennes",
+    "region": "Ouest",
+    "product": "SKU-003",
+    "forecast": 2.386,
+    "lower": 0.94,
+    "upper": 3.832,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 3,
+    "facility": "rennes",
+    "region": "Ouest",
+    "product": "SKU-004",
+    "forecast": 4.921,
+    "lower": 1.938,
+    "upper": 7.903,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 4,
+    "facility": "rennes",
+    "region": "Ouest",
+    "product": "SKU-001",
+    "forecast": 3.776,
+    "lower": 1.511,
+    "upper": 6.04,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 4,
+    "facility": "rennes",
+    "region": "Ouest",
+    "product": "SKU-002",
+    "forecast": 4.9,
+    "lower": 1.961,
+    "upper": 7.839,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 4,
+    "facility": "rennes",
+    "region": "Ouest",
+    "product": "SKU-003",
+    "forecast": 2.411,
+    "lower": 0.965,
+    "upper": 3.857,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 4,
+    "facility": "rennes",
+    "region": "Ouest",
+    "product": "SKU-004",
+    "forecast": 4.973,
+    "lower": 1.991,
+    "upper": 7.956,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 5,
+    "facility": "rennes",
+    "region": "Ouest",
+    "product": "SKU-001",
+    "forecast": 3.585,
+    "lower": 1.321,
+    "upper": 5.85,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 5,
+    "facility": "rennes",
+    "region": "Ouest",
+    "product": "SKU-002",
+    "forecast": 4.653,
+    "lower": 1.714,
+    "upper": 7.591,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 5,
+    "facility": "rennes",
+    "region": "Ouest",
+    "product": "SKU-003",
+    "forecast": 2.29,
+    "lower": 0.844,
+    "upper": 3.736,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 5,
+    "facility": "rennes",
+    "region": "Ouest",
+    "product": "SKU-004",
+    "forecast": 4.722,
+    "lower": 1.74,
+    "upper": 7.705,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 6,
+    "facility": "rennes",
+    "region": "Ouest",
+    "product": "SKU-001",
+    "forecast": 1.125,
+    "lower": 0.0,
+    "upper": 3.39,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 6,
+    "facility": "rennes",
+    "region": "Ouest",
+    "product": "SKU-002",
+    "forecast": 1.461,
+    "lower": 0.0,
+    "upper": 4.399,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 6,
+    "facility": "rennes",
+    "region": "Ouest",
+    "product": "SKU-003",
+    "forecast": 0.719,
+    "lower": 0.0,
+    "upper": 2.165,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 6,
+    "facility": "rennes",
+    "region": "Ouest",
+    "product": "SKU-004",
+    "forecast": 1.482,
+    "lower": 0.0,
+    "upper": 4.465,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 7,
+    "facility": "rennes",
+    "region": "Ouest",
+    "product": "SKU-001",
+    "forecast": 1.33,
+    "lower": 0.0,
+    "upper": 3.594,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 7,
+    "facility": "rennes",
+    "region": "Ouest",
+    "product": "SKU-002",
+    "forecast": 1.725,
+    "lower": 0.0,
+    "upper": 4.664,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 7,
+    "facility": "rennes",
+    "region": "Ouest",
+    "product": "SKU-003",
+    "forecast": 0.849,
+    "lower": 0.0,
+    "upper": 2.295,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 7,
+    "facility": "rennes",
+    "region": "Ouest",
+    "product": "SKU-004",
+    "forecast": 1.751,
+    "lower": 0.0,
+    "upper": 4.734,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 8,
+    "facility": "rennes",
+    "region": "Ouest",
+    "product": "SKU-001",
+    "forecast": 3.597,
+    "lower": 1.333,
+    "upper": 5.862,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 8,
+    "facility": "rennes",
+    "region": "Ouest",
+    "product": "SKU-002",
+    "forecast": 4.668,
+    "lower": 1.729,
+    "upper": 7.607,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 8,
+    "facility": "rennes",
+    "region": "Ouest",
+    "product": "SKU-003",
+    "forecast": 2.297,
+    "lower": 0.851,
+    "upper": 3.743,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 8,
+    "facility": "rennes",
+    "region": "Ouest",
+    "product": "SKU-004",
+    "forecast": 4.738,
+    "lower": 1.755,
+    "upper": 7.72,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 9,
+    "facility": "rennes",
+    "region": "Ouest",
+    "product": "SKU-001",
+    "forecast": 3.952,
+    "lower": 1.688,
+    "upper": 6.217,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 9,
+    "facility": "rennes",
+    "region": "Ouest",
+    "product": "SKU-002",
+    "forecast": 5.129,
+    "lower": 2.19,
+    "upper": 8.067,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 9,
+    "facility": "rennes",
+    "region": "Ouest",
+    "product": "SKU-003",
+    "forecast": 2.524,
+    "lower": 1.078,
+    "upper": 3.97,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 9,
+    "facility": "rennes",
+    "region": "Ouest",
+    "product": "SKU-004",
+    "forecast": 5.205,
+    "lower": 2.223,
+    "upper": 8.188,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 10,
+    "facility": "rennes",
+    "region": "Ouest",
+    "product": "SKU-001",
+    "forecast": 3.734,
+    "lower": 1.469,
+    "upper": 5.998,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 10,
+    "facility": "rennes",
+    "region": "Ouest",
+    "product": "SKU-002",
+    "forecast": 4.845,
+    "lower": 1.907,
+    "upper": 7.784,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 10,
+    "facility": "rennes",
+    "region": "Ouest",
+    "product": "SKU-003",
+    "forecast": 2.384,
+    "lower": 0.938,
+    "upper": 3.83,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 10,
+    "facility": "rennes",
+    "region": "Ouest",
+    "product": "SKU-004",
+    "forecast": 4.918,
+    "lower": 1.935,
+    "upper": 7.901,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 11,
+    "facility": "rennes",
+    "region": "Ouest",
+    "product": "SKU-001",
+    "forecast": 3.775,
+    "lower": 1.511,
+    "upper": 6.04,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 11,
+    "facility": "rennes",
+    "region": "Ouest",
+    "product": "SKU-002",
+    "forecast": 4.899,
+    "lower": 1.96,
+    "upper": 7.838,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 11,
+    "facility": "rennes",
+    "region": "Ouest",
+    "product": "SKU-003",
+    "forecast": 2.411,
+    "lower": 0.965,
+    "upper": 3.857,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 11,
+    "facility": "rennes",
+    "region": "Ouest",
+    "product": "SKU-004",
+    "forecast": 4.972,
+    "lower": 1.99,
+    "upper": 7.955,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 12,
+    "facility": "rennes",
+    "region": "Ouest",
+    "product": "SKU-001",
+    "forecast": 3.586,
+    "lower": 1.322,
+    "upper": 5.851,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 12,
+    "facility": "rennes",
+    "region": "Ouest",
+    "product": "SKU-002",
+    "forecast": 4.654,
+    "lower": 1.715,
+    "upper": 7.593,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 12,
+    "facility": "rennes",
+    "region": "Ouest",
+    "product": "SKU-003",
+    "forecast": 2.29,
+    "lower": 0.844,
+    "upper": 3.736,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 12,
+    "facility": "rennes",
+    "region": "Ouest",
+    "product": "SKU-004",
+    "forecast": 4.724,
+    "lower": 1.741,
+    "upper": 7.706,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 13,
+    "facility": "rennes",
+    "region": "Ouest",
+    "product": "SKU-001",
+    "forecast": 1.128,
+    "lower": 0.0,
+    "upper": 3.392,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 13,
+    "facility": "rennes",
+    "region": "Ouest",
+    "product": "SKU-002",
+    "forecast": 1.464,
+    "lower": 0.0,
+    "upper": 4.402,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 13,
+    "facility": "rennes",
+    "region": "Ouest",
+    "product": "SKU-003",
+    "forecast": 0.72,
+    "lower": 0.0,
+    "upper": 2.166,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 13,
+    "facility": "rennes",
+    "region": "Ouest",
+    "product": "SKU-004",
+    "forecast": 1.485,
+    "lower": 0.0,
+    "upper": 4.468,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 14,
+    "facility": "rennes",
+    "region": "Ouest",
+    "product": "SKU-001",
+    "forecast": 1.333,
+    "lower": 0.0,
+    "upper": 3.598,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 14,
+    "facility": "rennes",
+    "region": "Ouest",
+    "product": "SKU-002",
+    "forecast": 1.73,
+    "lower": 0.0,
+    "upper": 4.669,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 14,
+    "facility": "rennes",
+    "region": "Ouest",
+    "product": "SKU-003",
+    "forecast": 0.852,
+    "lower": 0.0,
+    "upper": 2.298,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 14,
+    "facility": "rennes",
+    "region": "Ouest",
+    "product": "SKU-004",
+    "forecast": 1.756,
+    "lower": 0.0,
+    "upper": 4.739,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 15,
+    "facility": "rennes",
+    "region": "Ouest",
+    "product": "SKU-001",
+    "forecast": 3.602,
+    "lower": 1.338,
+    "upper": 5.867,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 15,
+    "facility": "rennes",
+    "region": "Ouest",
+    "product": "SKU-002",
+    "forecast": 4.675,
+    "lower": 1.736,
+    "upper": 7.614,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 15,
+    "facility": "rennes",
+    "region": "Ouest",
+    "product": "SKU-003",
+    "forecast": 2.3,
+    "lower": 0.854,
+    "upper": 3.746,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 15,
+    "facility": "rennes",
+    "region": "Ouest",
+    "product": "SKU-004",
+    "forecast": 4.745,
+    "lower": 1.762,
+    "upper": 7.727,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 16,
+    "facility": "rennes",
+    "region": "Ouest",
+    "product": "SKU-001",
+    "forecast": 3.959,
+    "lower": 1.694,
+    "upper": 6.223,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 16,
+    "facility": "rennes",
+    "region": "Ouest",
+    "product": "SKU-002",
+    "forecast": 5.137,
+    "lower": 2.199,
+    "upper": 8.076,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 16,
+    "facility": "rennes",
+    "region": "Ouest",
+    "product": "SKU-003",
+    "forecast": 2.528,
+    "lower": 1.082,
+    "upper": 3.974,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 16,
+    "facility": "rennes",
+    "region": "Ouest",
+    "product": "SKU-004",
+    "forecast": 5.214,
+    "lower": 2.232,
+    "upper": 8.197,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 17,
+    "facility": "rennes",
+    "region": "Ouest",
+    "product": "SKU-001",
+    "forecast": 3.742,
+    "lower": 1.478,
+    "upper": 6.007,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 17,
+    "facility": "rennes",
+    "region": "Ouest",
+    "product": "SKU-002",
+    "forecast": 4.856,
+    "lower": 1.918,
+    "upper": 7.795,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 17,
+    "facility": "rennes",
+    "region": "Ouest",
+    "product": "SKU-003",
+    "forecast": 2.39,
+    "lower": 0.944,
+    "upper": 3.836,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 17,
+    "facility": "rennes",
+    "region": "Ouest",
+    "product": "SKU-004",
+    "forecast": 4.929,
+    "lower": 1.946,
+    "upper": 7.911,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 18,
+    "facility": "rennes",
+    "region": "Ouest",
+    "product": "SKU-001",
+    "forecast": 3.785,
+    "lower": 1.52,
+    "upper": 6.049,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 18,
+    "facility": "rennes",
+    "region": "Ouest",
+    "product": "SKU-002",
+    "forecast": 4.912,
+    "lower": 1.973,
+    "upper": 7.85,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 18,
+    "facility": "rennes",
+    "region": "Ouest",
+    "product": "SKU-003",
+    "forecast": 2.417,
+    "lower": 0.971,
+    "upper": 3.863,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 18,
+    "facility": "rennes",
+    "region": "Ouest",
+    "product": "SKU-004",
+    "forecast": 4.985,
+    "lower": 2.002,
+    "upper": 7.968,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 19,
+    "facility": "rennes",
+    "region": "Ouest",
+    "product": "SKU-001",
+    "forecast": 3.597,
+    "lower": 1.333,
+    "upper": 5.862,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 19,
+    "facility": "rennes",
+    "region": "Ouest",
+    "product": "SKU-002",
+    "forecast": 4.668,
+    "lower": 1.73,
+    "upper": 7.607,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 19,
+    "facility": "rennes",
+    "region": "Ouest",
+    "product": "SKU-003",
+    "forecast": 2.297,
+    "lower": 0.851,
+    "upper": 3.743,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 19,
+    "facility": "rennes",
+    "region": "Ouest",
+    "product": "SKU-004",
+    "forecast": 4.738,
+    "lower": 1.756,
+    "upper": 7.721,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 20,
+    "facility": "rennes",
+    "region": "Ouest",
+    "product": "SKU-001",
+    "forecast": 1.14,
+    "lower": 0.0,
+    "upper": 3.405,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 20,
+    "facility": "rennes",
+    "region": "Ouest",
+    "product": "SKU-002",
+    "forecast": 1.48,
+    "lower": 0.0,
+    "upper": 4.419,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 20,
+    "facility": "rennes",
+    "region": "Ouest",
+    "product": "SKU-003",
+    "forecast": 0.728,
+    "lower": 0.0,
+    "upper": 2.174,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 20,
+    "facility": "rennes",
+    "region": "Ouest",
+    "product": "SKU-004",
+    "forecast": 1.502,
+    "lower": 0.0,
+    "upper": 4.485,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 21,
+    "facility": "rennes",
+    "region": "Ouest",
+    "product": "SKU-001",
+    "forecast": 1.348,
+    "lower": 0.0,
+    "upper": 3.612,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 21,
+    "facility": "rennes",
+    "region": "Ouest",
+    "product": "SKU-002",
+    "forecast": 1.749,
+    "lower": 0.0,
+    "upper": 4.687,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 21,
+    "facility": "rennes",
+    "region": "Ouest",
+    "product": "SKU-003",
+    "forecast": 0.861,
+    "lower": 0.0,
+    "upper": 2.307,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 21,
+    "facility": "rennes",
+    "region": "Ouest",
+    "product": "SKU-004",
+    "forecast": 1.775,
+    "lower": 0.0,
+    "upper": 4.758,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 22,
+    "facility": "rennes",
+    "region": "Ouest",
+    "product": "SKU-001",
+    "forecast": 3.618,
+    "lower": 1.354,
+    "upper": 5.883,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 22,
+    "facility": "rennes",
+    "region": "Ouest",
+    "product": "SKU-002",
+    "forecast": 4.695,
+    "lower": 1.756,
+    "upper": 7.634,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 22,
+    "facility": "rennes",
+    "region": "Ouest",
+    "product": "SKU-003",
+    "forecast": 2.31,
+    "lower": 0.864,
+    "upper": 3.756,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 22,
+    "facility": "rennes",
+    "region": "Ouest",
+    "product": "SKU-004",
+    "forecast": 4.765,
+    "lower": 1.783,
+    "upper": 7.748,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 23,
+    "facility": "rennes",
+    "region": "Ouest",
+    "product": "SKU-001",
+    "forecast": 3.976,
+    "lower": 1.711,
+    "upper": 6.24,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 23,
+    "facility": "rennes",
+    "region": "Ouest",
+    "product": "SKU-002",
+    "forecast": 5.16,
+    "lower": 2.221,
+    "upper": 8.098,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 23,
+    "facility": "rennes",
+    "region": "Ouest",
+    "product": "SKU-003",
+    "forecast": 2.539,
+    "lower": 1.093,
+    "upper": 3.985,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 23,
+    "facility": "rennes",
+    "region": "Ouest",
+    "product": "SKU-004",
+    "forecast": 5.237,
+    "lower": 2.254,
+    "upper": 8.219,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 24,
+    "facility": "rennes",
+    "region": "Ouest",
+    "product": "SKU-001",
+    "forecast": 3.761,
+    "lower": 1.496,
+    "upper": 6.025,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 24,
+    "facility": "rennes",
+    "region": "Ouest",
+    "product": "SKU-002",
+    "forecast": 4.88,
+    "lower": 1.942,
+    "upper": 7.819,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 24,
+    "facility": "rennes",
+    "region": "Ouest",
+    "product": "SKU-003",
+    "forecast": 2.401,
+    "lower": 0.955,
+    "upper": 3.848,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 24,
+    "facility": "rennes",
+    "region": "Ouest",
+    "product": "SKU-004",
+    "forecast": 4.953,
+    "lower": 1.971,
+    "upper": 7.936,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 25,
+    "facility": "rennes",
+    "region": "Ouest",
+    "product": "SKU-001",
+    "forecast": 3.805,
+    "lower": 1.54,
+    "upper": 6.069,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 25,
+    "facility": "rennes",
+    "region": "Ouest",
+    "product": "SKU-002",
+    "forecast": 4.938,
+    "lower": 1.999,
+    "upper": 7.876,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 25,
+    "facility": "rennes",
+    "region": "Ouest",
+    "product": "SKU-003",
+    "forecast": 2.43,
+    "lower": 0.984,
+    "upper": 3.876,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 25,
+    "facility": "rennes",
+    "region": "Ouest",
+    "product": "SKU-004",
+    "forecast": 5.011,
+    "lower": 2.029,
+    "upper": 7.994,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 26,
+    "facility": "rennes",
+    "region": "Ouest",
+    "product": "SKU-001",
+    "forecast": 3.619,
+    "lower": 1.354,
+    "upper": 5.883,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 26,
+    "facility": "rennes",
+    "region": "Ouest",
+    "product": "SKU-002",
+    "forecast": 4.696,
+    "lower": 1.758,
+    "upper": 7.635,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 26,
+    "facility": "rennes",
+    "region": "Ouest",
+    "product": "SKU-003",
+    "forecast": 2.311,
+    "lower": 0.865,
+    "upper": 3.757,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 26,
+    "facility": "rennes",
+    "region": "Ouest",
+    "product": "SKU-004",
+    "forecast": 4.767,
+    "lower": 1.784,
+    "upper": 7.749,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 27,
+    "facility": "rennes",
+    "region": "Ouest",
+    "product": "SKU-001",
+    "forecast": 1.163,
+    "lower": 0.0,
+    "upper": 3.428,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 27,
+    "facility": "rennes",
+    "region": "Ouest",
+    "product": "SKU-002",
+    "forecast": 1.51,
+    "lower": 0.0,
+    "upper": 4.448,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 27,
+    "facility": "rennes",
+    "region": "Ouest",
+    "product": "SKU-003",
+    "forecast": 0.743,
+    "lower": 0.0,
+    "upper": 2.189,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 27,
+    "facility": "rennes",
+    "region": "Ouest",
+    "product": "SKU-004",
+    "forecast": 1.532,
+    "lower": 0.0,
+    "upper": 4.515,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 28,
+    "facility": "rennes",
+    "region": "Ouest",
+    "product": "SKU-001",
+    "forecast": 1.348,
+    "lower": 0.0,
+    "upper": 3.612,
+    "method": "Extension hebdomadaire hypothétique J29-J30"
+  },
+  {
+    "day": 28,
+    "facility": "rennes",
+    "region": "Ouest",
+    "product": "SKU-002",
+    "forecast": 1.749,
+    "lower": 0.0,
+    "upper": 4.687,
+    "method": "Extension hebdomadaire hypothétique J29-J30"
+  },
+  {
+    "day": 28,
+    "facility": "rennes",
+    "region": "Ouest",
+    "product": "SKU-003",
+    "forecast": 0.861,
+    "lower": 0.0,
+    "upper": 2.307,
+    "method": "Extension hebdomadaire hypothétique J29-J30"
+  },
+  {
+    "day": 28,
+    "facility": "rennes",
+    "region": "Ouest",
+    "product": "SKU-004",
+    "forecast": 1.775,
+    "lower": 0.0,
+    "upper": 4.758,
+    "method": "Extension hebdomadaire hypothétique J29-J30"
+  },
+  {
+    "day": 29,
+    "facility": "rennes",
+    "region": "Ouest",
+    "product": "SKU-001",
+    "forecast": 3.618,
+    "lower": 1.354,
+    "upper": 5.883,
+    "method": "Extension hebdomadaire hypothétique J29-J30"
+  },
+  {
+    "day": 29,
+    "facility": "rennes",
+    "region": "Ouest",
+    "product": "SKU-002",
+    "forecast": 4.695,
+    "lower": 1.756,
+    "upper": 7.634,
+    "method": "Extension hebdomadaire hypothétique J29-J30"
+  },
+  {
+    "day": 29,
+    "facility": "rennes",
+    "region": "Ouest",
+    "product": "SKU-003",
+    "forecast": 2.31,
+    "lower": 0.864,
+    "upper": 3.756,
+    "method": "Extension hebdomadaire hypothétique J29-J30"
+  },
+  {
+    "day": 29,
+    "facility": "rennes",
+    "region": "Ouest",
+    "product": "SKU-004",
+    "forecast": 4.765,
+    "lower": 1.783,
+    "upper": 7.748,
+    "method": "Extension hebdomadaire hypothétique J29-J30"
+  },
+  {
+    "day": 0,
+    "facility": "strasbourg",
+    "region": "Est",
+    "product": "SKU-001",
+    "forecast": 1.692,
+    "lower": 0.0,
+    "upper": 3.801,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 0,
+    "facility": "strasbourg",
+    "region": "Est",
+    "product": "SKU-002",
+    "forecast": 2.364,
+    "lower": 0.0,
+    "upper": 5.31,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 0,
+    "facility": "strasbourg",
+    "region": "Est",
+    "product": "SKU-003",
+    "forecast": 1.266,
+    "lower": 0.0,
+    "upper": 2.844,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 0,
+    "facility": "strasbourg",
+    "region": "Est",
+    "product": "SKU-004",
+    "forecast": 1.768,
+    "lower": 0.0,
+    "upper": 3.972,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 1,
+    "facility": "strasbourg",
+    "region": "Est",
+    "product": "SKU-001",
+    "forecast": 4.386,
+    "lower": 2.277,
+    "upper": 6.495,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 1,
+    "facility": "strasbourg",
+    "region": "Est",
+    "product": "SKU-002",
+    "forecast": 6.128,
+    "lower": 3.182,
+    "upper": 9.074,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 1,
+    "facility": "strasbourg",
+    "region": "Est",
+    "product": "SKU-003",
+    "forecast": 3.282,
+    "lower": 1.704,
+    "upper": 4.86,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 1,
+    "facility": "strasbourg",
+    "region": "Est",
+    "product": "SKU-004",
+    "forecast": 4.584,
+    "lower": 2.38,
+    "upper": 6.787,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 2,
+    "facility": "strasbourg",
+    "region": "Est",
+    "product": "SKU-001",
+    "forecast": 4.608,
+    "lower": 2.499,
+    "upper": 6.717,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 2,
+    "facility": "strasbourg",
+    "region": "Est",
+    "product": "SKU-002",
+    "forecast": 6.438,
+    "lower": 3.492,
+    "upper": 9.384,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 2,
+    "facility": "strasbourg",
+    "region": "Est",
+    "product": "SKU-003",
+    "forecast": 3.448,
+    "lower": 1.87,
+    "upper": 5.026,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 2,
+    "facility": "strasbourg",
+    "region": "Est",
+    "product": "SKU-004",
+    "forecast": 4.816,
+    "lower": 2.612,
+    "upper": 7.019,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 3,
+    "facility": "strasbourg",
+    "region": "Est",
+    "product": "SKU-001",
+    "forecast": 4.668,
+    "lower": 2.559,
+    "upper": 6.777,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 3,
+    "facility": "strasbourg",
+    "region": "Est",
+    "product": "SKU-002",
+    "forecast": 6.522,
+    "lower": 3.576,
+    "upper": 9.468,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 3,
+    "facility": "strasbourg",
+    "region": "Est",
+    "product": "SKU-003",
+    "forecast": 3.493,
+    "lower": 1.915,
+    "upper": 5.071,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 3,
+    "facility": "strasbourg",
+    "region": "Est",
+    "product": "SKU-004",
+    "forecast": 4.878,
+    "lower": 2.675,
+    "upper": 7.082,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 4,
+    "facility": "strasbourg",
+    "region": "Est",
+    "product": "SKU-001",
+    "forecast": 4.531,
+    "lower": 2.423,
+    "upper": 6.64,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 4,
+    "facility": "strasbourg",
+    "region": "Est",
+    "product": "SKU-002",
+    "forecast": 6.331,
+    "lower": 3.385,
+    "upper": 9.277,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 4,
+    "facility": "strasbourg",
+    "region": "Est",
+    "product": "SKU-003",
+    "forecast": 3.391,
+    "lower": 1.813,
+    "upper": 4.969,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 4,
+    "facility": "strasbourg",
+    "region": "Est",
+    "product": "SKU-004",
+    "forecast": 4.736,
+    "lower": 2.532,
+    "upper": 6.939,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 5,
+    "facility": "strasbourg",
+    "region": "Est",
+    "product": "SKU-001",
+    "forecast": 4.57,
+    "lower": 2.461,
+    "upper": 6.678,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 5,
+    "facility": "strasbourg",
+    "region": "Est",
+    "product": "SKU-002",
+    "forecast": 6.385,
+    "lower": 3.439,
+    "upper": 9.331,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 5,
+    "facility": "strasbourg",
+    "region": "Est",
+    "product": "SKU-003",
+    "forecast": 3.42,
+    "lower": 1.842,
+    "upper": 4.997,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 5,
+    "facility": "strasbourg",
+    "region": "Est",
+    "product": "SKU-004",
+    "forecast": 4.776,
+    "lower": 2.572,
+    "upper": 6.979,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 6,
+    "facility": "strasbourg",
+    "region": "Est",
+    "product": "SKU-001",
+    "forecast": 1.922,
+    "lower": 0.0,
+    "upper": 4.03,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 6,
+    "facility": "strasbourg",
+    "region": "Est",
+    "product": "SKU-002",
+    "forecast": 2.685,
+    "lower": 0.0,
+    "upper": 5.631,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 6,
+    "facility": "strasbourg",
+    "region": "Est",
+    "product": "SKU-003",
+    "forecast": 1.438,
+    "lower": 0.0,
+    "upper": 3.016,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 6,
+    "facility": "strasbourg",
+    "region": "Est",
+    "product": "SKU-004",
+    "forecast": 2.008,
+    "lower": 0.0,
+    "upper": 4.212,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 7,
+    "facility": "strasbourg",
+    "region": "Est",
+    "product": "SKU-001",
+    "forecast": 1.704,
+    "lower": 0.0,
+    "upper": 3.812,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 7,
+    "facility": "strasbourg",
+    "region": "Est",
+    "product": "SKU-002",
+    "forecast": 2.38,
+    "lower": 0.0,
+    "upper": 5.326,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 7,
+    "facility": "strasbourg",
+    "region": "Est",
+    "product": "SKU-003",
+    "forecast": 1.275,
+    "lower": 0.0,
+    "upper": 2.853,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 7,
+    "facility": "strasbourg",
+    "region": "Est",
+    "product": "SKU-004",
+    "forecast": 1.78,
+    "lower": 0.0,
+    "upper": 3.984,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 8,
+    "facility": "strasbourg",
+    "region": "Est",
+    "product": "SKU-001",
+    "forecast": 4.399,
+    "lower": 2.291,
+    "upper": 6.508,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 8,
+    "facility": "strasbourg",
+    "region": "Est",
+    "product": "SKU-002",
+    "forecast": 6.146,
+    "lower": 3.2,
+    "upper": 9.092,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 8,
+    "facility": "strasbourg",
+    "region": "Est",
+    "product": "SKU-003",
+    "forecast": 3.292,
+    "lower": 1.714,
+    "upper": 4.87,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 8,
+    "facility": "strasbourg",
+    "region": "Est",
+    "product": "SKU-004",
+    "forecast": 4.598,
+    "lower": 2.394,
+    "upper": 6.801,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 9,
+    "facility": "strasbourg",
+    "region": "Est",
+    "product": "SKU-001",
+    "forecast": 4.623,
+    "lower": 2.514,
+    "upper": 6.731,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 9,
+    "facility": "strasbourg",
+    "region": "Est",
+    "product": "SKU-002",
+    "forecast": 6.459,
+    "lower": 3.513,
+    "upper": 9.405,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 9,
+    "facility": "strasbourg",
+    "region": "Est",
+    "product": "SKU-003",
+    "forecast": 3.459,
+    "lower": 1.881,
+    "upper": 5.037,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 9,
+    "facility": "strasbourg",
+    "region": "Est",
+    "product": "SKU-004",
+    "forecast": 4.831,
+    "lower": 2.627,
+    "upper": 7.035,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 10,
+    "facility": "strasbourg",
+    "region": "Est",
+    "product": "SKU-001",
+    "forecast": 4.685,
+    "lower": 2.576,
+    "upper": 6.793,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 10,
+    "facility": "strasbourg",
+    "region": "Est",
+    "product": "SKU-002",
+    "forecast": 6.545,
+    "lower": 3.599,
+    "upper": 9.491,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 10,
+    "facility": "strasbourg",
+    "region": "Est",
+    "product": "SKU-003",
+    "forecast": 3.505,
+    "lower": 1.927,
+    "upper": 5.083,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 10,
+    "facility": "strasbourg",
+    "region": "Est",
+    "product": "SKU-004",
+    "forecast": 4.896,
+    "lower": 2.692,
+    "upper": 7.099,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 11,
+    "facility": "strasbourg",
+    "region": "Est",
+    "product": "SKU-001",
+    "forecast": 4.549,
+    "lower": 2.441,
+    "upper": 6.658,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 11,
+    "facility": "strasbourg",
+    "region": "Est",
+    "product": "SKU-002",
+    "forecast": 6.356,
+    "lower": 3.41,
+    "upper": 9.302,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 11,
+    "facility": "strasbourg",
+    "region": "Est",
+    "product": "SKU-003",
+    "forecast": 3.404,
+    "lower": 1.826,
+    "upper": 4.982,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 11,
+    "facility": "strasbourg",
+    "region": "Est",
+    "product": "SKU-004",
+    "forecast": 4.754,
+    "lower": 2.551,
+    "upper": 6.958,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 12,
+    "facility": "strasbourg",
+    "region": "Est",
+    "product": "SKU-001",
+    "forecast": 4.589,
+    "lower": 2.481,
+    "upper": 6.698,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 12,
+    "facility": "strasbourg",
+    "region": "Est",
+    "product": "SKU-002",
+    "forecast": 6.412,
+    "lower": 3.466,
+    "upper": 9.358,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 12,
+    "facility": "strasbourg",
+    "region": "Est",
+    "product": "SKU-003",
+    "forecast": 3.434,
+    "lower": 1.856,
+    "upper": 5.012,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 12,
+    "facility": "strasbourg",
+    "region": "Est",
+    "product": "SKU-004",
+    "forecast": 4.796,
+    "lower": 2.593,
+    "upper": 7.0,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 13,
+    "facility": "strasbourg",
+    "region": "Est",
+    "product": "SKU-001",
+    "forecast": 1.943,
+    "lower": 0.0,
+    "upper": 4.051,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 13,
+    "facility": "strasbourg",
+    "region": "Est",
+    "product": "SKU-002",
+    "forecast": 2.714,
+    "lower": 0.0,
+    "upper": 5.66,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 13,
+    "facility": "strasbourg",
+    "region": "Est",
+    "product": "SKU-003",
+    "forecast": 1.454,
+    "lower": 0.0,
+    "upper": 3.032,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 13,
+    "facility": "strasbourg",
+    "region": "Est",
+    "product": "SKU-004",
+    "forecast": 2.03,
+    "lower": 0.0,
+    "upper": 4.234,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 14,
+    "facility": "strasbourg",
+    "region": "Est",
+    "product": "SKU-001",
+    "forecast": 1.726,
+    "lower": 0.0,
+    "upper": 3.835,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 14,
+    "facility": "strasbourg",
+    "region": "Est",
+    "product": "SKU-002",
+    "forecast": 2.412,
+    "lower": 0.0,
+    "upper": 5.358,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 14,
+    "facility": "strasbourg",
+    "region": "Est",
+    "product": "SKU-003",
+    "forecast": 1.292,
+    "lower": 0.0,
+    "upper": 2.87,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 14,
+    "facility": "strasbourg",
+    "region": "Est",
+    "product": "SKU-004",
+    "forecast": 1.804,
+    "lower": 0.0,
+    "upper": 4.008,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 15,
+    "facility": "strasbourg",
+    "region": "Est",
+    "product": "SKU-001",
+    "forecast": 4.424,
+    "lower": 2.315,
+    "upper": 6.532,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 15,
+    "facility": "strasbourg",
+    "region": "Est",
+    "product": "SKU-002",
+    "forecast": 6.18,
+    "lower": 3.234,
+    "upper": 9.126,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 15,
+    "facility": "strasbourg",
+    "region": "Est",
+    "product": "SKU-003",
+    "forecast": 3.31,
+    "lower": 1.732,
+    "upper": 4.888,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 15,
+    "facility": "strasbourg",
+    "region": "Est",
+    "product": "SKU-004",
+    "forecast": 4.623,
+    "lower": 2.419,
+    "upper": 6.827,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 16,
+    "facility": "strasbourg",
+    "region": "Est",
+    "product": "SKU-001",
+    "forecast": 4.649,
+    "lower": 2.54,
+    "upper": 6.757,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 16,
+    "facility": "strasbourg",
+    "region": "Est",
+    "product": "SKU-002",
+    "forecast": 6.495,
+    "lower": 3.549,
+    "upper": 9.441,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 16,
+    "facility": "strasbourg",
+    "region": "Est",
+    "product": "SKU-003",
+    "forecast": 3.479,
+    "lower": 1.901,
+    "upper": 5.056,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 16,
+    "facility": "strasbourg",
+    "region": "Est",
+    "product": "SKU-004",
+    "forecast": 4.858,
+    "lower": 2.655,
+    "upper": 7.062,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 17,
+    "facility": "strasbourg",
+    "region": "Est",
+    "product": "SKU-001",
+    "forecast": 4.712,
+    "lower": 2.603,
+    "upper": 6.821,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 17,
+    "facility": "strasbourg",
+    "region": "Est",
+    "product": "SKU-002",
+    "forecast": 6.583,
+    "lower": 3.637,
+    "upper": 9.529,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 17,
+    "facility": "strasbourg",
+    "region": "Est",
+    "product": "SKU-003",
+    "forecast": 3.526,
+    "lower": 1.948,
+    "upper": 5.104,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 17,
+    "facility": "strasbourg",
+    "region": "Est",
+    "product": "SKU-004",
+    "forecast": 4.924,
+    "lower": 2.721,
+    "upper": 7.128,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 18,
+    "facility": "strasbourg",
+    "region": "Est",
+    "product": "SKU-001",
+    "forecast": 4.578,
+    "lower": 2.47,
+    "upper": 6.687,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 18,
+    "facility": "strasbourg",
+    "region": "Est",
+    "product": "SKU-002",
+    "forecast": 6.397,
+    "lower": 3.451,
+    "upper": 9.343,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 18,
+    "facility": "strasbourg",
+    "region": "Est",
+    "product": "SKU-003",
+    "forecast": 3.426,
+    "lower": 1.848,
+    "upper": 5.004,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 18,
+    "facility": "strasbourg",
+    "region": "Est",
+    "product": "SKU-004",
+    "forecast": 4.785,
+    "lower": 2.581,
+    "upper": 6.988,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 19,
+    "facility": "strasbourg",
+    "region": "Est",
+    "product": "SKU-001",
+    "forecast": 4.62,
+    "lower": 2.511,
+    "upper": 6.729,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 19,
+    "facility": "strasbourg",
+    "region": "Est",
+    "product": "SKU-002",
+    "forecast": 6.455,
+    "lower": 3.509,
+    "upper": 9.401,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 19,
+    "facility": "strasbourg",
+    "region": "Est",
+    "product": "SKU-003",
+    "forecast": 3.457,
+    "lower": 1.879,
+    "upper": 5.035,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 19,
+    "facility": "strasbourg",
+    "region": "Est",
+    "product": "SKU-004",
+    "forecast": 4.828,
+    "lower": 2.625,
+    "upper": 7.032,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 20,
+    "facility": "strasbourg",
+    "region": "Est",
+    "product": "SKU-001",
+    "forecast": 1.975,
+    "lower": 0.0,
+    "upper": 4.083,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 20,
+    "facility": "strasbourg",
+    "region": "Est",
+    "product": "SKU-002",
+    "forecast": 2.759,
+    "lower": 0.0,
+    "upper": 5.705,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 20,
+    "facility": "strasbourg",
+    "region": "Est",
+    "product": "SKU-003",
+    "forecast": 1.478,
+    "lower": 0.0,
+    "upper": 3.056,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 20,
+    "facility": "strasbourg",
+    "region": "Est",
+    "product": "SKU-004",
+    "forecast": 2.064,
+    "lower": 0.0,
+    "upper": 4.267,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 21,
+    "facility": "strasbourg",
+    "region": "Est",
+    "product": "SKU-001",
+    "forecast": 1.76,
+    "lower": 0.0,
+    "upper": 3.869,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 21,
+    "facility": "strasbourg",
+    "region": "Est",
+    "product": "SKU-002",
+    "forecast": 2.459,
+    "lower": 0.0,
+    "upper": 5.405,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 21,
+    "facility": "strasbourg",
+    "region": "Est",
+    "product": "SKU-003",
+    "forecast": 1.317,
+    "lower": 0.0,
+    "upper": 2.895,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 21,
+    "facility": "strasbourg",
+    "region": "Est",
+    "product": "SKU-004",
+    "forecast": 1.839,
+    "lower": 0.0,
+    "upper": 4.043,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 22,
+    "facility": "strasbourg",
+    "region": "Est",
+    "product": "SKU-001",
+    "forecast": 4.459,
+    "lower": 2.35,
+    "upper": 6.567,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 22,
+    "facility": "strasbourg",
+    "region": "Est",
+    "product": "SKU-002",
+    "forecast": 6.23,
+    "lower": 3.283,
+    "upper": 9.176,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 22,
+    "facility": "strasbourg",
+    "region": "Est",
+    "product": "SKU-003",
+    "forecast": 3.336,
+    "lower": 1.759,
+    "upper": 4.914,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 22,
+    "facility": "strasbourg",
+    "region": "Est",
+    "product": "SKU-004",
+    "forecast": 4.66,
+    "lower": 2.456,
+    "upper": 6.863,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 23,
+    "facility": "strasbourg",
+    "region": "Est",
+    "product": "SKU-001",
+    "forecast": 4.685,
+    "lower": 2.577,
+    "upper": 6.794,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 23,
+    "facility": "strasbourg",
+    "region": "Est",
+    "product": "SKU-002",
+    "forecast": 6.546,
+    "lower": 3.6,
+    "upper": 9.492,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 23,
+    "facility": "strasbourg",
+    "region": "Est",
+    "product": "SKU-003",
+    "forecast": 3.506,
+    "lower": 1.928,
+    "upper": 5.084,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 23,
+    "facility": "strasbourg",
+    "region": "Est",
+    "product": "SKU-004",
+    "forecast": 4.897,
+    "lower": 2.693,
+    "upper": 7.1,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 24,
+    "facility": "strasbourg",
+    "region": "Est",
+    "product": "SKU-001",
+    "forecast": 4.75,
+    "lower": 2.642,
+    "upper": 6.859,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 24,
+    "facility": "strasbourg",
+    "region": "Est",
+    "product": "SKU-002",
+    "forecast": 6.637,
+    "lower": 3.691,
+    "upper": 9.583,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 24,
+    "facility": "strasbourg",
+    "region": "Est",
+    "product": "SKU-003",
+    "forecast": 3.554,
+    "lower": 1.977,
+    "upper": 5.132,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 24,
+    "facility": "strasbourg",
+    "region": "Est",
+    "product": "SKU-004",
+    "forecast": 4.964,
+    "lower": 2.761,
+    "upper": 7.168,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 25,
+    "facility": "strasbourg",
+    "region": "Est",
+    "product": "SKU-001",
+    "forecast": 4.618,
+    "lower": 2.509,
+    "upper": 6.727,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 25,
+    "facility": "strasbourg",
+    "region": "Est",
+    "product": "SKU-002",
+    "forecast": 6.452,
+    "lower": 3.506,
+    "upper": 9.398,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 25,
+    "facility": "strasbourg",
+    "region": "Est",
+    "product": "SKU-003",
+    "forecast": 3.456,
+    "lower": 1.878,
+    "upper": 5.033,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 25,
+    "facility": "strasbourg",
+    "region": "Est",
+    "product": "SKU-004",
+    "forecast": 4.826,
+    "lower": 2.623,
+    "upper": 7.03,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 26,
+    "facility": "strasbourg",
+    "region": "Est",
+    "product": "SKU-001",
+    "forecast": 4.661,
+    "lower": 2.553,
+    "upper": 6.77,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 26,
+    "facility": "strasbourg",
+    "region": "Est",
+    "product": "SKU-002",
+    "forecast": 6.512,
+    "lower": 3.566,
+    "upper": 9.458,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 26,
+    "facility": "strasbourg",
+    "region": "Est",
+    "product": "SKU-003",
+    "forecast": 3.488,
+    "lower": 1.91,
+    "upper": 5.066,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 26,
+    "facility": "strasbourg",
+    "region": "Est",
+    "product": "SKU-004",
+    "forecast": 4.871,
+    "lower": 2.668,
+    "upper": 7.075,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 27,
+    "facility": "strasbourg",
+    "region": "Est",
+    "product": "SKU-001",
+    "forecast": 2.018,
+    "lower": 0.0,
+    "upper": 4.126,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 27,
+    "facility": "strasbourg",
+    "region": "Est",
+    "product": "SKU-002",
+    "forecast": 2.819,
+    "lower": 0.0,
+    "upper": 5.765,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 27,
+    "facility": "strasbourg",
+    "region": "Est",
+    "product": "SKU-003",
+    "forecast": 1.51,
+    "lower": 0.0,
+    "upper": 3.087,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 27,
+    "facility": "strasbourg",
+    "region": "Est",
+    "product": "SKU-004",
+    "forecast": 2.108,
+    "lower": 0.0,
+    "upper": 4.312,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 28,
+    "facility": "strasbourg",
+    "region": "Est",
+    "product": "SKU-001",
+    "forecast": 1.76,
+    "lower": 0.0,
+    "upper": 3.869,
+    "method": "Extension hebdomadaire hypothétique J29-J30"
+  },
+  {
+    "day": 28,
+    "facility": "strasbourg",
+    "region": "Est",
+    "product": "SKU-002",
+    "forecast": 2.459,
+    "lower": 0.0,
+    "upper": 5.405,
+    "method": "Extension hebdomadaire hypothétique J29-J30"
+  },
+  {
+    "day": 28,
+    "facility": "strasbourg",
+    "region": "Est",
+    "product": "SKU-003",
+    "forecast": 1.317,
+    "lower": 0.0,
+    "upper": 2.895,
+    "method": "Extension hebdomadaire hypothétique J29-J30"
+  },
+  {
+    "day": 28,
+    "facility": "strasbourg",
+    "region": "Est",
+    "product": "SKU-004",
+    "forecast": 1.839,
+    "lower": 0.0,
+    "upper": 4.043,
+    "method": "Extension hebdomadaire hypothétique J29-J30"
+  },
+  {
+    "day": 29,
+    "facility": "strasbourg",
+    "region": "Est",
+    "product": "SKU-001",
+    "forecast": 4.459,
+    "lower": 2.35,
+    "upper": 6.567,
+    "method": "Extension hebdomadaire hypothétique J29-J30"
+  },
+  {
+    "day": 29,
+    "facility": "strasbourg",
+    "region": "Est",
+    "product": "SKU-002",
+    "forecast": 6.23,
+    "lower": 3.283,
+    "upper": 9.176,
+    "method": "Extension hebdomadaire hypothétique J29-J30"
+  },
+  {
+    "day": 29,
+    "facility": "strasbourg",
+    "region": "Est",
+    "product": "SKU-003",
+    "forecast": 3.336,
+    "lower": 1.759,
+    "upper": 4.914,
+    "method": "Extension hebdomadaire hypothétique J29-J30"
+  },
+  {
+    "day": 29,
+    "facility": "strasbourg",
+    "region": "Est",
+    "product": "SKU-004",
+    "forecast": 4.66,
+    "lower": 2.456,
+    "upper": 6.863,
+    "method": "Extension hebdomadaire hypothétique J29-J30"
+  },
+  {
+    "day": 0,
+    "facility": "bordeaux",
+    "region": "Sud-Ouest",
+    "product": "SKU-001",
+    "forecast": 2.426,
+    "lower": 0.0,
+    "upper": 6.165,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 0,
+    "facility": "bordeaux",
+    "region": "Sud-Ouest",
+    "product": "SKU-002",
+    "forecast": 1.102,
+    "lower": 0.0,
+    "upper": 2.8,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 0,
+    "facility": "bordeaux",
+    "region": "Sud-Ouest",
+    "product": "SKU-003",
+    "forecast": 1.729,
+    "lower": 0.0,
+    "upper": 4.394,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 0,
+    "facility": "bordeaux",
+    "region": "Sud-Ouest",
+    "product": "SKU-004",
+    "forecast": 0.702,
+    "lower": 0.0,
+    "upper": 1.784,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 1,
+    "facility": "bordeaux",
+    "region": "Sud-Ouest",
+    "product": "SKU-001",
+    "forecast": 7.025,
+    "lower": 3.286,
+    "upper": 10.765,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 1,
+    "facility": "bordeaux",
+    "region": "Sud-Ouest",
+    "product": "SKU-002",
+    "forecast": 3.191,
+    "lower": 1.493,
+    "upper": 4.89,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 1,
+    "facility": "bordeaux",
+    "region": "Sud-Ouest",
+    "product": "SKU-003",
+    "forecast": 5.008,
+    "lower": 2.342,
+    "upper": 7.673,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 1,
+    "facility": "bordeaux",
+    "region": "Sud-Ouest",
+    "product": "SKU-004",
+    "forecast": 2.033,
+    "lower": 0.951,
+    "upper": 3.115,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 2,
+    "facility": "bordeaux",
+    "region": "Sud-Ouest",
+    "product": "SKU-001",
+    "forecast": 6.799,
+    "lower": 3.059,
+    "upper": 10.538,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 2,
+    "facility": "bordeaux",
+    "region": "Sud-Ouest",
+    "product": "SKU-002",
+    "forecast": 3.088,
+    "lower": 1.39,
+    "upper": 4.787,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 2,
+    "facility": "bordeaux",
+    "region": "Sud-Ouest",
+    "product": "SKU-003",
+    "forecast": 4.846,
+    "lower": 2.181,
+    "upper": 7.511,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 2,
+    "facility": "bordeaux",
+    "region": "Sud-Ouest",
+    "product": "SKU-004",
+    "forecast": 1.968,
+    "lower": 0.885,
+    "upper": 3.05,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 3,
+    "facility": "bordeaux",
+    "region": "Sud-Ouest",
+    "product": "SKU-001",
+    "forecast": 7.212,
+    "lower": 3.473,
+    "upper": 10.952,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 3,
+    "facility": "bordeaux",
+    "region": "Sud-Ouest",
+    "product": "SKU-002",
+    "forecast": 3.276,
+    "lower": 1.577,
+    "upper": 4.975,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 3,
+    "facility": "bordeaux",
+    "region": "Sud-Ouest",
+    "product": "SKU-003",
+    "forecast": 5.141,
+    "lower": 2.475,
+    "upper": 7.806,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 3,
+    "facility": "bordeaux",
+    "region": "Sud-Ouest",
+    "product": "SKU-004",
+    "forecast": 2.087,
+    "lower": 1.005,
+    "upper": 3.169,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 4,
+    "facility": "bordeaux",
+    "region": "Sud-Ouest",
+    "product": "SKU-001",
+    "forecast": 6.794,
+    "lower": 3.054,
+    "upper": 10.533,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 4,
+    "facility": "bordeaux",
+    "region": "Sud-Ouest",
+    "product": "SKU-002",
+    "forecast": 3.086,
+    "lower": 1.387,
+    "upper": 4.785,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 4,
+    "facility": "bordeaux",
+    "region": "Sud-Ouest",
+    "product": "SKU-003",
+    "forecast": 4.842,
+    "lower": 2.177,
+    "upper": 7.508,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 4,
+    "facility": "bordeaux",
+    "region": "Sud-Ouest",
+    "product": "SKU-004",
+    "forecast": 1.966,
+    "lower": 0.884,
+    "upper": 3.048,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 5,
+    "facility": "bordeaux",
+    "region": "Sud-Ouest",
+    "product": "SKU-001",
+    "forecast": 6.279,
+    "lower": 2.539,
+    "upper": 10.018,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 5,
+    "facility": "bordeaux",
+    "region": "Sud-Ouest",
+    "product": "SKU-002",
+    "forecast": 2.852,
+    "lower": 1.153,
+    "upper": 4.551,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 5,
+    "facility": "bordeaux",
+    "region": "Sud-Ouest",
+    "product": "SKU-003",
+    "forecast": 4.475,
+    "lower": 1.81,
+    "upper": 7.141,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 5,
+    "facility": "bordeaux",
+    "region": "Sud-Ouest",
+    "product": "SKU-004",
+    "forecast": 1.817,
+    "lower": 0.735,
+    "upper": 2.899,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 6,
+    "facility": "bordeaux",
+    "region": "Sud-Ouest",
+    "product": "SKU-001",
+    "forecast": 2.599,
+    "lower": 0.0,
+    "upper": 6.339,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 6,
+    "facility": "bordeaux",
+    "region": "Sud-Ouest",
+    "product": "SKU-002",
+    "forecast": 1.181,
+    "lower": 0.0,
+    "upper": 2.879,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 6,
+    "facility": "bordeaux",
+    "region": "Sud-Ouest",
+    "product": "SKU-003",
+    "forecast": 1.853,
+    "lower": 0.0,
+    "upper": 4.518,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 6,
+    "facility": "bordeaux",
+    "region": "Sud-Ouest",
+    "product": "SKU-004",
+    "forecast": 0.752,
+    "lower": 0.0,
+    "upper": 1.834,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 7,
+    "facility": "bordeaux",
+    "region": "Sud-Ouest",
+    "product": "SKU-001",
+    "forecast": 2.339,
+    "lower": 0.0,
+    "upper": 6.079,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 7,
+    "facility": "bordeaux",
+    "region": "Sud-Ouest",
+    "product": "SKU-002",
+    "forecast": 1.063,
+    "lower": 0.0,
+    "upper": 2.761,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 7,
+    "facility": "bordeaux",
+    "region": "Sud-Ouest",
+    "product": "SKU-003",
+    "forecast": 1.667,
+    "lower": 0.0,
+    "upper": 4.333,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 7,
+    "facility": "bordeaux",
+    "region": "Sud-Ouest",
+    "product": "SKU-004",
+    "forecast": 0.677,
+    "lower": 0.0,
+    "upper": 1.759,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 8,
+    "facility": "bordeaux",
+    "region": "Sud-Ouest",
+    "product": "SKU-001",
+    "forecast": 6.941,
+    "lower": 3.202,
+    "upper": 10.681,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 8,
+    "facility": "bordeaux",
+    "region": "Sud-Ouest",
+    "product": "SKU-002",
+    "forecast": 3.153,
+    "lower": 1.454,
+    "upper": 4.851,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 8,
+    "facility": "bordeaux",
+    "region": "Sud-Ouest",
+    "product": "SKU-003",
+    "forecast": 4.947,
+    "lower": 2.282,
+    "upper": 7.613,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 8,
+    "facility": "bordeaux",
+    "region": "Sud-Ouest",
+    "product": "SKU-004",
+    "forecast": 2.009,
+    "lower": 0.927,
+    "upper": 3.091,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 9,
+    "facility": "bordeaux",
+    "region": "Sud-Ouest",
+    "product": "SKU-001",
+    "forecast": 6.717,
+    "lower": 2.977,
+    "upper": 10.456,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 9,
+    "facility": "bordeaux",
+    "region": "Sud-Ouest",
+    "product": "SKU-002",
+    "forecast": 3.051,
+    "lower": 1.352,
+    "upper": 4.749,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 9,
+    "facility": "bordeaux",
+    "region": "Sud-Ouest",
+    "product": "SKU-003",
+    "forecast": 4.787,
+    "lower": 2.122,
+    "upper": 7.453,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 9,
+    "facility": "bordeaux",
+    "region": "Sud-Ouest",
+    "product": "SKU-004",
+    "forecast": 1.944,
+    "lower": 0.862,
+    "upper": 3.026,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 10,
+    "facility": "bordeaux",
+    "region": "Sud-Ouest",
+    "product": "SKU-001",
+    "forecast": 7.132,
+    "lower": 3.392,
+    "upper": 10.871,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 10,
+    "facility": "bordeaux",
+    "region": "Sud-Ouest",
+    "product": "SKU-002",
+    "forecast": 3.239,
+    "lower": 1.541,
+    "upper": 4.938,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 10,
+    "facility": "bordeaux",
+    "region": "Sud-Ouest",
+    "product": "SKU-003",
+    "forecast": 5.083,
+    "lower": 2.418,
+    "upper": 7.749,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 10,
+    "facility": "bordeaux",
+    "region": "Sud-Ouest",
+    "product": "SKU-004",
+    "forecast": 2.064,
+    "lower": 0.982,
+    "upper": 3.146,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 11,
+    "facility": "bordeaux",
+    "region": "Sud-Ouest",
+    "product": "SKU-001",
+    "forecast": 6.716,
+    "lower": 2.976,
+    "upper": 10.455,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 11,
+    "facility": "bordeaux",
+    "region": "Sud-Ouest",
+    "product": "SKU-002",
+    "forecast": 3.05,
+    "lower": 1.352,
+    "upper": 4.749,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 11,
+    "facility": "bordeaux",
+    "region": "Sud-Ouest",
+    "product": "SKU-003",
+    "forecast": 4.787,
+    "lower": 2.121,
+    "upper": 7.452,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 11,
+    "facility": "bordeaux",
+    "region": "Sud-Ouest",
+    "product": "SKU-004",
+    "forecast": 1.943,
+    "lower": 0.861,
+    "upper": 3.026,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 12,
+    "facility": "bordeaux",
+    "region": "Sud-Ouest",
+    "product": "SKU-001",
+    "forecast": 6.203,
+    "lower": 2.463,
+    "upper": 9.942,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 12,
+    "facility": "bordeaux",
+    "region": "Sud-Ouest",
+    "product": "SKU-002",
+    "forecast": 2.817,
+    "lower": 1.119,
+    "upper": 4.516,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 12,
+    "facility": "bordeaux",
+    "region": "Sud-Ouest",
+    "product": "SKU-003",
+    "forecast": 4.421,
+    "lower": 1.756,
+    "upper": 7.086,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 12,
+    "facility": "bordeaux",
+    "region": "Sud-Ouest",
+    "product": "SKU-004",
+    "forecast": 1.795,
+    "lower": 0.713,
+    "upper": 2.877,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 13,
+    "facility": "bordeaux",
+    "region": "Sud-Ouest",
+    "product": "SKU-001",
+    "forecast": 2.525,
+    "lower": 0.0,
+    "upper": 6.265,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 13,
+    "facility": "bordeaux",
+    "region": "Sud-Ouest",
+    "product": "SKU-002",
+    "forecast": 1.147,
+    "lower": 0.0,
+    "upper": 2.846,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 13,
+    "facility": "bordeaux",
+    "region": "Sud-Ouest",
+    "product": "SKU-003",
+    "forecast": 1.8,
+    "lower": 0.0,
+    "upper": 4.465,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 13,
+    "facility": "bordeaux",
+    "region": "Sud-Ouest",
+    "product": "SKU-004",
+    "forecast": 0.731,
+    "lower": 0.0,
+    "upper": 1.813,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 14,
+    "facility": "bordeaux",
+    "region": "Sud-Ouest",
+    "product": "SKU-001",
+    "forecast": 2.268,
+    "lower": 0.0,
+    "upper": 6.007,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 14,
+    "facility": "bordeaux",
+    "region": "Sud-Ouest",
+    "product": "SKU-002",
+    "forecast": 1.03,
+    "lower": 0.0,
+    "upper": 2.729,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 14,
+    "facility": "bordeaux",
+    "region": "Sud-Ouest",
+    "product": "SKU-003",
+    "forecast": 1.616,
+    "lower": 0.0,
+    "upper": 4.282,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 14,
+    "facility": "bordeaux",
+    "region": "Sud-Ouest",
+    "product": "SKU-004",
+    "forecast": 0.656,
+    "lower": 0.0,
+    "upper": 1.738,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 15,
+    "facility": "bordeaux",
+    "region": "Sud-Ouest",
+    "product": "SKU-001",
+    "forecast": 6.872,
+    "lower": 3.132,
+    "upper": 10.611,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 15,
+    "facility": "bordeaux",
+    "region": "Sud-Ouest",
+    "product": "SKU-002",
+    "forecast": 3.121,
+    "lower": 1.423,
+    "upper": 4.82,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 15,
+    "facility": "bordeaux",
+    "region": "Sud-Ouest",
+    "product": "SKU-003",
+    "forecast": 4.898,
+    "lower": 2.232,
+    "upper": 7.563,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 15,
+    "facility": "bordeaux",
+    "region": "Sud-Ouest",
+    "product": "SKU-004",
+    "forecast": 1.989,
+    "lower": 0.906,
+    "upper": 3.071,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 16,
+    "facility": "bordeaux",
+    "region": "Sud-Ouest",
+    "product": "SKU-001",
+    "forecast": 6.649,
+    "lower": 2.91,
+    "upper": 10.389,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 16,
+    "facility": "bordeaux",
+    "region": "Sud-Ouest",
+    "product": "SKU-002",
+    "forecast": 3.02,
+    "lower": 1.322,
+    "upper": 4.719,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 16,
+    "facility": "bordeaux",
+    "region": "Sud-Ouest",
+    "product": "SKU-003",
+    "forecast": 4.739,
+    "lower": 2.074,
+    "upper": 7.405,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 16,
+    "facility": "bordeaux",
+    "region": "Sud-Ouest",
+    "product": "SKU-004",
+    "forecast": 1.924,
+    "lower": 0.842,
+    "upper": 3.006,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 17,
+    "facility": "bordeaux",
+    "region": "Sud-Ouest",
+    "product": "SKU-001",
+    "forecast": 7.067,
+    "lower": 3.327,
+    "upper": 10.806,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 17,
+    "facility": "bordeaux",
+    "region": "Sud-Ouest",
+    "product": "SKU-002",
+    "forecast": 3.21,
+    "lower": 1.511,
+    "upper": 4.908,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 17,
+    "facility": "bordeaux",
+    "region": "Sud-Ouest",
+    "product": "SKU-003",
+    "forecast": 5.037,
+    "lower": 2.372,
+    "upper": 7.702,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 17,
+    "facility": "bordeaux",
+    "region": "Sud-Ouest",
+    "product": "SKU-004",
+    "forecast": 2.045,
+    "lower": 0.963,
+    "upper": 3.127,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 18,
+    "facility": "bordeaux",
+    "region": "Sud-Ouest",
+    "product": "SKU-001",
+    "forecast": 6.653,
+    "lower": 2.913,
+    "upper": 10.392,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 18,
+    "facility": "bordeaux",
+    "region": "Sud-Ouest",
+    "product": "SKU-002",
+    "forecast": 3.022,
+    "lower": 1.323,
+    "upper": 4.72,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 18,
+    "facility": "bordeaux",
+    "region": "Sud-Ouest",
+    "product": "SKU-003",
+    "forecast": 4.742,
+    "lower": 2.076,
+    "upper": 7.407,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 18,
+    "facility": "bordeaux",
+    "region": "Sud-Ouest",
+    "product": "SKU-004",
+    "forecast": 1.925,
+    "lower": 0.843,
+    "upper": 3.007,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 19,
+    "facility": "bordeaux",
+    "region": "Sud-Ouest",
+    "product": "SKU-001",
+    "forecast": 6.142,
+    "lower": 2.403,
+    "upper": 9.882,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 19,
+    "facility": "bordeaux",
+    "region": "Sud-Ouest",
+    "product": "SKU-002",
+    "forecast": 2.79,
+    "lower": 1.091,
+    "upper": 4.488,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 19,
+    "facility": "bordeaux",
+    "region": "Sud-Ouest",
+    "product": "SKU-003",
+    "forecast": 4.378,
+    "lower": 1.712,
+    "upper": 7.043,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 19,
+    "facility": "bordeaux",
+    "region": "Sud-Ouest",
+    "product": "SKU-004",
+    "forecast": 1.777,
+    "lower": 0.695,
+    "upper": 2.86,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 20,
+    "facility": "bordeaux",
+    "region": "Sud-Ouest",
+    "product": "SKU-001",
+    "forecast": 2.467,
+    "lower": 0.0,
+    "upper": 6.206,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 20,
+    "facility": "bordeaux",
+    "region": "Sud-Ouest",
+    "product": "SKU-002",
+    "forecast": 1.12,
+    "lower": 0.0,
+    "upper": 2.819,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 20,
+    "facility": "bordeaux",
+    "region": "Sud-Ouest",
+    "product": "SKU-003",
+    "forecast": 1.758,
+    "lower": 0.0,
+    "upper": 4.424,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 20,
+    "facility": "bordeaux",
+    "region": "Sud-Ouest",
+    "product": "SKU-004",
+    "forecast": 0.714,
+    "lower": 0.0,
+    "upper": 1.796,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 21,
+    "facility": "bordeaux",
+    "region": "Sud-Ouest",
+    "product": "SKU-001",
+    "forecast": 2.212,
+    "lower": 0.0,
+    "upper": 5.951,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 21,
+    "facility": "bordeaux",
+    "region": "Sud-Ouest",
+    "product": "SKU-002",
+    "forecast": 1.005,
+    "lower": 0.0,
+    "upper": 2.703,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 21,
+    "facility": "bordeaux",
+    "region": "Sud-Ouest",
+    "product": "SKU-003",
+    "forecast": 1.576,
+    "lower": 0.0,
+    "upper": 4.242,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 21,
+    "facility": "bordeaux",
+    "region": "Sud-Ouest",
+    "product": "SKU-004",
+    "forecast": 0.64,
+    "lower": 0.0,
+    "upper": 1.722,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 22,
+    "facility": "bordeaux",
+    "region": "Sud-Ouest",
+    "product": "SKU-001",
+    "forecast": 6.818,
+    "lower": 3.078,
+    "upper": 10.557,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 22,
+    "facility": "bordeaux",
+    "region": "Sud-Ouest",
+    "product": "SKU-002",
+    "forecast": 3.097,
+    "lower": 1.398,
+    "upper": 4.795,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 22,
+    "facility": "bordeaux",
+    "region": "Sud-Ouest",
+    "product": "SKU-003",
+    "forecast": 4.859,
+    "lower": 2.194,
+    "upper": 7.525,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 22,
+    "facility": "bordeaux",
+    "region": "Sud-Ouest",
+    "product": "SKU-004",
+    "forecast": 1.973,
+    "lower": 0.891,
+    "upper": 3.055,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 23,
+    "facility": "bordeaux",
+    "region": "Sud-Ouest",
+    "product": "SKU-001",
+    "forecast": 6.598,
+    "lower": 2.858,
+    "upper": 10.337,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 23,
+    "facility": "bordeaux",
+    "region": "Sud-Ouest",
+    "product": "SKU-002",
+    "forecast": 2.997,
+    "lower": 1.298,
+    "upper": 4.695,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 23,
+    "facility": "bordeaux",
+    "region": "Sud-Ouest",
+    "product": "SKU-003",
+    "forecast": 4.703,
+    "lower": 2.037,
+    "upper": 7.368,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 23,
+    "facility": "bordeaux",
+    "region": "Sud-Ouest",
+    "product": "SKU-004",
+    "forecast": 1.909,
+    "lower": 0.827,
+    "upper": 2.991,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 24,
+    "facility": "bordeaux",
+    "region": "Sud-Ouest",
+    "product": "SKU-001",
+    "forecast": 7.018,
+    "lower": 3.278,
+    "upper": 10.757,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 24,
+    "facility": "bordeaux",
+    "region": "Sud-Ouest",
+    "product": "SKU-002",
+    "forecast": 3.188,
+    "lower": 1.489,
+    "upper": 4.886,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 24,
+    "facility": "bordeaux",
+    "region": "Sud-Ouest",
+    "product": "SKU-003",
+    "forecast": 5.002,
+    "lower": 2.336,
+    "upper": 7.667,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 24,
+    "facility": "bordeaux",
+    "region": "Sud-Ouest",
+    "product": "SKU-004",
+    "forecast": 2.031,
+    "lower": 0.949,
+    "upper": 3.113,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 25,
+    "facility": "bordeaux",
+    "region": "Sud-Ouest",
+    "product": "SKU-001",
+    "forecast": 6.606,
+    "lower": 2.866,
+    "upper": 10.345,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 25,
+    "facility": "bordeaux",
+    "region": "Sud-Ouest",
+    "product": "SKU-002",
+    "forecast": 3.001,
+    "lower": 1.302,
+    "upper": 4.699,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 25,
+    "facility": "bordeaux",
+    "region": "Sud-Ouest",
+    "product": "SKU-003",
+    "forecast": 4.708,
+    "lower": 2.043,
+    "upper": 7.374,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 25,
+    "facility": "bordeaux",
+    "region": "Sud-Ouest",
+    "product": "SKU-004",
+    "forecast": 1.912,
+    "lower": 0.829,
+    "upper": 2.994,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 26,
+    "facility": "bordeaux",
+    "region": "Sud-Ouest",
+    "product": "SKU-001",
+    "forecast": 6.098,
+    "lower": 2.358,
+    "upper": 9.837,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 26,
+    "facility": "bordeaux",
+    "region": "Sud-Ouest",
+    "product": "SKU-002",
+    "forecast": 2.77,
+    "lower": 1.071,
+    "upper": 4.468,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 26,
+    "facility": "bordeaux",
+    "region": "Sud-Ouest",
+    "product": "SKU-003",
+    "forecast": 4.346,
+    "lower": 1.681,
+    "upper": 7.012,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 26,
+    "facility": "bordeaux",
+    "region": "Sud-Ouest",
+    "product": "SKU-004",
+    "forecast": 1.765,
+    "lower": 0.682,
+    "upper": 2.847,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 27,
+    "facility": "bordeaux",
+    "region": "Sud-Ouest",
+    "product": "SKU-001",
+    "forecast": 2.425,
+    "lower": 0.0,
+    "upper": 6.164,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 27,
+    "facility": "bordeaux",
+    "region": "Sud-Ouest",
+    "product": "SKU-002",
+    "forecast": 1.101,
+    "lower": 0.0,
+    "upper": 2.8,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 27,
+    "facility": "bordeaux",
+    "region": "Sud-Ouest",
+    "product": "SKU-003",
+    "forecast": 1.728,
+    "lower": 0.0,
+    "upper": 4.394,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 27,
+    "facility": "bordeaux",
+    "region": "Sud-Ouest",
+    "product": "SKU-004",
+    "forecast": 0.702,
+    "lower": 0.0,
+    "upper": 1.784,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 28,
+    "facility": "bordeaux",
+    "region": "Sud-Ouest",
+    "product": "SKU-001",
+    "forecast": 2.212,
+    "lower": 0.0,
+    "upper": 5.951,
+    "method": "Extension hebdomadaire hypothétique J29-J30"
+  },
+  {
+    "day": 28,
+    "facility": "bordeaux",
+    "region": "Sud-Ouest",
+    "product": "SKU-002",
+    "forecast": 1.005,
+    "lower": 0.0,
+    "upper": 2.703,
+    "method": "Extension hebdomadaire hypothétique J29-J30"
+  },
+  {
+    "day": 28,
+    "facility": "bordeaux",
+    "region": "Sud-Ouest",
+    "product": "SKU-003",
+    "forecast": 1.576,
+    "lower": 0.0,
+    "upper": 4.242,
+    "method": "Extension hebdomadaire hypothétique J29-J30"
+  },
+  {
+    "day": 28,
+    "facility": "bordeaux",
+    "region": "Sud-Ouest",
+    "product": "SKU-004",
+    "forecast": 0.64,
+    "lower": 0.0,
+    "upper": 1.722,
+    "method": "Extension hebdomadaire hypothétique J29-J30"
+  },
+  {
+    "day": 29,
+    "facility": "bordeaux",
+    "region": "Sud-Ouest",
+    "product": "SKU-001",
+    "forecast": 6.818,
+    "lower": 3.078,
+    "upper": 10.557,
+    "method": "Extension hebdomadaire hypothétique J29-J30"
+  },
+  {
+    "day": 29,
+    "facility": "bordeaux",
+    "region": "Sud-Ouest",
+    "product": "SKU-002",
+    "forecast": 3.097,
+    "lower": 1.398,
+    "upper": 4.795,
+    "method": "Extension hebdomadaire hypothétique J29-J30"
+  },
+  {
+    "day": 29,
+    "facility": "bordeaux",
+    "region": "Sud-Ouest",
+    "product": "SKU-003",
+    "forecast": 4.859,
+    "lower": 2.194,
+    "upper": 7.525,
+    "method": "Extension hebdomadaire hypothétique J29-J30"
+  },
+  {
+    "day": 29,
+    "facility": "bordeaux",
+    "region": "Sud-Ouest",
+    "product": "SKU-004",
+    "forecast": 1.973,
+    "lower": 0.891,
+    "upper": 3.055,
+    "method": "Extension hebdomadaire hypothétique J29-J30"
+  },
+  {
+    "day": 0,
+    "facility": "lyon",
+    "region": "Sud-Est",
+    "product": "SKU-001",
+    "forecast": 0.877,
+    "lower": 0.0,
+    "upper": 2.715,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 0,
+    "facility": "lyon",
+    "region": "Sud-Est",
+    "product": "SKU-002",
+    "forecast": 1.652,
+    "lower": 0.0,
+    "upper": 5.111,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 0,
+    "facility": "lyon",
+    "region": "Sud-Est",
+    "product": "SKU-003",
+    "forecast": 1.345,
+    "lower": 0.0,
+    "upper": 4.161,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 0,
+    "facility": "lyon",
+    "region": "Sud-Est",
+    "product": "SKU-004",
+    "forecast": 1.574,
+    "lower": 0.0,
+    "upper": 4.869,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 1,
+    "facility": "lyon",
+    "region": "Sud-Est",
+    "product": "SKU-001",
+    "forecast": 2.495,
+    "lower": 0.657,
+    "upper": 4.332,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 1,
+    "facility": "lyon",
+    "region": "Sud-Est",
+    "product": "SKU-002",
+    "forecast": 4.697,
+    "lower": 1.238,
+    "upper": 8.156,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 1,
+    "facility": "lyon",
+    "region": "Sud-Est",
+    "product": "SKU-003",
+    "forecast": 3.824,
+    "lower": 1.008,
+    "upper": 6.64,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 1,
+    "facility": "lyon",
+    "region": "Sud-Est",
+    "product": "SKU-004",
+    "forecast": 4.474,
+    "lower": 1.179,
+    "upper": 7.769,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 2,
+    "facility": "lyon",
+    "region": "Sud-Est",
+    "product": "SKU-001",
+    "forecast": 2.51,
+    "lower": 0.673,
+    "upper": 4.347,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 2,
+    "facility": "lyon",
+    "region": "Sud-Est",
+    "product": "SKU-002",
+    "forecast": 4.726,
+    "lower": 1.267,
+    "upper": 8.185,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 2,
+    "facility": "lyon",
+    "region": "Sud-Est",
+    "product": "SKU-003",
+    "forecast": 3.847,
+    "lower": 1.031,
+    "upper": 6.663,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 2,
+    "facility": "lyon",
+    "region": "Sud-Est",
+    "product": "SKU-004",
+    "forecast": 4.501,
+    "lower": 1.206,
+    "upper": 7.796,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 3,
+    "facility": "lyon",
+    "region": "Sud-Est",
+    "product": "SKU-001",
+    "forecast": 2.664,
+    "lower": 0.827,
+    "upper": 4.502,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 3,
+    "facility": "lyon",
+    "region": "Sud-Est",
+    "product": "SKU-002",
+    "forecast": 5.017,
+    "lower": 1.558,
+    "upper": 8.476,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 3,
+    "facility": "lyon",
+    "region": "Sud-Est",
+    "product": "SKU-003",
+    "forecast": 4.084,
+    "lower": 1.268,
+    "upper": 6.9,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 3,
+    "facility": "lyon",
+    "region": "Sud-Est",
+    "product": "SKU-004",
+    "forecast": 4.779,
+    "lower": 1.484,
+    "upper": 8.074,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 4,
+    "facility": "lyon",
+    "region": "Sud-Est",
+    "product": "SKU-001",
+    "forecast": 2.394,
+    "lower": 0.556,
+    "upper": 4.231,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 4,
+    "facility": "lyon",
+    "region": "Sud-Est",
+    "product": "SKU-002",
+    "forecast": 4.507,
+    "lower": 1.048,
+    "upper": 7.966,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 4,
+    "facility": "lyon",
+    "region": "Sud-Est",
+    "product": "SKU-003",
+    "forecast": 3.669,
+    "lower": 0.853,
+    "upper": 6.485,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 4,
+    "facility": "lyon",
+    "region": "Sud-Est",
+    "product": "SKU-004",
+    "forecast": 4.293,
+    "lower": 0.998,
+    "upper": 7.588,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 5,
+    "facility": "lyon",
+    "region": "Sud-Est",
+    "product": "SKU-001",
+    "forecast": 2.424,
+    "lower": 0.587,
+    "upper": 4.261,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 5,
+    "facility": "lyon",
+    "region": "Sud-Est",
+    "product": "SKU-002",
+    "forecast": 4.564,
+    "lower": 1.105,
+    "upper": 8.023,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 5,
+    "facility": "lyon",
+    "region": "Sud-Est",
+    "product": "SKU-003",
+    "forecast": 3.715,
+    "lower": 0.899,
+    "upper": 6.531,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 5,
+    "facility": "lyon",
+    "region": "Sud-Est",
+    "product": "SKU-004",
+    "forecast": 4.347,
+    "lower": 1.052,
+    "upper": 7.642,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 6,
+    "facility": "lyon",
+    "region": "Sud-Est",
+    "product": "SKU-001",
+    "forecast": 0.867,
+    "lower": 0.0,
+    "upper": 2.704,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 6,
+    "facility": "lyon",
+    "region": "Sud-Est",
+    "product": "SKU-002",
+    "forecast": 1.633,
+    "lower": 0.0,
+    "upper": 5.092,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 6,
+    "facility": "lyon",
+    "region": "Sud-Est",
+    "product": "SKU-003",
+    "forecast": 1.329,
+    "lower": 0.0,
+    "upper": 4.145,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 6,
+    "facility": "lyon",
+    "region": "Sud-Est",
+    "product": "SKU-004",
+    "forecast": 1.555,
+    "lower": 0.0,
+    "upper": 4.85,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 7,
+    "facility": "lyon",
+    "region": "Sud-Est",
+    "product": "SKU-001",
+    "forecast": 0.875,
+    "lower": 0.0,
+    "upper": 2.712,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 7,
+    "facility": "lyon",
+    "region": "Sud-Est",
+    "product": "SKU-002",
+    "forecast": 1.647,
+    "lower": 0.0,
+    "upper": 5.106,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 7,
+    "facility": "lyon",
+    "region": "Sud-Est",
+    "product": "SKU-003",
+    "forecast": 1.34,
+    "lower": 0.0,
+    "upper": 4.157,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 7,
+    "facility": "lyon",
+    "region": "Sud-Est",
+    "product": "SKU-004",
+    "forecast": 1.568,
+    "lower": 0.0,
+    "upper": 4.863,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 8,
+    "facility": "lyon",
+    "region": "Sud-Est",
+    "product": "SKU-001",
+    "forecast": 2.493,
+    "lower": 0.655,
+    "upper": 4.33,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 8,
+    "facility": "lyon",
+    "region": "Sud-Est",
+    "product": "SKU-002",
+    "forecast": 4.694,
+    "lower": 1.234,
+    "upper": 8.153,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 8,
+    "facility": "lyon",
+    "region": "Sud-Est",
+    "product": "SKU-003",
+    "forecast": 3.821,
+    "lower": 1.005,
+    "upper": 6.637,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 8,
+    "facility": "lyon",
+    "region": "Sud-Est",
+    "product": "SKU-004",
+    "forecast": 4.471,
+    "lower": 1.176,
+    "upper": 7.766,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 9,
+    "facility": "lyon",
+    "region": "Sud-Est",
+    "product": "SKU-001",
+    "forecast": 2.509,
+    "lower": 0.672,
+    "upper": 4.346,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 9,
+    "facility": "lyon",
+    "region": "Sud-Est",
+    "product": "SKU-002",
+    "forecast": 4.724,
+    "lower": 1.265,
+    "upper": 8.184,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 9,
+    "facility": "lyon",
+    "region": "Sud-Est",
+    "product": "SKU-003",
+    "forecast": 3.846,
+    "lower": 1.03,
+    "upper": 6.662,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 9,
+    "facility": "lyon",
+    "region": "Sud-Est",
+    "product": "SKU-004",
+    "forecast": 4.5,
+    "lower": 1.205,
+    "upper": 7.795,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 10,
+    "facility": "lyon",
+    "region": "Sud-Est",
+    "product": "SKU-001",
+    "forecast": 2.665,
+    "lower": 0.827,
+    "upper": 4.502,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 10,
+    "facility": "lyon",
+    "region": "Sud-Est",
+    "product": "SKU-002",
+    "forecast": 5.017,
+    "lower": 1.558,
+    "upper": 8.477,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 10,
+    "facility": "lyon",
+    "region": "Sud-Est",
+    "product": "SKU-003",
+    "forecast": 4.084,
+    "lower": 1.268,
+    "upper": 6.9,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 10,
+    "facility": "lyon",
+    "region": "Sud-Est",
+    "product": "SKU-004",
+    "forecast": 4.779,
+    "lower": 1.484,
+    "upper": 8.074,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 11,
+    "facility": "lyon",
+    "region": "Sud-Est",
+    "product": "SKU-001",
+    "forecast": 2.395,
+    "lower": 0.558,
+    "upper": 4.232,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 11,
+    "facility": "lyon",
+    "region": "Sud-Est",
+    "product": "SKU-002",
+    "forecast": 4.509,
+    "lower": 1.05,
+    "upper": 7.969,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 11,
+    "facility": "lyon",
+    "region": "Sud-Est",
+    "product": "SKU-003",
+    "forecast": 3.671,
+    "lower": 0.855,
+    "upper": 6.487,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 11,
+    "facility": "lyon",
+    "region": "Sud-Est",
+    "product": "SKU-004",
+    "forecast": 4.295,
+    "lower": 1.0,
+    "upper": 7.59,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 12,
+    "facility": "lyon",
+    "region": "Sud-Est",
+    "product": "SKU-001",
+    "forecast": 2.426,
+    "lower": 0.589,
+    "upper": 4.263,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 12,
+    "facility": "lyon",
+    "region": "Sud-Est",
+    "product": "SKU-002",
+    "forecast": 4.568,
+    "lower": 1.109,
+    "upper": 8.028,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 12,
+    "facility": "lyon",
+    "region": "Sud-Est",
+    "product": "SKU-003",
+    "forecast": 3.719,
+    "lower": 0.903,
+    "upper": 6.535,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 12,
+    "facility": "lyon",
+    "region": "Sud-Est",
+    "product": "SKU-004",
+    "forecast": 4.351,
+    "lower": 1.056,
+    "upper": 7.647,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 13,
+    "facility": "lyon",
+    "region": "Sud-Est",
+    "product": "SKU-001",
+    "forecast": 0.87,
+    "lower": 0.0,
+    "upper": 2.708,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 13,
+    "facility": "lyon",
+    "region": "Sud-Est",
+    "product": "SKU-002",
+    "forecast": 1.639,
+    "lower": 0.0,
+    "upper": 5.098,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 13,
+    "facility": "lyon",
+    "region": "Sud-Est",
+    "product": "SKU-003",
+    "forecast": 1.334,
+    "lower": 0.0,
+    "upper": 4.15,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 13,
+    "facility": "lyon",
+    "region": "Sud-Est",
+    "product": "SKU-004",
+    "forecast": 1.561,
+    "lower": 0.0,
+    "upper": 4.856,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 14,
+    "facility": "lyon",
+    "region": "Sud-Est",
+    "product": "SKU-001",
+    "forecast": 0.879,
+    "lower": 0.0,
+    "upper": 2.716,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 14,
+    "facility": "lyon",
+    "region": "Sud-Est",
+    "product": "SKU-002",
+    "forecast": 1.655,
+    "lower": 0.0,
+    "upper": 5.114,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 14,
+    "facility": "lyon",
+    "region": "Sud-Est",
+    "product": "SKU-003",
+    "forecast": 1.347,
+    "lower": 0.0,
+    "upper": 4.163,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 14,
+    "facility": "lyon",
+    "region": "Sud-Est",
+    "product": "SKU-004",
+    "forecast": 1.576,
+    "lower": 0.0,
+    "upper": 4.871,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 15,
+    "facility": "lyon",
+    "region": "Sud-Est",
+    "product": "SKU-001",
+    "forecast": 2.498,
+    "lower": 0.661,
+    "upper": 4.335,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 15,
+    "facility": "lyon",
+    "region": "Sud-Est",
+    "product": "SKU-002",
+    "forecast": 4.704,
+    "lower": 1.245,
+    "upper": 8.163,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 15,
+    "facility": "lyon",
+    "region": "Sud-Est",
+    "product": "SKU-003",
+    "forecast": 3.829,
+    "lower": 1.013,
+    "upper": 6.645,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 15,
+    "facility": "lyon",
+    "region": "Sud-Est",
+    "product": "SKU-004",
+    "forecast": 4.48,
+    "lower": 1.185,
+    "upper": 7.775,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 16,
+    "facility": "lyon",
+    "region": "Sud-Est",
+    "product": "SKU-001",
+    "forecast": 2.515,
+    "lower": 0.678,
+    "upper": 4.353,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 16,
+    "facility": "lyon",
+    "region": "Sud-Est",
+    "product": "SKU-002",
+    "forecast": 4.736,
+    "lower": 1.277,
+    "upper": 8.196,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 16,
+    "facility": "lyon",
+    "region": "Sud-Est",
+    "product": "SKU-003",
+    "forecast": 3.856,
+    "lower": 1.04,
+    "upper": 6.672,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 16,
+    "facility": "lyon",
+    "region": "Sud-Est",
+    "product": "SKU-004",
+    "forecast": 4.512,
+    "lower": 1.216,
+    "upper": 7.807,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 17,
+    "facility": "lyon",
+    "region": "Sud-Est",
+    "product": "SKU-001",
+    "forecast": 2.672,
+    "lower": 0.835,
+    "upper": 4.509,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 17,
+    "facility": "lyon",
+    "region": "Sud-Est",
+    "product": "SKU-002",
+    "forecast": 5.031,
+    "lower": 1.572,
+    "upper": 8.491,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 17,
+    "facility": "lyon",
+    "region": "Sud-Est",
+    "product": "SKU-003",
+    "forecast": 4.096,
+    "lower": 1.28,
+    "upper": 6.912,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 17,
+    "facility": "lyon",
+    "region": "Sud-Est",
+    "product": "SKU-004",
+    "forecast": 4.792,
+    "lower": 1.497,
+    "upper": 8.087,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 18,
+    "facility": "lyon",
+    "region": "Sud-Est",
+    "product": "SKU-001",
+    "forecast": 2.403,
+    "lower": 0.566,
+    "upper": 4.241,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 18,
+    "facility": "lyon",
+    "region": "Sud-Est",
+    "product": "SKU-002",
+    "forecast": 4.525,
+    "lower": 1.066,
+    "upper": 7.985,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 18,
+    "facility": "lyon",
+    "region": "Sud-Est",
+    "product": "SKU-003",
+    "forecast": 3.684,
+    "lower": 0.868,
+    "upper": 6.5,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 18,
+    "facility": "lyon",
+    "region": "Sud-Est",
+    "product": "SKU-004",
+    "forecast": 4.31,
+    "lower": 1.015,
+    "upper": 7.605,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 19,
+    "facility": "lyon",
+    "region": "Sud-Est",
+    "product": "SKU-001",
+    "forecast": 2.436,
+    "lower": 0.599,
+    "upper": 4.273,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 19,
+    "facility": "lyon",
+    "region": "Sud-Est",
+    "product": "SKU-002",
+    "forecast": 4.587,
+    "lower": 1.127,
+    "upper": 8.046,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 19,
+    "facility": "lyon",
+    "region": "Sud-Est",
+    "product": "SKU-003",
+    "forecast": 3.734,
+    "lower": 0.918,
+    "upper": 6.55,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 19,
+    "facility": "lyon",
+    "region": "Sud-Est",
+    "product": "SKU-004",
+    "forecast": 4.369,
+    "lower": 1.074,
+    "upper": 7.664,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 20,
+    "facility": "lyon",
+    "region": "Sud-Est",
+    "product": "SKU-001",
+    "forecast": 0.881,
+    "lower": 0.0,
+    "upper": 2.718,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 20,
+    "facility": "lyon",
+    "region": "Sud-Est",
+    "product": "SKU-002",
+    "forecast": 1.659,
+    "lower": 0.0,
+    "upper": 5.118,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 20,
+    "facility": "lyon",
+    "region": "Sud-Est",
+    "product": "SKU-003",
+    "forecast": 1.351,
+    "lower": 0.0,
+    "upper": 4.167,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 20,
+    "facility": "lyon",
+    "region": "Sud-Est",
+    "product": "SKU-004",
+    "forecast": 1.58,
+    "lower": 0.0,
+    "upper": 4.875,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 21,
+    "facility": "lyon",
+    "region": "Sud-Est",
+    "product": "SKU-001",
+    "forecast": 0.891,
+    "lower": 0.0,
+    "upper": 2.728,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 21,
+    "facility": "lyon",
+    "region": "Sud-Est",
+    "product": "SKU-002",
+    "forecast": 1.677,
+    "lower": 0.0,
+    "upper": 5.136,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 21,
+    "facility": "lyon",
+    "region": "Sud-Est",
+    "product": "SKU-003",
+    "forecast": 1.365,
+    "lower": 0.0,
+    "upper": 4.181,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 21,
+    "facility": "lyon",
+    "region": "Sud-Est",
+    "product": "SKU-004",
+    "forecast": 1.597,
+    "lower": 0.0,
+    "upper": 4.892,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 22,
+    "facility": "lyon",
+    "region": "Sud-Est",
+    "product": "SKU-001",
+    "forecast": 2.511,
+    "lower": 0.674,
+    "upper": 4.348,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 22,
+    "facility": "lyon",
+    "region": "Sud-Est",
+    "product": "SKU-002",
+    "forecast": 4.728,
+    "lower": 1.269,
+    "upper": 8.187,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 22,
+    "facility": "lyon",
+    "region": "Sud-Est",
+    "product": "SKU-003",
+    "forecast": 3.849,
+    "lower": 1.033,
+    "upper": 6.665,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 22,
+    "facility": "lyon",
+    "region": "Sud-Est",
+    "product": "SKU-004",
+    "forecast": 4.503,
+    "lower": 1.208,
+    "upper": 7.798,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 23,
+    "facility": "lyon",
+    "region": "Sud-Est",
+    "product": "SKU-001",
+    "forecast": 2.529,
+    "lower": 0.692,
+    "upper": 4.366,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 23,
+    "facility": "lyon",
+    "region": "Sud-Est",
+    "product": "SKU-002",
+    "forecast": 4.762,
+    "lower": 1.303,
+    "upper": 8.222,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 23,
+    "facility": "lyon",
+    "region": "Sud-Est",
+    "product": "SKU-003",
+    "forecast": 3.877,
+    "lower": 1.061,
+    "upper": 6.693,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 23,
+    "facility": "lyon",
+    "region": "Sud-Est",
+    "product": "SKU-004",
+    "forecast": 4.536,
+    "lower": 1.241,
+    "upper": 7.831,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 24,
+    "facility": "lyon",
+    "region": "Sud-Est",
+    "product": "SKU-001",
+    "forecast": 2.687,
+    "lower": 0.85,
+    "upper": 4.524,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 24,
+    "facility": "lyon",
+    "region": "Sud-Est",
+    "product": "SKU-002",
+    "forecast": 5.059,
+    "lower": 1.6,
+    "upper": 8.519,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 24,
+    "facility": "lyon",
+    "region": "Sud-Est",
+    "product": "SKU-003",
+    "forecast": 4.119,
+    "lower": 1.303,
+    "upper": 6.935,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 24,
+    "facility": "lyon",
+    "region": "Sud-Est",
+    "product": "SKU-004",
+    "forecast": 4.819,
+    "lower": 1.524,
+    "upper": 8.114,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 25,
+    "facility": "lyon",
+    "region": "Sud-Est",
+    "product": "SKU-001",
+    "forecast": 2.419,
+    "lower": 0.582,
+    "upper": 4.256,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 25,
+    "facility": "lyon",
+    "region": "Sud-Est",
+    "product": "SKU-002",
+    "forecast": 4.555,
+    "lower": 1.096,
+    "upper": 8.015,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 25,
+    "facility": "lyon",
+    "region": "Sud-Est",
+    "product": "SKU-003",
+    "forecast": 3.708,
+    "lower": 0.892,
+    "upper": 6.524,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 25,
+    "facility": "lyon",
+    "region": "Sud-Est",
+    "product": "SKU-004",
+    "forecast": 4.339,
+    "lower": 1.044,
+    "upper": 7.634,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 26,
+    "facility": "lyon",
+    "region": "Sud-Est",
+    "product": "SKU-001",
+    "forecast": 2.453,
+    "lower": 0.616,
+    "upper": 4.29,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 26,
+    "facility": "lyon",
+    "region": "Sud-Est",
+    "product": "SKU-002",
+    "forecast": 4.618,
+    "lower": 1.159,
+    "upper": 8.078,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 26,
+    "facility": "lyon",
+    "region": "Sud-Est",
+    "product": "SKU-003",
+    "forecast": 3.76,
+    "lower": 0.944,
+    "upper": 6.576,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 26,
+    "facility": "lyon",
+    "region": "Sud-Est",
+    "product": "SKU-004",
+    "forecast": 4.399,
+    "lower": 1.104,
+    "upper": 7.694,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 27,
+    "facility": "lyon",
+    "region": "Sud-Est",
+    "product": "SKU-001",
+    "forecast": 0.899,
+    "lower": 0.0,
+    "upper": 2.736,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 27,
+    "facility": "lyon",
+    "region": "Sud-Est",
+    "product": "SKU-002",
+    "forecast": 1.693,
+    "lower": 0.0,
+    "upper": 5.152,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 27,
+    "facility": "lyon",
+    "region": "Sud-Est",
+    "product": "SKU-003",
+    "forecast": 1.378,
+    "lower": 0.0,
+    "upper": 4.194,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 27,
+    "facility": "lyon",
+    "region": "Sud-Est",
+    "product": "SKU-004",
+    "forecast": 1.613,
+    "lower": 0.0,
+    "upper": 4.908,
+    "method": "Ridge commercial, conversion hypothétique"
+  },
+  {
+    "day": 28,
+    "facility": "lyon",
+    "region": "Sud-Est",
+    "product": "SKU-001",
+    "forecast": 0.891,
+    "lower": 0.0,
+    "upper": 2.728,
+    "method": "Extension hebdomadaire hypothétique J29-J30"
+  },
+  {
+    "day": 28,
+    "facility": "lyon",
+    "region": "Sud-Est",
+    "product": "SKU-002",
+    "forecast": 1.677,
+    "lower": 0.0,
+    "upper": 5.136,
+    "method": "Extension hebdomadaire hypothétique J29-J30"
+  },
+  {
+    "day": 28,
+    "facility": "lyon",
+    "region": "Sud-Est",
+    "product": "SKU-003",
+    "forecast": 1.365,
+    "lower": 0.0,
+    "upper": 4.181,
+    "method": "Extension hebdomadaire hypothétique J29-J30"
+  },
+  {
+    "day": 28,
+    "facility": "lyon",
+    "region": "Sud-Est",
+    "product": "SKU-004",
+    "forecast": 1.597,
+    "lower": 0.0,
+    "upper": 4.892,
+    "method": "Extension hebdomadaire hypothétique J29-J30"
+  },
+  {
+    "day": 29,
+    "facility": "lyon",
+    "region": "Sud-Est",
+    "product": "SKU-001",
+    "forecast": 2.511,
+    "lower": 0.674,
+    "upper": 4.348,
+    "method": "Extension hebdomadaire hypothétique J29-J30"
+  },
+  {
+    "day": 29,
+    "facility": "lyon",
+    "region": "Sud-Est",
+    "product": "SKU-002",
+    "forecast": 4.728,
+    "lower": 1.269,
+    "upper": 8.187,
+    "method": "Extension hebdomadaire hypothétique J29-J30"
+  },
+  {
+    "day": 29,
+    "facility": "lyon",
+    "region": "Sud-Est",
+    "product": "SKU-003",
+    "forecast": 3.849,
+    "lower": 1.033,
+    "upper": 6.665,
+    "method": "Extension hebdomadaire hypothétique J29-J30"
+  },
+  {
+    "day": 29,
+    "facility": "lyon",
+    "region": "Sud-Est",
+    "product": "SKU-004",
+    "forecast": 4.503,
+    "lower": 1.208,
+    "upper": 7.798,
+    "method": "Extension hebdomadaire hypothétique J29-J30"
+  }
+]

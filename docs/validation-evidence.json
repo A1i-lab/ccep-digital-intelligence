@@ -1,0 +1,58 @@
+{
+  "version": "2.0.0",
+  "date": "2026-11-29",
+  "checks": {
+    "node_tests": 26,
+    "python_tests": 10,
+    "local_playwright_passed": 21,
+    "local_playwright_public_test_skipped": 1,
+    "post_style_targeted_playwright_passed": 4,
+    "typescript": "passed",
+    "eslint": "passed",
+    "production_build": "passed",
+    "npm_audit_vulnerabilities": 0,
+    "public_content_scan": "passed",
+    "supply_regeneration_byte_identical": true
+  },
+  "native_M2": {
+    "quality": "balanced",
+    "sample_interval_seconds": 2.6,
+    "fps": [
+      60,
+      60,
+      60,
+      60
+    ],
+    "draw_calls": [
+      313,
+      281,
+      317,
+      253
+    ],
+    "triangles": [
+      112606,
+      111870,
+      112830,
+      111358
+    ],
+    "approximate_viewport": [
+      985,
+      672
+    ]
+  },
+  "headless": {
+    "viewport": [
+      1500,
+      1080
+    ],
+    "renderer": "ANGLE / Vulkan / SwiftShader software",
+    "fps": [
+      3,
+      7,
+      8,
+      9
+    ]
+  },
+  "accessibility": "No violations on executed axe WCAG 2 A/AA rules, including contrast; not certification",
+  "publication_test": "Run separately against public URL after deployment"
+}

@@ -1,5 +1,5 @@
-import { Search, Target, X } from "lucide-react";
-import { useEffect, useRef, type ReactNode } from "react";
+import { Search,Target,X } from "lucide-react";
+import { useEffect,useRef,type ReactNode } from "react";
 
 export function Pill({
   children,

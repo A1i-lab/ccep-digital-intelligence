@@ -36,6 +36,9 @@ export type Product = {
   description: boolean;
   unit: boolean;
   active: boolean;
+  volumeMl?: number;
+  unitsPerCase?: number;
+  logisticUnitsPerCase?: number;
 };
 export type Ticket = {
   id: string;

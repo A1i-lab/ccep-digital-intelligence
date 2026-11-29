@@ -1,0 +1,2 @@
+import tseslint from 'typescript-eslint';
+export default tseslint.config({ignores:['node_modules/**','dist/**','.venv/**','docs/**','public/**','data/**','playwright-report/**','test-results/**']},...tseslint.configs.recommended.map(c=>({...c,files:['src/**/*.{ts,tsx}']})),{files:['src/**/*.{ts,tsx}'],rules:{'@typescript-eslint/no-unused-vars':['error',{argsIgnorePattern:'^_',varsIgnorePattern:'^_'}],'@typescript-eslint/no-non-null-assertion':'off'}});
