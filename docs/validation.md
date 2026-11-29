@@ -20,6 +20,10 @@ Filtrer zone/circuit/période et exporter ; rechercher et paginer les comptes ; 
 
 Captures de l’interface desktop 1440 px et mobile 390 px disponibles dans `docs/screenshots/`. Les captures sont faites sur le build de production, animations réduites, état local isolé par test.
 
+## Vérification du déploiement public
+
+GitHub Pages a confirmé l’état `built` et l’URL publique retourne HTTP 200. Un test navigateur supplémentaire vérifie le chargement sous le chemin du projet, l’intégrité SHA-256 du JSON publié, les filtres et les parcours comptes/catalogue/demandes/prévisions/sources, sans erreur applicative ou ressource en échec.
+
 ## Limites de la vérification
 
 Les contrôles Axe ne couvrent pas toute l’accessibilité et ne constituent pas une certification WCAG. Aucun test utilisateur avec lecteur d’écran ni validation sur tous les navigateurs n’est revendiqué. Le navigateur testé est Chromium. L’aperçu natif dans l’interface de l’application Codex n’a pas pu être ouvert, en raison de son composant local indisponible ; les tests navigateur utilisent un Chromium de test isolé.
