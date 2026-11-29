@@ -122,6 +122,27 @@ export class SupplyEngine {
         });
       }
     }
+    // Spread the actual planned loads across the horizon instead of dispatching
+    // every one-load SKU at 02:00. Weight slots by vehicle occupation so that
+    // short corridors do not create long artificial gaps in the demonstration.
+    const outbound = this.missions
+      .filter((m) => m.kind === "outbound")
+      .sort((a, b) => a.planned - b.planned);
+    const occupation = outbound.reduce(
+      (sum, m) => sum + m.travel + 1 + m.distance / 62,
+      0,
+    );
+    const lastTravel = Math.max(0, ...outbound.map((m) => m.travel));
+    const scheduleWindow = Math.max(
+      1,
+      this.result.horizon * 24 - lastTravel - 6,
+    );
+    let occupied = 0;
+    for (const m of outbound) {
+      m.planned = 2 + (occupied / Math.max(1, occupation)) * scheduleWindow;
+      m.deadline = m.planned + m.distance / 62 + 3;
+      occupied += m.travel + 1 + m.distance / 62;
+    }
     this.event("État initial de la simulation chargé · " + sc.label);
   }
   event(text: string) {
@@ -137,6 +158,21 @@ export class SupplyEngine {
       this.accumulator -= step;
       this.tick(step);
     }
+  }
+  /** Presentation-only idle compression. Every intervening business tick is processed.
+   * Stops at the first moving vehicle; an active journey is never skipped. */
+  skipIdle() {
+    let steps = 0;
+    while (
+      !this.missions.some(
+        (m) => m.phase === "outbound" || m.phase === "return",
+      ) &&
+      steps < 20000
+    ) {
+      this.tick(0.025);
+      steps++;
+    }
+    return steps * 0.025;
   }
   tick(dt: number) {
     this.time += dt;

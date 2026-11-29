@@ -21,6 +21,7 @@ type Props = {
   geo: Geography;
   engine: SupplyEngine;
   playing: boolean;
+  compressIdle: boolean;
   speed: number;
   selected: string | null;
   missionId: string | null;
@@ -380,7 +381,10 @@ export default function TwinScene(props: Props) {
         const dt = last ? Math.min((now - last) / 1000, 1) : 0;
         last = now;
         const p = live.current;
-        if (p.playing) p.engine.advance(dt * p.speed * 0.6);
+        if (p.playing) {
+          p.engine.advance(dt * p.speed * 0.6);
+          if (p.compressIdle) p.engine.skipIdle();
+        }
         const sig =
           p.engine.result.scenario + "|" + p.selected + "|" + activeHover;
         if (sig !== signature) {

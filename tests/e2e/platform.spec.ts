@@ -188,6 +188,7 @@ test("local demo reset restores state", async ({ page }) => {
   await expect(page.locator("tbody tr")).toHaveCount(0);
 });
 test("guided tour visits every module", async ({ page }) => {
+  test.setTimeout(90000); // Eight steps create multiple 3D contexts under software rendering.
   await page.getByRole("button", { name: "Visite guidée · 3 min" }).click();
   for (let i = 0; i < 7; i++)
     await page

@@ -59,6 +59,7 @@ export default function SupplyChain({ demoStep = -1 }: { demoStep?: number }) {
       !matchMedia("(prefers-reduced-motion: reduce)").matches,
     ),
     [speed, setSpeed] = useState(1),
+    [compressIdle, setCompressIdle] = useState(true),
     [quality, setQuality] = useState("balanced"),
     [view, setView] = useState("3D"),
     [tab, setTab] = useState("Réseau"),
@@ -145,8 +146,8 @@ export default function SupplyChain({ demoStep = -1 }: { demoStep?: number }) {
   }, [demoStep, !!data]);
 
   // 2D and hidden-WebGL fallback use the identical fixed-step simulation engine.
-  const latest = useRef({ playing, speed });
-  latest.current = { playing, speed };
+  const latest = useRef({ playing, speed, compressIdle });
+  latest.current = { playing, speed, compressIdle };
   useEffect(() => {
     if (view !== "2D" || !engine) return;
     let last = performanceNow();
@@ -154,8 +155,10 @@ export default function SupplyChain({ demoStep = -1 }: { demoStep?: number }) {
       const now = performanceNow(),
         dt = Math.min(0.2, (now - last) / 1000);
       last = now;
-      if (!document.hidden && latest.current.playing)
+      if (!document.hidden && latest.current.playing) {
         engine.advance(dt * latest.current.speed * 0.6);
+        if (latest.current.compressIdle) engine.skipIdle();
+      }
       onTick();
     }, 100);
     return () => clearInterval(id);
@@ -481,6 +484,7 @@ export default function SupplyChain({ demoStep = -1 }: { demoStep?: number }) {
                   geo={geo}
                   engine={engine}
                   playing={playing}
+                  compressIdle={compressIdle}
                   speed={speed}
                   selected={selected}
                   missionId={missionId}
@@ -755,7 +759,7 @@ export default function SupplyChain({ demoStep = -1 }: { demoStep?: number }) {
                     <p className="supply-small">
                       La position et les valeurs utilisent la même horloge.
                       Accélération visuelle : 36 min simulées par seconde en
-                      vitesse 1×.
+                      vitesse 1×, hors temps morts compressés.
                     </p>
                   </>
                 )}
@@ -834,6 +838,17 @@ export default function SupplyChain({ demoStep = -1 }: { demoStep?: number }) {
               {view === "3D" ? stats.fps + " FPS" : "Mode 2D"}
             </small>
           </div>
+          <label
+            className="idle-control"
+            title="Les périodes sans véhicule en mouvement sont accélérées jusqu’au prochain départ ou retour. Tous les stocks et événements intermédiaires sont calculés. Décocher pour conserver la cadence constante."
+          >
+            <input
+              type="checkbox"
+              checked={compressIdle}
+              onChange={(e) => setCompressIdle(e.target.checked)}
+            />
+            Comprimer les temps morts · événements de stock conservés
+          </label>
           <div className="network-directory">
             {data.facilities
               .filter((f) => f.public)
