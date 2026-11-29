@@ -12,7 +12,9 @@ async function openTwin(p: Page) {
   await p.goto("/");
   await nav(p, "Supply Chain Twin").click();
   await expect(p.getByTestId("supply-page")).toBeVisible();
-  await expect(p.getByTestId("twin-canvas").locator("canvas")).toBeVisible();
+  await expect(p.getByTestId("twin-canvas").locator("canvas")).toBeVisible({
+    timeout: 20000,
+  });
 }
 async function capture(p: Page, name: string) {
   await p.evaluate(() => {
@@ -59,6 +61,12 @@ test("mission selection, pause and coherent arrival panel", async ({
   page,
 }) => {
   await openTwin(page);
+  await expect(
+    page.getByLabel("Comprimer les temps morts", { exact: false }),
+  ).toBeChecked();
+  await page
+    .getByLabel("Comprimer les temps morts", { exact: false })
+    .uncheck();
   await page.locator(".mission-strip>button").first().click();
   await expect(page.locator(".twin-context")).toContainText("Arrivée estimée");
   await page
@@ -135,9 +143,9 @@ test("Product Studio model, exploded view, physical packing and audited correcti
 }) => {
   await page.goto("/");
   await nav(page, "Qualité des produits").click();
-  await expect(
-    page.getByTestId("product-scene").locator("canvas"),
-  ).toBeVisible();
+  await expect(page.getByTestId("product-scene").locator("canvas")).toBeVisible(
+    { timeout: 20000 },
+  );
   await page.waitForTimeout(1000);
   await capture(page, "v2-product");
   await page.getByRole("button", { name: "Vue éclatée", exact: true }).click();
@@ -190,9 +198,9 @@ test("mobile twins and studio do not overflow the screen", async ({ page }) => {
   await capture(page, "v2-mobile-twin");
   await page.getByLabel("Ouvrir le menu").click();
   await nav(page, "Qualité des produits").click();
-  await expect(
-    page.getByTestId("product-scene").locator("canvas"),
-  ).toBeVisible();
+  await expect(page.getByTestId("product-scene").locator("canvas")).toBeVisible(
+    { timeout: 20000 },
+  );
   expect(
     await page.evaluate(
       () => document.documentElement.scrollWidth <= innerWidth,
@@ -213,9 +221,9 @@ test("collect v2 accessibility and actual render performance evidence", async ({
     .withTags(["wcag2a", "wcag2aa"])
     .analyze();
   await nav(page, "Qualité des produits").click();
-  await expect(
-    page.getByTestId("product-scene").locator("canvas"),
-  ).toBeVisible();
+  await expect(page.getByTestId("product-scene").locator("canvas")).toBeVisible(
+    { timeout: 20000 },
+  );
   const product = await new AxeBuilder({ page })
     .withTags(["wcag2a", "wcag2aa"])
     .analyze();

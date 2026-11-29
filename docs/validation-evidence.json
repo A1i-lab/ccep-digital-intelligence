@@ -2,7 +2,7 @@
   "version": "2.0.0",
   "date": "2026-11-29",
   "checks": {
-    "node_tests": 26,
+    "node_tests": 27,
     "python_tests": 10,
     "local_playwright_passed": 21,
     "local_playwright_public_test_skipped": 1,
@@ -12,7 +12,8 @@
     "production_build": "passed",
     "npm_audit_vulnerabilities": 0,
     "public_content_scan": "passed",
-    "supply_regeneration_byte_identical": true
+    "supply_regeneration_byte_identical": true,
+    "post_cadence_twin_passed": 7
   },
   "native_M2": {
     "quality": "balanced",
@@ -51,6 +52,12 @@
       7,
       8,
       9
+    ],
+    "post_cadence_targeted_fps": [
+      1,
+      2,
+      2,
+      2
     ]
   },
   "accessibility": "No violations on executed axe WCAG 2 A/AA rules, including contrast; not certification",

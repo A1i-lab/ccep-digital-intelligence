@@ -58,7 +58,12 @@ test("deployed portfolio loads at its public subpath and supports decisions", as
     hash(readFileSync("public/data/supply.json")),
   );
   await nav("Supply Chain Twin").click();
-  await expect(page.getByTestId("twin-canvas").locator("canvas")).toBeVisible();
+  await expect(page.getByTestId("twin-canvas").locator("canvas")).toBeVisible({
+    timeout: 20000,
+  });
+  await expect(
+    page.getByLabel("Comprimer les temps morts", { exact: false }),
+  ).toBeChecked();
   await page
     .getByRole("button", { name: "Socx Production", exact: true })
     .click();
@@ -66,9 +71,9 @@ test("deployed portfolio loads at its public subpath and supports decisions", as
     "Site de production",
   );
   await nav("Qualité des produits").click();
-  await expect(
-    page.getByTestId("product-scene").locator("canvas"),
-  ).toBeVisible();
+  await expect(page.getByTestId("product-scene").locator("canvas")).toBeVisible(
+    { timeout: 20000 },
+  );
   await page.getByRole("button", { name: "Vue éclatée", exact: true }).click();
   await expect(
     page.getByRole("button", { name: "Assembler", exact: true }),

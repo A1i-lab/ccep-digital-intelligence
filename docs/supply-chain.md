@@ -36,7 +36,7 @@ Le PET collecté provient d'un pool hypothétique indépendant, indexé sur 10 %
 
 ## Moteur événementiel et rendu
 
-`SupplyEngine` est indépendant de React et WebGL. Pas fixe de 0,025 heure simulée, accumulation des deltas, départ conditionné au stock disponible, débit au départ, crédit à l'arrivée, consommation et backlog. Les trajets passent par les phases prévu, aller, déchargement, retour à vide et terminé. Chaque véhicule revient physiquement sur sa courbe avant de disparaître. L'accélération et le freinage utilisent une fonction monotone ; orientation et roues suivent la distance parcourue. La boucle pédagogique réinitialise l'état après l'horizon et 60 h de retour.
+`SupplyEngine` est indépendant de React et WebGL. Pas fixe de 0,025 heure simulée, accumulation des deltas, départ conditionné au stock disponible, débit au départ, crédit à l'arrivée, consommation et backlog. Les trajets passent par les phases prévu, aller, déchargement, retour à vide et terminé. Chaque véhicule revient physiquement sur sa courbe avant de disparaître. Les départs sont répartis sur la période par créneaux pondérés selon le temps d’occupation du véhicule, une règle pédagogique sans prétention de planification optimale. L'accélération et le freinage utilisent une fonction monotone ; orientation et roues suivent la distance parcourue. La boucle pédagogique réinitialise l'état après l'horizon et 60 h de retour.
 
 Conservation globale testée : `initial + produit − consommé = stock présent + en transit`. Les flux PET sont indépendants de ce bilan boissons. Les projections de période, le bilan à l'horloge courante et les missions effectivement arrivées ont des libellés distincts.
 
