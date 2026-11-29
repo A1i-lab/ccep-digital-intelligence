@@ -466,7 +466,7 @@ main {
   padding: 29px 35px;
   color: #fff;
   margin-bottom: 24px;
-  background: linear-gradient(110deg, #d91b38, #e6223f 65%, #e81939);
+  background: #d91b38;
 }
 .hero-copy {
   position: relative;
@@ -792,7 +792,7 @@ main {
   width: 65px;
   height: 5px;
   border-radius: 4px;
-  background: linear-gradient(90deg, #ffdce2, #e31837);
+  background: #d92240;
 }
 .bottom-grid {
   display: grid;
@@ -1241,7 +1241,7 @@ tbody tr:hover {
 }
 .product-visual {
   height: 172px;
-  background: radial-gradient(ellipse at 50% 70%, #ffffff, #f1f3f6);
+  background: #f4f3f0;
   position: relative;
   display: flex;
   align-items: center;
@@ -1256,15 +1256,7 @@ tbody tr:hover {
   height: 132px;
   width: 64px;
   border-radius: 9px 9px 13px 13px;
-  background:
-    linear-gradient(
-      100deg,
-      #ffffff80,
-      transparent 22%,
-      #00000017 85%,
-      #ffffff25
-    ),
-    var(--product-color);
+  background: var(--product-color);
   box-shadow: 7px 8px 8px #11182614;
   transform: rotate(-8deg);
   position: relative;
@@ -1278,7 +1270,7 @@ tbody tr:hover {
   inset-inline: 2px;
   height: 10px;
   border-radius: 50%;
-  background: linear-gradient(#bdc1c8, #f2f4f6, #a8adb6);
+  background: #c9cdd2;
   border: 2px solid #aab0b9;
 }
 .can-top:after {
@@ -1498,7 +1490,7 @@ tbody tr:hover {
   justify-content: center;
   gap: 20px;
   color: #dd2946;
-  background: radial-gradient(#fdf1f4, #fff);
+  background: #fff;
 }
 .about-symbol span {
   font-size: 13px;

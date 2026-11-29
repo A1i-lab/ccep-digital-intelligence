@@ -1,38 +1,38 @@
 import {
-  Activity,
-  AlertCircle,
-  Download,
-  GitBranch,
-  Info,
-  RotateCcw,
-  ShieldCheck,
-  Target,
-  TrendingUp,
+Activity,
+AlertCircle,
+Download,
+GitBranch,
+Info,
+RotateCcw,
+ShieldCheck,
+Target,
+TrendingUp,
 } from "lucide-react";
 import { useState } from "react";
 import {
-  Area,
-  AreaChart,
-  CartesianGrid,
-  ReferenceLine,
-  ResponsiveContainer,
-  Tooltip,
-  XAxis,
-  YAxis,
+Area,
+AreaChart,
+CartesianGrid,
+ReferenceLine,
+ResponsiveContainer,
+Tooltip,
+XAxis,
+YAxis,
 } from "recharts";
 import { Stat } from "../components/ui";
 import {
-  csv,
-  money,
-  percent,
-  scenario,
-  summarize,
-  windowRows,
-  type Platform,
+csv,
+money,
+percent,
+scenario,
+summarize,
+windowRows,
+type Platform,
 } from "../domain";
 
-import { Button, Card, Pill } from "../components/ui";
-import { CHART_TOOLTIP, dateLabel, download } from "../lib/utils";
+import { Button,Card,Pill } from "../components/ui";
+import { CHART_TOOLTIP,dateLabel,download } from "../lib/utils";
 
 export default function Forecasts({
   data,

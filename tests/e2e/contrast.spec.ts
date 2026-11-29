@@ -6,7 +6,7 @@ test("collect automated accessibility evidence for all modules", async ({
 }) => {
   await page.goto("/");
   await page
-    .getByRole("heading", { name: "Chaque donnée, une décision." })
+    .getByRole("heading", { name: "Performance commerciale" })
     .waitFor();
   const report: any[] = [];
   for (const name of [

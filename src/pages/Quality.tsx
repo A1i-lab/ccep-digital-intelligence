@@ -1,24 +1,27 @@
 import {
-  AlertCircle,
-  Check,
-  CheckCircle2,
-  ChevronRight,
-  Filter,
-  Info,
-  PackageCheck,
-  ShieldCheck,
+AlertCircle,
+Check,
+CheckCircle2,
+ChevronRight,
+Filter,
+Info,
+PackageCheck,
+ShieldCheck,
 } from "lucide-react";
 import { useState } from "react";
 import { Stat } from "../components/ui";
-import { issues, percent, quality, type Product } from "../domain";
+import { issues,percent,quality,type Product } from "../domain";
+import ProductStudio from "../product/ProductStudio";
 
-import { Button, Card, Empty, Modal, Pill } from "../components/ui";
+import { Button,Card,Empty,Modal,Pill } from "../components/ui";
 
 export default function Quality({
   products,
   onSave,
+  demoStep=-1,
 }: {
   products: Product[];
+  demoStep?:number;
   onSave: (p: Product) => void;
 }) {
   const [edit, setEdit] = useState<Product | null>(null),
@@ -26,6 +29,7 @@ export default function Quality({
   const visible = products.filter((p) => !onlyIssues || quality(p) < 100);
   return (
     <>
+      <ProductStudio products={products} onSave={onSave} demoStep={demoStep}/>
       <div className="stats-grid three">
         <Stat
           label="Complétude moyenne"
@@ -76,7 +80,7 @@ export default function Quality({
                 className="product-visual"
                 style={{ "--product-color": p.color } as React.CSSProperties}
               >
-                <div className="can">
+                <div className={"can "+(p.pack.includes("50")?"catalog-bottle":"")}>
                   <div className="can-top" />
                   <div className="can-label">
                     <span>DEMO</span>

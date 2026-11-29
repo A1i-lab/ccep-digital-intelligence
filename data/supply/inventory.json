@@ -1,0 +1,362 @@
+[
+  {
+    "facility": "socx",
+    "product": "SKU-001",
+    "initial": 22.65,
+    "reserved": 2.265,
+    "safety": 3,
+    "lead_days": 2,
+    "mean_daily_demand": 0.0
+  },
+  {
+    "facility": "socx",
+    "product": "SKU-002",
+    "initial": 32.333,
+    "reserved": 3.233,
+    "safety": 3,
+    "lead_days": 2,
+    "mean_daily_demand": 0.0
+  },
+  {
+    "facility": "socx",
+    "product": "SKU-003",
+    "initial": 28.236,
+    "reserved": 2.824,
+    "safety": 3,
+    "lead_days": 2,
+    "mean_daily_demand": 0.0
+  },
+  {
+    "facility": "socx",
+    "product": "SKU-004",
+    "initial": 30.847,
+    "reserved": 3.085,
+    "safety": 3,
+    "lead_days": 2,
+    "mean_daily_demand": 0.0
+  },
+  {
+    "facility": "grigny",
+    "product": "SKU-001",
+    "initial": 25.88,
+    "reserved": 2.588,
+    "safety": 3,
+    "lead_days": 2,
+    "mean_daily_demand": 0.0
+  },
+  {
+    "facility": "grigny",
+    "product": "SKU-002",
+    "initial": 20.729,
+    "reserved": 2.073,
+    "safety": 3,
+    "lead_days": 2,
+    "mean_daily_demand": 0.0
+  },
+  {
+    "facility": "grigny",
+    "product": "SKU-003",
+    "initial": 27.741,
+    "reserved": 2.774,
+    "safety": 3,
+    "lead_days": 2,
+    "mean_daily_demand": 0.0
+  },
+  {
+    "facility": "grigny",
+    "product": "SKU-004",
+    "initial": 25.275,
+    "reserved": 2.527,
+    "safety": 3,
+    "lead_days": 2,
+    "mean_daily_demand": 0.0
+  },
+  {
+    "facility": "castanet",
+    "product": "SKU-001",
+    "initial": 32.123,
+    "reserved": 3.212,
+    "safety": 3,
+    "lead_days": 2,
+    "mean_daily_demand": 0.0
+  },
+  {
+    "facility": "castanet",
+    "product": "SKU-002",
+    "initial": 21.02,
+    "reserved": 2.102,
+    "safety": 3,
+    "lead_days": 2,
+    "mean_daily_demand": 0.0
+  },
+  {
+    "facility": "castanet",
+    "product": "SKU-003",
+    "initial": 20.137,
+    "reserved": 2.014,
+    "safety": 3,
+    "lead_days": 2,
+    "mean_daily_demand": 0.0
+  },
+  {
+    "facility": "castanet",
+    "product": "SKU-004",
+    "initial": 21.377,
+    "reserved": 2.138,
+    "safety": 3,
+    "lead_days": 2,
+    "mean_daily_demand": 0.0
+  },
+  {
+    "facility": "pennes",
+    "product": "SKU-001",
+    "initial": 22.3,
+    "reserved": 2.23,
+    "safety": 3,
+    "lead_days": 2,
+    "mean_daily_demand": 0.0
+  },
+  {
+    "facility": "pennes",
+    "product": "SKU-002",
+    "initial": 21.287,
+    "reserved": 2.129,
+    "safety": 3,
+    "lead_days": 2,
+    "mean_daily_demand": 0.0
+  },
+  {
+    "facility": "pennes",
+    "product": "SKU-003",
+    "initial": 32.074,
+    "reserved": 3.207,
+    "safety": 3,
+    "lead_days": 2,
+    "mean_daily_demand": 0.0
+  },
+  {
+    "facility": "pennes",
+    "product": "SKU-004",
+    "initial": 18.6,
+    "reserved": 1.86,
+    "safety": 3,
+    "lead_days": 2,
+    "mean_daily_demand": 0.0
+  },
+  {
+    "facility": "paris",
+    "product": "SKU-001",
+    "initial": 7.109,
+    "reserved": 0.711,
+    "safety": 5.225,
+    "lead_days": 2,
+    "mean_daily_demand": 2.612
+  },
+  {
+    "facility": "paris",
+    "product": "SKU-002",
+    "initial": 9.242,
+    "reserved": 0.924,
+    "safety": 5.344,
+    "lead_days": 2,
+    "mean_daily_demand": 2.672
+  },
+  {
+    "facility": "paris",
+    "product": "SKU-003",
+    "initial": 11.382,
+    "reserved": 1.138,
+    "safety": 8.934,
+    "lead_days": 2,
+    "mean_daily_demand": 4.467
+  },
+  {
+    "facility": "paris",
+    "product": "SKU-004",
+    "initial": 9.055,
+    "reserved": 0.905,
+    "safety": 7.552,
+    "lead_days": 2,
+    "mean_daily_demand": 3.776
+  },
+  {
+    "facility": "lille",
+    "product": "SKU-001",
+    "initial": 12.54,
+    "reserved": 1.254,
+    "safety": 8.33,
+    "lead_days": 2,
+    "mean_daily_demand": 4.165
+  },
+  {
+    "facility": "lille",
+    "product": "SKU-002",
+    "initial": 12.359,
+    "reserved": 1.236,
+    "safety": 7.477,
+    "lead_days": 2,
+    "mean_daily_demand": 3.738
+  },
+  {
+    "facility": "lille",
+    "product": "SKU-003",
+    "initial": 12.528,
+    "reserved": 1.253,
+    "safety": 10.21,
+    "lead_days": 2,
+    "mean_daily_demand": 5.105
+  },
+  {
+    "facility": "lille",
+    "product": "SKU-004",
+    "initial": 10.04,
+    "reserved": 1.004,
+    "safety": 8.331,
+    "lead_days": 2,
+    "mean_daily_demand": 4.166
+  },
+  {
+    "facility": "rennes",
+    "product": "SKU-001",
+    "initial": 11.882,
+    "reserved": 1.188,
+    "safety": 5.975,
+    "lead_days": 2,
+    "mean_daily_demand": 2.988
+  },
+  {
+    "facility": "rennes",
+    "product": "SKU-002",
+    "initial": 10.111,
+    "reserved": 1.011,
+    "safety": 7.755,
+    "lead_days": 2,
+    "mean_daily_demand": 3.877
+  },
+  {
+    "facility": "rennes",
+    "product": "SKU-003",
+    "initial": 10.365,
+    "reserved": 1.036,
+    "safety": 3.816,
+    "lead_days": 2,
+    "mean_daily_demand": 1.908
+  },
+  {
+    "facility": "rennes",
+    "product": "SKU-004",
+    "initial": 7.816,
+    "reserved": 0.782,
+    "safety": 7.87,
+    "lead_days": 2,
+    "mean_daily_demand": 3.935
+  },
+  {
+    "facility": "strasbourg",
+    "product": "SKU-001",
+    "initial": 10.271,
+    "reserved": 1.027,
+    "safety": 7.515,
+    "lead_days": 2,
+    "mean_daily_demand": 3.757
+  },
+  {
+    "facility": "strasbourg",
+    "product": "SKU-002",
+    "initial": 9.879,
+    "reserved": 0.988,
+    "safety": 10.499,
+    "lead_days": 2,
+    "mean_daily_demand": 5.25
+  },
+  {
+    "facility": "strasbourg",
+    "product": "SKU-003",
+    "initial": 8.762,
+    "reserved": 0.876,
+    "safety": 5.623,
+    "lead_days": 2,
+    "mean_daily_demand": 2.812
+  },
+  {
+    "facility": "strasbourg",
+    "product": "SKU-004",
+    "initial": 10.609,
+    "reserved": 1.061,
+    "safety": 7.853,
+    "lead_days": 2,
+    "mean_daily_demand": 3.927
+  },
+  {
+    "facility": "bordeaux",
+    "product": "SKU-001",
+    "initial": 8.165,
+    "reserved": 0.817,
+    "safety": 10.842,
+    "lead_days": 2,
+    "mean_daily_demand": 5.421
+  },
+  {
+    "facility": "bordeaux",
+    "product": "SKU-002",
+    "initial": 10.455,
+    "reserved": 1.046,
+    "safety": 4.925,
+    "lead_days": 2,
+    "mean_daily_demand": 2.462
+  },
+  {
+    "facility": "bordeaux",
+    "product": "SKU-003",
+    "initial": 13.261,
+    "reserved": 1.326,
+    "safety": 7.727,
+    "lead_days": 2,
+    "mean_daily_demand": 3.864
+  },
+  {
+    "facility": "bordeaux",
+    "product": "SKU-004",
+    "initial": 12.329,
+    "reserved": 1.233,
+    "safety": 3.138,
+    "lead_days": 2,
+    "mean_daily_demand": 1.569
+  },
+  {
+    "facility": "lyon",
+    "product": "SKU-001",
+    "initial": 13.325,
+    "reserved": 1.333,
+    "safety": 4.036,
+    "lead_days": 2,
+    "mean_daily_demand": 2.018
+  },
+  {
+    "facility": "lyon",
+    "product": "SKU-002",
+    "initial": 13.75,
+    "reserved": 1.375,
+    "safety": 7.599,
+    "lead_days": 2,
+    "mean_daily_demand": 3.8
+  },
+  {
+    "facility": "lyon",
+    "product": "SKU-003",
+    "initial": 7.47,
+    "reserved": 0.747,
+    "safety": 6.186,
+    "lead_days": 2,
+    "mean_daily_demand": 3.093
+  },
+  {
+    "facility": "lyon",
+    "product": "SKU-004",
+    "initial": 12.078,
+    "reserved": 1.208,
+    "safety": 7.238,
+    "lead_days": 2,
+    "mean_daily_demand": 3.619
+  }
+]

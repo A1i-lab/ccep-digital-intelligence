@@ -1,0 +1,56 @@
+{
+  "socx": {
+    "source": "https://geo.api.gouv.fr/communes?nom=Socx&codePostal=59380&fields=nom%2Ccentre%2Ccode&format=json",
+    "name": "Socx",
+    "code": "59570",
+    "centre": [
+      2.4215,
+      50.9372
+    ]
+  },
+  "grigny": {
+    "source": "https://geo.api.gouv.fr/communes?nom=Grigny&codePostal=91350&fields=nom%2Ccentre%2Ccode&format=json",
+    "name": "Grigny",
+    "code": "91286",
+    "centre": [
+      2.3861,
+      48.6584
+    ]
+  },
+  "castanet": {
+    "source": "https://geo.api.gouv.fr/communes?nom=Castanet-Tolosan&codePostal=31320&fields=nom%2Ccentre%2Ccode&format=json",
+    "name": "Castanet-Tolosan",
+    "code": "31113",
+    "centre": [
+      1.5069,
+      43.5083
+    ]
+  },
+  "pennes": {
+    "source": "https://geo.api.gouv.fr/communes?nom=Les+Pennes-Mirabeau&codePostal=13170&fields=nom%2Ccentre%2Ccode&format=json",
+    "name": "Les Pennes-Mirabeau",
+    "code": "13071",
+    "centre": [
+      5.3222,
+      43.4005
+    ]
+  },
+  "issy": {
+    "source": "https://geo.api.gouv.fr/communes?nom=Issy-les-Moulineaux&codePostal=92130&fields=nom%2Ccentre%2Ccode&format=json",
+    "name": "Issy-les-Moulineaux",
+    "code": "92040",
+    "centre": [
+      2.2628,
+      48.824
+    ]
+  },
+  "infineo": {
+    "source": "https://geo.api.gouv.fr/communes?nom=Sainte-Marie-la-Blanche&codePostal=21200&fields=nom%2Ccentre%2Ccode&format=json",
+    "name": "Sainte-Marie-la-Blanche",
+    "code": "21558",
+    "centre": [
+      4.8935,
+      46.9728
+    ]
+  }
+}

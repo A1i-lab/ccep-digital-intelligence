@@ -1,31 +1,37 @@
-# Validation de la version 1.0
+# Validation de la version 2.0
 
-Vérification locale le **29 novembre 2026**, macOS ARM, Node 25.6.1, Python 3.10 / NumPy 2.2.6. Modèles CI prévus pour Ubuntu, Node 24 et Python 3.12 ; non activés, car la permission GitHub `workflow` est absente de l’authentification disponible.
+Vérification le **29 novembre 2026**, macOS ARM / Apple M2, Node 25.6.1, Python 3.10, NumPy 2.2.6 et SciPy 1.15.3. Les modèles CI ciblent Node 24 et Python 3.12 mais ne sont pas activés : le jeton GitHub disponible ne possède pas la permission `workflow`. Les contrôles ci-dessous sont des exécutions locales réelles, pas des checks GitHub revendiqués.
 
 | Contrôle | Résultat |
 |---|---|
-| TypeScript strict + absence d’imports inutilisés | Build de production réussi |
-| Tests de domaine TypeScript exécutés par Node | 14 tests réussis |
-| Tests pipeline Python / SQL | 5 tests réussis |
-| Parcours Playwright sur build de production | 14 tests réussis |
-| Axe-core, six modules et fenêtre de recherche | Aucune violation détectée sur les règles WCAG 2 A/AA exécutées, contrastes inclus |
-| Reproductibilité du générateur | CSV, JSON de consultation et métriques identiques octet pour octet après régénération |
-| Réconciliation | Comptes, agrégats quotidiens et requêtes SQL concordants |
-| Audit npm | Aucune vulnérabilité signalée lors de l’audit de la version verrouillée |
-| Contrôle avant publication | Aucun motif de jeton, coordonnée privée ou chemin local personnel détecté ; inspection manuelle des fichiers ajoutés |
+| TypeScript strict | `npm run check` réussi |
+| ESLint | `npm run lint` réussi |
+| Tests domaine, logistique et conditionnement | 26 tests Node réussis |
+| Pipeline Python / SQL / géographie / optimisation | 10 tests réussis |
+| Parcours Playwright sur build de production | 21 tests locaux réussis ; test public exécuté séparément après publication |
+| Axe-core | Aucune violation sur règles WCAG 2 A/AA exécutées dans les six espaces historiques et les deux nouveaux espaces, contrastes inclus |
+| Reproductibilité supply | JSON, géométrie et SQLite identiques octet pour octet après régénération |
+| Réconciliation | Stocks conservés avec transit, non-négativité, capacités respectées, missions = trajets projetés, FKs SQLite valides |
+| Audit npm | 0 vulnérabilité signalée sur dépendances verrouillées |
+| Production | Build Vite réussi, modules 3D chargés à la demande |
+| Confidentialité | Scan de motifs sensibles et revue des fichiers avant publication ; CV privé hors dépôt |
 
-## Parcours vérifiés
+## Parcours fonctionnels
 
-Filtrer zone/circuit/période et exporter ; rechercher et paginer les comptes ; ouvrir une fiche et l’ajouter au plan ; retrouver le plan après rechargement ; tester et réinitialiser un scénario de prix ; exporter les prévisions ; corriger une fiche et recalculer la complétude ; résoudre une demande et consulter le journal ; recherche globale et fermeture clavier ; réinitialisation locale ; visite guidée ; navigation mobile et absence de débordement horizontal.
+Les workflows v1 sont préservés : filtres commerciaux et exports, recherche/pagination comptes, plan local après rechargement, scénario de prix, corrections, demandes et journal, recherche clavier, réinitialisation et visite guidée. Les nouveaux tests couvrent sélection d'usine et de véhicule, caméras, pause/vitesse, scénarios demande/fermeture/retard, réaffectation et manque explicite, filtres de stock, formules de service et repli 2D.
 
-Captures de l’interface desktop 1440 px et mobile 390 px disponibles dans `docs/screenshots/`. Les captures sont faites sur le build de production, animations réduites, état local isolé par test.
+Le studio est testé pour sélection produit, éclaté, palette, remorque, dépassement limité à 33 palettes, correction Fanta persistante et événement d'audit. Mobile 390 px sans débordement de page. Captures réelles dans `docs/screenshots/v2-*`, inspectées pour cadrage, lisibilité, matériaux et contrôles. Les tests isolent le stockage local ; animations actives pour les nouveaux modules, réduction des mouvements pour les parcours historiques.
 
-## Vérification du déploiement public
+## Performance mesurée, pas garantie
 
-GitHub Pages a confirmé l’état `built` et l’URL publique retourne HTTP 200. Un test navigateur supplémentaire vérifie le chargement sous le chemin du projet, l’intégrité SHA-256 du JSON publié, les filtres et les parcours comptes/catalogue/demandes/prévisions/sources, sans erreur applicative ou ressource en échec.
+Dans le navigateur natif visible sur l'Apple M2, module Supply Chain, mode équilibré, quatre relevés espacés de 2,6 secondes : **60, 60, 60 et 60 FPS**. Les appels de rendu observés étaient 313, 281, 317 et 253, avec environ 111 000–113 000 triangles. Fenêtre de l'aperçu d'environ 985 × 672 px ; la scène est partiellement visible. Ce relevé court valide un contexte précis, pas tous les appareils ni toutes les vues.
 
-## Limites de la vérification
+Chromium headless 141 utilise **ANGLE / Vulkan / SwiftShader**, rendu logiciel vérifié via `WEBGL_debug_renderer_info`. Sur la suite automatisée à 1500 × 1080, les quatre relevés de la passe complète sont **3, 7, 8 et 9 FPS** (échauffement inclus). Cette différence n'est pas masquée. Le mode équilibré diminue le DPR et les ombres ; un mode économique et une vue 2D restent disponibles. Aucun benchmark GPU physique n'est revendiqué pour le smartphone.
 
-Les contrôles Axe ne couvrent pas toute l’accessibilité et ne constituent pas une certification WCAG. Aucun test utilisateur avec lecteur d’écran ni validation sur tous les navigateurs n’est revendiqué. Le navigateur testé est Chromium. L’aperçu natif dans l’interface de l’application Codex n’a pas pu être ouvert, en raison de son composant local indisponible ; les tests navigateur utilisent un Chromium de test isolé.
+## Publication et contrôles distants
 
-Le modèle n’est évalué que sur un jeu synthétique et une fenêtre temporelle. Les règles de décision et SLA ne sont pas validés par CCEP. Le scan de secrets est conservateur et ne remplace pas une revue de sécurité exhaustive. Le logiciel n’a pas été audité pour un usage avec données réelles.
+Le site conserve [l'URL GitHub Pages existante](https://a1i-lab.github.io/ccep-digital-intelligence/). Le test `deployed.spec.ts` vérifie HTTP/ressources, SHA-256 des deux contrats JSON, workflows commerciaux et chargement réel des chunks Three.js, sélection d'usine et vue éclatée. La branche statique `gh-pages` est publiée par le workflow Pages géré par GitHub ; les modèles de quality/deploy dans `docs/ci/` n'ont pas été activés par contournement d'autorisation.
+
+## Limites des preuves
+
+Axe ne constitue pas une certification WCAG ; pas de test utilisateur avec lecteur d'écran ni de couverture de tous les navigateurs. Les données et règles opérationnelles ne sont pas validées par CCEP. Le solveur utilise des scénarios discrets hors ligne et des flux continus ; les arrondis de missions peuvent dégrader un coût. Les corrections de catalogue ne relancent pas les plans préparés. La géographie est simplifiée, les corridors conceptuels et les coordonnées communales. Les bâtiments, habillages et plans de conditionnement sont conceptuels. Le scan n'est pas un audit de sécurité exhaustif. Voir [méthodologie et équations](supply-chain.md).

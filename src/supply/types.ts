@@ -1,0 +1,167 @@
+export type Facility = {
+  id: string;
+  name: string;
+  kind: "production" | "distribution" | "headquarters" | "recycling";
+  position: [number, number];
+  lon: number;
+  lat: number;
+  region: string;
+  address: string;
+  public: boolean;
+  source: string | null;
+  capacity: number;
+  architecture: string;
+  coordinate_precision: string;
+};
+export type Route = {
+  id: string;
+  origin: string;
+  destination: string;
+  points: [number, number][];
+  lonlat: [number, number][];
+  distance: number;
+  kind: "outbound" | "return" | "recycling";
+};
+export type Inventory = {
+  facility: string;
+  product: string;
+  initial: number;
+  reserved: number;
+  safety: number;
+  lead_days: number;
+  mean_daily_demand: number;
+};
+export type Ledger = {
+  facility: string;
+  product: string;
+  initial: number;
+  receipts: number;
+  production: number;
+  shipments: number;
+  consumption: number;
+  final: number;
+  reserved: number;
+  backlog?: number;
+};
+export type Flow = {
+  origin: string;
+  destination: string;
+  product: string;
+  pallets: number;
+  route: string;
+};
+export type Metrics = {
+  demand: number;
+  supplied: number;
+  unserved: number;
+  fill_rate: number;
+  otif: number;
+  distance: number;
+  cost: number;
+  co2: number;
+  trips: number;
+  load_rate: number;
+  cost_pallet: number;
+  empty_km_pct: number;
+  lead_time: number;
+  capacity_utilization: number;
+  inventory_turnover: number;
+  reverse_pet_pallets: number;
+  reverse_distance: number;
+  reverse_co2: number;
+  reverse_cost: number;
+};
+export type Plan = {
+  flows: Flow[];
+  reverse_flows: Flow[];
+  inventory: Ledger[];
+  metrics: Metrics;
+};
+export type SupplyScenario = {
+  id: string;
+  label: string;
+  kind: string;
+  demand: number;
+  cost: number;
+  delay: number;
+  recycling: number;
+  disabled: string | null;
+  capacity: number;
+};
+export type Result = {
+  horizon: number;
+  scenario: string;
+  solver: string;
+  status: string;
+  objective: number;
+  reference: Plan;
+  optimized: Plan;
+  capacities: Record<string, number>;
+};
+export type SupplyData = {
+  meta: {
+    seed: number;
+    asof: string;
+    synthetic: boolean;
+    transposition: number;
+    units: string;
+    forecast_bridge: string;
+    co2_factor: number;
+    litres_per_km: number;
+    co2_source: string;
+    co2_date: string;
+    cost_per_km: number;
+    average_speed: number;
+    truck_capacity: number;
+  };
+  facilities: Facility[];
+  routes: Route[];
+  inventory: Inventory[];
+  demand: {
+    day: number;
+    facility: string;
+    region: string;
+    product: string;
+    forecast: number;
+    lower: number;
+    upper: number;
+    method: string;
+  }[];
+  products: {
+    id: string;
+    name: string;
+    color: string;
+    volume_ml: number;
+    units_case: number;
+    cases_pallet: number;
+  }[];
+  scenarios: SupplyScenario[];
+  results: Record<string, Result>;
+};
+export type Geography = {
+  projection: string;
+  outline: [number, number][];
+  regions: { code: string; name: string; rings: [number, number][][] }[];
+  attribution: string;
+  source: string;
+  license: string;
+};
+export type Mission = {
+  id: string;
+  origin: string;
+  destination: string;
+  route: string;
+  product: string;
+  load: number;
+  planned: number;
+  departure: number | null;
+  arrival: number | null;
+  phase: "planned" | "outbound" | "unloading" | "return" | "done";
+  progress: number;
+  returnProgress: number;
+  travel: number;
+  deadline: number;
+  distance: number;
+  kind: "outbound" | "recycling" | "return";
+  delayed: boolean;
+};

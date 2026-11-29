@@ -1,69 +1,79 @@
 import {
-  AlertCircle,
-  BookOpen,
-  CalendarDays,
-  CheckCircle2,
-  ChevronDown,
-  ChevronRight,
-  Clock,
-  Download,
-  Globe2,
-  LayoutDashboard,
-  Menu,
-  MonitorSmartphone,
-  PackageCheck,
-  Play,
-  Plus,
-  Search,
-  ShieldCheck,
-  ShoppingCart,
-  SlidersHorizontal,
-  Sparkles,
-  Target,
-  TrendingUp,
-  Truck,
-  Users,
-  Workflow,
-  X,
+AlertCircle,
+BookOpen,
+CalendarDays,
+CheckCircle2,
+ChevronDown,
+ChevronRight,
+Clock,
+Download,
+Factory,
+Globe2,
+LayoutDashboard,
+Menu,
+MonitorSmartphone,
+Network,
+PackageCheck,
+Play,
+Plus,
+Search,
+ShieldCheck,
+ShoppingCart,
+SlidersHorizontal,
+Target,
+TrendingUp,
+Truck,
+Users,
+Workflow,
+X,
 } from "lucide-react";
-import { useEffect, useRef, useState } from "react";
+import { lazy,Suspense,useEffect,useRef,useState } from "react";
 import {
-  Area,
-  AreaChart,
-  CartesianGrid,
-  ResponsiveContainer,
-  Tooltip,
-  XAxis,
-  YAxis,
+Area,
+AreaChart,
+CartesianGrid,
+ResponsiveContainer,
+Tooltip,
+XAxis,
+YAxis,
 } from "recharts";
 import FranceMap from "./components/FranceMap";
-import { Button, Card, Empty, Modal, Pill, Stat } from "./components/ui";
+import { Button,Card,Empty,Modal,Pill,Stat } from "./components/ui";
 import {
-  chartRows,
-  csv,
-  money,
-  number,
-  percent,
-  quality,
-  shiftDate,
-  summarize,
-  windowRows,
-  type Customer,
-  type Platform,
-  type Product,
-  type Ticket,
+chartRows,
+csv,
+money,
+number,
+percent,
+quality,
+shiftDate,
+summarize,
+windowRows,
+type Customer,
+type Platform,
+type Product,
+type Ticket,
 } from "./domain";
-import { CHART_TOOLTIP, dateLabel, download, useSaved } from "./lib/utils";
+import { CHART_TOOLTIP,dateLabel,download,useSaved } from "./lib/utils";
 import About from "./pages/About";
 import Customers from "./pages/Customers";
 import Forecasts from "./pages/Forecasts";
 import Operations from "./pages/Operations";
 import Quality from "./pages/Quality";
 
+const SupplyChain = lazy(() => import("./supply/SupplyChain"));
+
 type Page =
-  "overview" | "customers" | "forecast" | "quality" | "operations" | "about";
+  | "supply"
+  | "overview"
+  | "customers"
+  | "forecast"
+  | "quality"
+  | "operations"
+  | "about";
 const nav = [
   { id: "overview", label: "Vue d’ensemble", icon: LayoutDashboard },
+  { id: "supply", label: "Supply Chain Twin", icon: Network },
   { id: "customers", label: "Adoption digitale", icon: Users },
   { id: "forecast", label: "Prévisions & revenus", icon: TrendingUp },
   { id: "quality", label: "Qualité des produits", icon: PackageCheck },
@@ -154,33 +164,43 @@ export default function App() {
   const tours: [Page, string, string][] = [
     [
       "overview",
-      "Comprendre la performance",
-      "Les filtres recalculent les indicateurs à partir des mêmes commandes synthétiques.",
+      "Commerce B2B",
+      "Filtrer l’activité commerciale et examiner l’adoption digitale.",
     ],
     [
-      "customers",
-      "Passer du signal à l’action",
-      "Ouvre un compte prioritaire, consulte sa justification et ajoute-le au plan d’accompagnement.",
+      "supply",
+      "Le réseau industriel",
+      "Quatre sites de production, un siège et Infineo ; des maquettes conceptuelles sur une géographie réelle.",
     ],
     [
-      "forecast",
-      "Explorer un futur plausible",
-      "Compare le modèle à sa référence puis teste une hypothèse de prix et d’élasticité.",
+      "supply",
+      "Suivre une mission",
+      "Le camion sélectionné et son panneau partagent la même horloge et les mêmes données de chargement.",
+    ],
+    [
+      "supply",
+      "Hausse de la demande",
+      "La demande augmente de 50 %. Les besoins, le stock et les affectations sont recalculés dans le scénario.",
+    ],
+    [
+      "supply",
+      "Indisponibilité de Grigny",
+      "La capacité simulée de Grigny passe à zéro. Les flux sont réaffectés dans les contraintes restantes.",
     ],
     [
       "quality",
-      "Fiabiliser le catalogue",
-      "Corrige une fiche de démonstration : le score et le journal changent immédiatement.",
+      "Product Studio 3D",
+      "Examiner le modèle conceptuel, sa vue éclatée et son conditionnement jusqu’à la palette.",
     ],
     [
-      "operations",
-      "Orchestrer les opérations",
-      "Qualifie une demande, applique son routage et vérifie les délais de service.",
+      "quality",
+      "Corriger un référentiel",
+      "Le conditionnement de Fanta présente une incohérence de démonstration. Proposer puis valider la correction locale.",
     ],
     [
-      "about",
-      "Expliquer les preuves",
-      "Sources officielles, limites du modèle et architecture sont accessibles ici.",
+      "supply",
+      "Comparer les décisions",
+      "Comparer coûts, service et demandes non satisfaites. Les résultats ne constituent pas des gains CCEP réels.",
     ],
   ];
   const advanceTour = (n: number) => {
@@ -239,7 +259,7 @@ export default function App() {
   const averageQuality =
     products.reduce((a, p) => a + quality(p), 0) / products.length;
   return (
-    <div className="app-shell">
+    <div className={"app-shell " + (page === "supply" ? "immersive" : "")}>
       <a className="skip-link" href="#main">
         Aller au contenu
       </a>
@@ -344,55 +364,57 @@ export default function App() {
           </div>
         </header>
         <main id="main">
-          <div className="page-heading">
-            <div>
-              <div className="eyebrow">
-                <span />
-                COMMERCIAL & DIGITAL OPERATIONS
+          {page !== "supply" && (
+            <div className="page-heading">
+              <div>
+                <div className="eyebrow">
+                  <span />
+                  COMMERCIAL & DIGITAL OPERATIONS
+                </div>
+                <h1>
+                  {page === "overview"
+                    ? "Performance commerciale"
+                    : page === "customers"
+                      ? "Adoption digitale B2B"
+                      : page === "forecast"
+                        ? "Prévisions et scénarios de revenus"
+                        : page === "quality"
+                          ? "Référentiel produits"
+                          : page === "operations"
+                            ? "Opérations digitales"
+                            : "Méthodologie et sources"}
+                </h1>
+                <p>
+                  {page === "overview"
+                    ? "Une vision unifiée pour transformer la performance commerciale."
+                    : page === "customers"
+                      ? "Identifier les bons comptes et préparer un accompagnement utile."
+                      : page === "forecast"
+                        ? "Des prévisions mesurées, des hypothèses explicites, des décisions éclairées."
+                        : page === "quality"
+                          ? "Un catalogue complet pour faciliter chaque commande B2B."
+                          : page === "operations"
+                            ? "Prioriser les demandes MyCCEP et coordonner les équipes."
+                            : "Un démonstrateur conçu pour rendre la transformation digitale tangible."}
+                </p>
               </div>
-              <h1>
+              <Button
+                onClick={
+                  page === "overview" ? exportSummary : () => advanceTour(0)
+                }
+              >
+                {page === "overview" ? (
+                  <Download size={17} />
+                ) : (
+                  <Play size={17} />
+                )}{" "}
                 {page === "overview"
-                  ? "Chaque donnée, une décision."
-                  : page === "customers"
-                    ? "Accélérer l’adoption digitale."
-                    : page === "forecast"
-                      ? "Anticiper. Tester. Décider."
-                      : page === "quality"
-                        ? "La confiance commence par la donnée."
-                        : page === "operations"
-                          ? "Une expérience client sans friction."
-                          : "Du contexte métier aux preuves."}
-              </h1>
-              <p>
-                {page === "overview"
-                  ? "Une vision unifiée pour transformer la performance commerciale."
-                  : page === "customers"
-                    ? "Identifier les bons comptes et préparer un accompagnement utile."
-                    : page === "forecast"
-                      ? "Des prévisions mesurées, des hypothèses explicites, des décisions éclairées."
-                      : page === "quality"
-                        ? "Un catalogue complet pour faciliter chaque commande B2B."
-                        : page === "operations"
-                          ? "Prioriser les demandes MyCCEP et coordonner les équipes."
-                          : "Un démonstrateur conçu pour rendre la transformation digitale tangible."}
-              </p>
+                  ? "Exporter les données"
+                  : "Parcours de démonstration"}
+              </Button>
             </div>
-            <Button
-              onClick={
-                page === "overview" ? exportSummary : () => advanceTour(0)
-              }
-            >
-              {page === "overview" ? (
-                <Download size={17} />
-              ) : (
-                <Play size={17} />
-              )}{" "}
-              {page === "overview"
-                ? "Exporter les données"
-                : "Parcours de démonstration"}
-            </Button>
-          </div>
-          {page !== "about" && (
+          )}
+          {page !== "about" && page !== "supply" && (
             <div className="filterbar">
               <div className="filter-group">
                 <Globe2 size={17} />
@@ -462,43 +484,24 @@ export default function App() {
           )}
           {page === "overview" && (
             <>
-              <div className="hero-banner">
-                <div className="hero-copy">
-                  <Pill tone="light">
-                    <Sparkles size={13} />
-                    LE SIGNAL DU JOUR
-                  </Pill>
-                  <h2>
-                    Le prochain levier de croissance
-                    <br /> est déjà dans vos données.
-                  </h2>
+              <div className="overview-network-entry">
+                <div className="network-entry-icon">
+                  <Factory size={30} />
+                </div>
+                <div>
+                  <span className="technical-eyebrow">
+                    DU COMMERCE À L’EXÉCUTION
+                  </span>
+                  <h2>Supply Chain Digital Twin</h2>
                   <p>
-                    {priorities.length} comptes de{" "}
-                    {region === "France" ? "votre portefeuille" : region}{" "}
-                    commandent encore peu en digital.
-                    <br /> Un accompagnement ciblé peut faire la différence.
+                    Quatre usines françaises, un réseau logistique simulé, des
+                    décisions sous contraintes.
                   </p>
-                  <button onClick={() => go("customers")}>
-                    Explorer les opportunités <ChevronRight size={17} />
-                  </button>
                 </div>
-                <div className="hero-art" aria-hidden="true">
-                  <div className="orbital one" />
-                  <div className="orbital two" />
-                  <div className="orbital three" />
-                  <div className="hero-metric">
-                    <MonitorSmartphone size={22} />
-                    <span>ADOPTION DIGITALE</span>
-                    <strong>{percent(stats.adoption)}</strong>
-                    <div>
-                      <span className="tiny-bars">▂▃▃▅▄▆▅▇▆█</span>
-                      <small>Commandes en ligne</small>
-                    </div>
-                  </div>
-                  <div className="floating-tag">
-                    <CheckCircle2 size={17} /> Du signal à l’action
-                  </div>
-                </div>
+                <button className="button primary" onClick={() => go("supply")}>
+                  Explorer le réseau 3D
+                  <ChevronRight size={16} />
+                </button>
               </div>
               <div className="stats-grid">
                 <Stat
@@ -753,6 +756,15 @@ export default function App() {
               </div>
             </>
           )}
+          {page === "supply" && (
+            <Suspense
+              fallback={
+                <div className="twin-loading">Chargement du réseau…</div>
+              }
+            >
+              <SupplyChain demoStep={tour} />
+            </Suspense>
+          )}
           {page === "customers" && (
             <Customers
               customers={customers}
@@ -767,10 +779,19 @@ export default function App() {
           {page === "forecast" && <Forecasts data={data} region={region} />}
           {page === "quality" && (
             <Quality
+              demoStep={tour}
               products={products}
               onSave={(p) => {
                 setProductEdits((a) => ({ ...a, [p.id]: p }));
-                log("Fiche produit corrigée : " + p.id);
+                log(
+                  "Fiche produit corrigée : " +
+                    p.id +
+                    (p.logisticUnitsPerCase
+                      ? " · logistique " +
+                        p.logisticUnitsPerCase +
+                        " unités/carton"
+                      : ""),
+                );
                 notify(
                   "Fiche de démonstration enregistrée dans ce navigateur.",
                 );
@@ -810,7 +831,7 @@ export default function App() {
             </span>
             <span>
               Démonstrateur indépendant <b>·</b> Données synthétiques <b>·</b>{" "}
-              v1.0
+              v2.0
             </span>
           </footer>
         </main>
